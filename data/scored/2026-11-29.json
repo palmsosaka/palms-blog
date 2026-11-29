@@ -1,0 +1,239 @@
+{
+ "date": "2026-11-29",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 171,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“アルファード2．5S タイプゴールドⅡ”2022年式ブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UY2d3TXhkSUVaMDJiMFBlc2cxSjV3MEpxczRPRE10azBDMGdTTGx3aENHby1xME5US3hUZG95aVIwcU9ycVNwZU55bkNCRy1KZ05Ub3dvTTBVLUlFU1VIV0pIeU8tUF9sN2NVQUtCNUt1OWtISWRVSlNZLUw?oc=5",
+   "published": "Sun, 29 Nov 2026 00:53:24 GMT",
+   "score_parts": {
+    "recency": 0.983,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.645
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“タンクG S”2017年式インペリアルゴールドクリスタルM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUFIWF9CdUpSeU94cVB6amZzeVNPZVdmQ3Ewd0J1cXNHWVlZZ0VJN1NqeFVjNjBoUFRIbzNuaTRoeTRCTzg0d1dqUFE5QWJPbFJ0RWFaeTJTdXFPRUpZcmczQ2J2STl6VHg2SXJLcWNqNk1famxKc0szSzBfSEtOMHBDVQ?oc=5",
+   "published": "Sat, 28 Nov 2026 23:15:24 GMT",
+   "score_parts": {
+    "recency": 0.949,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "KINTOの旧車レンタカー「初代トヨタセルシオ」 “一般ユーザー”に売却へ 最終イベントは盛況 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTG00cF9iWGpyR0JYMUwyRHRqMGltVjhjZmFWN0xpZmlmWXhWNkV3Z0JfZmJUd0JvVUVxd0R1SzdvX2U3VWJidlRLTEZ4MFlxak9MZXVFYjEtNnd6VDBmT0FXNXZGUm1SYXBVd2REeVZXN3lnRGstemlNYlRoQWhKRW1Hak9Ld2xuck9SRExn?oc=5",
+   "published": "Sat, 28 Nov 2026 10:30:00 GMT",
+   "score_parts": {
+    "recency": 0.683,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "KINTOの旧車レンタカー「初代トヨタセルシオ」 “一般ユーザー”に売却へ 最終イベントは盛況 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0FaVHlfUEItS1J1WTlzdVFsM2pVM3B4QlpGb1I2ODl1U3lBM1djS1ZQS0lWY2xtY2FEVFE1LVhUZV9Gc0dtc2l1cmxqTXVTamF6WnZhaE1uaTRNeVY1blhxOE9jc3FQVmZPNkVrMW1SRGtMN3VUQWI2UVZNdzN5SjF3STJESVhDWERMajd3?oc=5",
+   "published": "Sat, 28 Nov 2026 10:30:00 GMT",
+   "score_parts": {
+    "recency": 0.683,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「黙ってても売れる時代だった」日産“黄金期”支えた元整備士、希望退職後に青春の名車を…古巣の今は「寂しいよね」 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16eU1jZzBWUzN0Tlg1THcxNnNiMFFXS1I3dUVlcWRPbFFGc01CM0huMDV5aEJUNktQVkxfbzJRYmhvVXI5YTROWFk0cWUybVdtWWhQeERXZTR0WGpsVDFNZFhGbnRLUW1pVk0teXNB?oc=5",
+   "published": "Sun, 29 Nov 2026 00:43:10 GMT",
+   "score_parts": {
+    "recency": 0.979,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“タントXセレクション”2020年式シャイニングホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTmo1SWVrb2xYU0xDNUJ2WUs1M254NTd2TlpFaGFkQno2RDBpclhmYlFGVUlfTVdHci1DX3RpbE9pRE80SjZhQ2lySy12OURaa2dVajdZd2pCZUhCNkthWUVoTUVUT3AzZDJnckZ1WTdON29XeDNad1RHOXliZG1Fbjl3?oc=5",
+   "published": "Sat, 28 Nov 2026 16:29:33 GMT",
+   "score_parts": {
+    "recency": 0.808,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ジューク15RX タイプV”2012年式ラディアントレッド入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFloRHN6TnU5V0t4Tm1KZTVsNlE2blY5a01FMGwyenJiN3VIeG5USUV5WlZaaVRoOGhRVnlfdHM3YnR6Q0FiMnVxdi0ydXNjNmdxV1phYmt1VTg0NkYxTFlMTlBleEhnWG9FR2dzdFQ5WU5oaS1PYVh3dFZsTEtDUldB?oc=5",
+   "published": "Sat, 28 Nov 2026 16:18:14 GMT",
+   "score_parts": {
+    "recency": 0.804,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "自慢の１２０台集う 都農で「旧車の祭典」 - 宮崎日日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIMzdIMDRFUFhqVlh2SURhTmdrUDlWcDkxa0ZXcGhKVE1Yam1abFVRSGpJaDQtZVNNLVA3MC10LXhpaDVIeUxVQW9wZ2dCX3BTUmlHS2dNM3JFZWU5MG0ybzhzVVREMklv?oc=5",
+   "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+   "score_parts": {
+    "recency": 0.631,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "年末年始店休日のお知らせガリバー城南店からのお知らせ G008051795846209243 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHhrTjNHaTVPODlzUm5SbGlmcUFJTU5wZi1fdktfYzdqanlxZ2pLdGNlOEZwb1IwVHh3OFh1WVFRMS1hRVpqZFluOGZLM3ZrY244TUZLQUU5RU5DeUQ4ZWZWaFgxZUVOVWNJXzRrbTZJUXNHbW9kZW4yNVBsYnAzNmFCVzc?oc=5",
+   "published": "Sat, 28 Nov 2026 15:44:50 GMT",
+   "score_parts": {
+    "recency": 0.792,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "もう少しで今年も・・・。ガリバー日立金沢店のスタッフのつぶやき G010711795861539936 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBua0NnMU5HSHlmajBiS1ZfQUdNWVdCdThzSVkzMGN0dFZHNVpjY3g2WmlyTzY1d1VKUlNLanFMMW5KZGFxQ1pVM2tLQTU5dTZ0bkdWOXdic0pQTGphRzgwSHFhM0JwOXdiSUQ2RWtLR2dEX3NwSkdQd3hrMGg?oc=5",
+   "published": "Sat, 28 Nov 2026 15:44:50 GMT",
+   "score_parts": {
+    "recency": 0.792,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、“激レア旧車”の1990年式「日産車」と対面⇒36年乗り続けるラリー仕様の名車に驚き - 千葉テレビ放送",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSYzdDMEFrdDFiTVMxUEJEbW92akZMQW1qWDZDNzVoZnhwM0kxV05aTTJEUEJ3VlExUFU3VlVncF9TQjJWZFNaQ0hUTTNHVjRLSkdxYXRra0ZQZ2cyYTJN?oc=5",
+   "published": "Sat, 28 Nov 2026 07:26:27 GMT",
+   "score_parts": {
+    "recency": 0.619,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“デイズハイウェイスター G”2013年式クールシルバー入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVllud3hHSGdUUW1TNEIyaGJiNW5mZGlEUTJhdUlEcWw1a0ZYQmtxNWZfV0RWeVkydkVkNl96Wkl6TVFETlpGNXp1eXRnYXMwQlpGUmRIVXUxbTdfX25Ybkg0MzlFaHhTYlFOX2FBN0I4UFp3T3hKLVhwb3FHWDgtTGpHUlA?oc=5",
+   "published": "Sat, 28 Nov 2026 15:30:40 GMT",
+   "score_parts": {
+    "recency": 0.787,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｎ－ＢＯＸカスタムLターボ特別仕様車スタイル+ブラック”2023年式クリスタルブラックパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnI1Mk5wQWNnZTVLY25RMy1DWEstSkV1NTNsaC1mSGZSWU9XcEs5YjdCNHFqZzg2Zm5acEtZWXFFdkRIRU1GSTk5UDJ5cGJGZklYUDVGeXVXSDRGLTY1OXFsMzBCZU9RVXM0YjlycXZWZW5mc0pTbElxbHZrU2xFUWFpZ04?oc=5",
+   "published": "Sat, 28 Nov 2026 15:30:40 GMT",
+   "score_parts": {
+    "recency": 0.787,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、“激レア旧車”の1990年式「日産車」と対面⇒36年乗り続けるラリー仕様の名車に驚き（ハフポスト日本版） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wYzZ6SUd4U2tXVHV1eXNvOVlSZEJoa01aQWpOSHBLT2czOXpKS0tXSVctam9jZjFOaFhpZF9vNlhJZEV2MXZNLW5XclRLbHRtaER1RE13bFhqWC1aSTlIN2tuQnh2U0hEeXUyZVpxSnJxUTJTV0c5a1VrQllhMVk?oc=5",
+   "published": "Sat, 28 Nov 2026 07:18:38 GMT",
+   "score_parts": {
+    "recency": 0.616,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、“激レア旧車”の1990年式「日産車」と対面⇒36年乗り続けるラリー仕様の名車に驚き (ハフポスト日本版) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakZhYUZjVEE1WndRczhLV3otLWxtei1oYVQxQVJkVWU0emZEOEtrUzlab3ZaMDgxaEYyd0FaU0pYNW5iNkZoUkJZbXVBRXdkQnRLekhLa1hqd0dqd1lGZTlnUDU0eUpGblVkRkFkM0JiYmpKOTFEQ2dETlI3ajBWdFJTazNBQjBYTUxDeVVR?oc=5",
+   "published": "Sat, 28 Nov 2026 07:18:38 GMT",
+   "score_parts": {
+    "recency": 0.616,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  }
+ ]
+}
