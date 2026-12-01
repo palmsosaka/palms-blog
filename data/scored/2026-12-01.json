@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-01",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 156,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ロードスターＲＦVS”2020年式ソウルレッドクリスタルM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sSkN1V2ZOMmhScHpUejNYWE1sVkhRbTdubTB1ejlEdmU2Q3hodXBDOWUxM1AwV2lTUDM1dVFjZHUtRlY4RmRIdzBOZmc4QW5MWTNuUklWNDNrdy1YWVFIdkpCOVZZMjFjY096enhocGMxclQ5ZDdWSTRpY2t5LW8?oc=5",
+   "published": "Tue, 01 Dec 2026 08:32:05 GMT",
+   "score_parts": {
+    "recency": 0.977,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.643
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“エクストレイルXtt”2005年式黒入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDc2aUlVWUxFYXVrY3JEWEhIN29mbnFMekFrYXltNjhDM1RWQ1VvSDdtb09mMVZUdXJRVGJ6bmtleDVjejBTYVM4TmNpUVhRUms2cG1weUxlSnFIem00cGZVN1FldThVMW5ZSi15bUlzWGZGUlNMLVdTN2s0Wm5HZTNn?oc=5",
+   "published": "Tue, 01 Dec 2026 07:39:52 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“オデッセイアブソルート・EXホンダセンシング”2019年式クリスタルブラックパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVEplbDUyZ085UFh3eHg5TGpzbTh5UmxOVXRITTNsUGM2N2U5REVXUHRmd3hmWm1QWXNGeHY3dzlsWVAwdjZCemJVd2hzYVowSjNDT0xmMkxBVjZiVGpSRDlyTUFKLVk0OUJjOGJ1SmJZS0F3bXdMbXRlM294eEN4WFJJSQ?oc=5",
+   "published": "Tue, 01 Dec 2026 07:12:59 GMT",
+   "score_parts": {
+    "recency": 0.95,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "「歳末警戒」でプロレスラーとお笑い芸人が一日警察署長に 特殊詐欺・交通事故などへの注意呼びかけ 大阪府北堺警察署 - ktv.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05T1JsWWNpdm9FOEEzYzNrRmV6UDREZkZBQlMybmxBUzNab3ZvS1FyTmpYMlh2OGJpSjdIRVJrblRBdVdvaHJzRmtaRTMtVVByVmFlTw?oc=5",
+   "published": "Tue, 01 Dec 2026 02:12:43 GMT",
+   "score_parts": {
+    "recency": 0.846,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.634
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "「歳末警戒」でプロレスラーとお笑い芸人が一日警察署長に 特殊詐欺・交通事故などへの注意呼びかけ 大阪府北堺警察署 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJd29sMmFoYklkQW82Ml9yc2JiTG1oc3pPOWRhbVpTaHVsMTV4Y0VlU0lJMGhpaEtqNThvNXVQQmxkQkxTVFdmMHJIdnhKQTE3ejFUSlRHUmUyQlBQZjhxb1BGUFAwZkVidFZ6ZWxn?oc=5",
+   "published": "Tue, 01 Dec 2026 02:11:00 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.634
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "「歳末警戒」でプロレスラーとお笑い芸人が一日警察署長に 特殊詐欺・交通事故などへの注意呼びかけ 大阪府堺北警察署 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmFSZ08zWWhlUlQ1QzlNcmphSDZCck5KUHpGOENyYzRZbWR6QTliaF8xUGtPZ3ZqVjRoODhfSnNESWwxUW4xa1BkVHptT19YclhIMXp1RE1LajUxTEpZd0NZcU9TR0dMRTRnalhWbV8xb1U2T3prSjBLUUtNcG1HOXJ2V0JkOWd2dkprY2Nn?oc=5",
+   "published": "Tue, 01 Dec 2026 02:10:02 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバーひたちなか昭和通り店の店舗ブログ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX1VQbGRudHhsdi0waFFobzlXSFNuNkJrU3Y5YjRMTnY1d0JoN2pvUjI0cDF4MHJnakR0dGtCZEYyMkd1WTdVczNCMHlSeFVNNGFtamVQeWFoWlpXc2c5T2RiV25rdC1JQzlDM3JVUnB0TlhsWThWTnptdmo2dGtWNk9n?oc=5",
+   "published": "Tue, 01 Dec 2026 06:50:13 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "「歳末警戒」でプロレスラーとお笑い芸人が一日警察署長に　特殊詐欺・交通事故などへの注意呼びかけ　大阪府堺北警察署 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15Q1BVSERlMm5HZzlPMEpwZnNsOVlJOG5QRXR4NGw5LUEza3Jrc1VUd2hCczN2dFRBSDNGU05WdHZQcW5FLXRTWlNuQ2lneW1WVWhXQ3JUMEdhYWdKUFdoTDB0OUVsLTJGbnpza0huZnVCaWNfVGJZbE56Y0hhaWfSAX9BVV95cUxNeUNQVUhEZTJuR2c5TzBKcGZzbDlZSThuUEV0eDRsOS1BM2tya3NVVHdoQnMzdnRUQUgzRlNOVnR2UHFuRS10U1pTbkNpZ3ltVlVoV0NyVDBHYWFnSlBXaEwwdDlFbC0yRm56c2tIbmZ1QmljX1RiWWxOemNIYWln?oc=5",
+   "published": "Tue, 01 Dec 2026 01:55:00 GMT",
+   "score_parts": {
+    "recency": 0.839,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｎ－ＯＮＥ ｅ：e: L”2026年式ブルーグリーン入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WanZGVTVyS0VKNzBUNFlkQTNtaWUyVW11WWt3RWlfdGhIUlpyT3Z1NmMwZnphb19hZmVfWEVoOVJVdElzWlk2RE5VSFlyYVc2Ni1XX1dEVVdYdXdYaEhJMWZBdzVuTmM4cTBtdkZiUmRBRjdBMkxlcnA0bWVBWFE?oc=5",
+   "published": "Tue, 01 Dec 2026 06:24:40 GMT",
+   "score_parts": {
+    "recency": 0.933,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“モデル３RWD”2022年式ホワイトウォーターパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YLVFvQkVTX0s3TEt3cDB6QnJpem44dEFDSlN3TThVdldYRlpnc2s2cWdGZTItZ0MwMFVpaHg2ZjVlY2FwdzlPQlhjQ1doSjd5b1o5QjA5X19HOXI1SVQ5NFJBX25WV2dTUzdYZ19DbGxNSGx6b241d1d5RzBRUjg?oc=5",
+   "published": "Tue, 01 Dec 2026 06:24:40 GMT",
+   "score_parts": {
+    "recency": 0.933,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＣＸ－３XD プロアクティブ”2017年式セラミックM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lNmlBeVl3OEpKckJMMUdBdkZ1U0J5bzZTd2VnODVXaHY2M1luWnV3MmhfN2RrUll3bGFFc0N1ZTZqLTR5b1liQWQ1TVh3WVFLUTFQdmVKWWIwbmhTNXZhTW1PSFNoRVplZzMtYkM2UEJPdUF3UGZmMXV3dmVzQQ?oc=5",
+   "published": "Tue, 01 Dec 2026 06:12:29 GMT",
+   "score_parts": {
+    "recency": 0.929,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“エブリイジョイン”2021年式ノクターンブルーパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZOHZOZHhEcDB3d2o2VWg3anFsNmNqVW10ZU4zU01ialZad2FYbjJuY2hZSVFKVGNROWhRcU0yTUZ2N0Vzdmh0NVQxeHM1QWJ3U2hXaXNkSzA1cUJCdUpIdWxjZmhIOFo3Umh0Q3o0QUwwY2hqTElGREpsTWhkUDg?oc=5",
+   "published": "Tue, 01 Dec 2026 05:48:32 GMT",
+   "score_parts": {
+    "recency": 0.921,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ハリアーZ レザーパッケージ”2022年式ブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SVVF5LUdTVmR5bVRndGQ0RGxoNHlvVHZEUUNhX0R3ZXNJNGdGRndiMjdSN0k5bm9LaWJkQlluLTZyVFpDUUdENGRoTmJ2Y3prU2RENl9qMUR3bERLbGpOa25nRF8xRTFXTUt2V3FLYlVxTDFxSzhwdl9fMzBUcWc?oc=5",
+   "published": "Tue, 01 Dec 2026 05:48:32 GMT",
+   "score_parts": {
+    "recency": 0.921,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "中古車情報メディア『カーセンサー』新CMにあのさんが出演！GLAYの名曲『Winter, again』に乗せて冬のドライブ 雪景色の中で見せる無邪気な笑顔と照れた表情に注目(画像ギャラリー No.9) - MOTA",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55Z2JpVnNmemZFUzN6U3FjdTFvRHVQQXRqdDUzeEJJc1QwaFg1OXJrWUlFeUxEM3k5bTBPV3VTVnhXeXdhZmZVcHlua2ZwbkxTT3dQeW54MG41bkJad3c?oc=5",
+   "published": "Tue, 01 Dec 2026 04:58:57 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“アクアG”2012年式コバルトブルーメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pUncxSWRCLUNFaVJOY2U0MU1URi1Xa2tqWEZCWDlXZXNSTUVvdVREMWwtblNfd1EtUnY1dXM3ejR4NVhYeE94emR6YW1RSVZIV0xqOG1hbHl6WkZmVWpmejhTQ0N0R3JGQUVJOXprVHY4RmZmcnZSZ1pBeENoQQ?oc=5",
+   "published": "Tue, 01 Dec 2026 04:46:29 GMT",
+   "score_parts": {
+    "recency": 0.899,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.62
+  }
+ ]
+}
