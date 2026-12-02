@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-03",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 187,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「日本の旧車はアメリカでどう進化する!?」V8スワップからRB26換装まで自由すぎるカスタム事情［Part.3］ - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBab2daT1lfMVhOSENicVBHSXBKNGI1VUVIY2taWGNUVGp1UHpoWUctY3BUWWJjeWJjMVV6am5UUWZoVlpkbERhMER3bzJ3cU51VmlGblBMMEZrY2JFRFZuUGhnOThYYmRRX3c?oc=5",
+   "published": "Wed, 02 Dec 2026 06:59:03 GMT",
+   "score_parts": {
+    "recency": 0.802,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "これは楽ちんですよね～ガリバー久留米インター店の中古車入荷情報 G011731796195444316 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaURud0Q2aVZMbldpd0lmV3JCRk1JQVh0QllJS3hPQmQ5bC0weWoyLU1peVhsNWZBaVhPa01vVWtfY3ZGcDhXSWZtZlZpdTRWZU1TTlJlS0FDdGc3NkozZ05uX296QVlwSElyQmhyZVMtMUVkYkhyV2hOUXdVdjctRWxn?oc=5",
+   "published": "Wed, 02 Dec 2026 11:50:23 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "電話で「買います！」と絶叫……旧車好きが実車も見ずに即決したシトロエン2CVの数奇な縁とは!? - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56Um5HXzJCSnpfYWVObXpaRFBPN2RhazdaUGlhLWx6bS1GRzNyZ0RmVFBNOXNrSjQwb3dzbExRMUgwLXQ4bXFZMHdzWVJ5U2x2RW9fN2g3WQ?oc=5",
+   "published": "Wed, 02 Dec 2026 03:34:22 GMT",
+   "score_parts": {
+    "recency": 0.731,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.619
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“オーラニスモ”2024年式ピュアホワイトパール/スーパーブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnNickdhRHdaQWxiYU13UGlsb0MzVG1iQXdMbF9RT2d1SU5aRVc0a0IycnRaVWhFZnpxa3JFZGpvWHVHbm16QlZWc1hFZVNtbWNkaTY3a01TM1FCNnBVRjNOS3pya2RuYXNkWC0yODZGYnlQdVVPanlmbVVRMV9sTi1qUHA?oc=5",
+   "published": "Wed, 02 Dec 2026 11:18:24 GMT",
+   "score_parts": {
+    "recency": 0.892,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ルーミーカスタムG－T”2021年式ブラックマイカメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd0dZaW1rbnRQOXFyN3FHRGhpclhPQWNhM2RXdDhSY0dIbFlfYXFGWUZHUW5PVF9ZNnFldUoxMjR6Sk5jNTlsb25LRVlVQmYxTU5wbWhfNUpHcWVNTnQ1dkc4VnVGdDZQSWZ4ZFBTTnQ4eGo5ZTdlMlJMZ2Nhck5lTVZZZTY?oc=5",
+   "published": "Wed, 02 Dec 2026 11:18:24 GMT",
+   "score_parts": {
+    "recency": 0.892,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "電話で「買います！」と絶叫……旧車好きが実車も見ずに即決したシトロエン2CVの数奇な縁とは!? - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CSHI2cG54R2FCanJhVW4yN1k2WVdHc3FTTkVkU2syM3dPMEt4S2gzRTBuNzZTOVF4Xzdndm96WGk0RHBpUmV5dFFfZ3Rxa1dOcVUxandzQUZmSWgwalowQ1NsSXVnbVRf?oc=5",
+   "published": "Wed, 02 Dec 2026 03:15:00 GMT",
+   "score_parts": {
+    "recency": 0.725,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "電話で「買います！」と絶叫……旧車好きが実車も見ずに即決したシトロエン2CVの数奇な縁とは!? (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9sZ0xyVm5MUHBTQXdHeEo3VUIxcnhUbjFHMXp5ZzZOMjJIRzRoc3dvVWNsczY1MEtkYmNrTmQ2aHpiX0tzZXpVOHRqT0VTbWhyM2pHZ2VuZVo3bG0yamxyRTEyQWZKZFpfMnZUNW5WUjIxb3J6cUxZSk9UUmxxRDBNZGYzSEhKeUh6V3Z3?oc=5",
+   "published": "Wed, 02 Dec 2026 03:15:00 GMT",
+   "score_parts": {
+    "recency": 0.725,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中尾明慶、北海道で日産の“生産197台”激レア旧車と対面⇒まさかの展示場所に「なんでここにあるの」（ハフポスト日本版） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51ZEdhYjBTVWNrdW9NNFk3M01SWDBTNXYyT3g0bXlVOVpoSklDRGVWNkZudDJLQTBMMmhvWnFiczZleTdBV3Rtcjc3bU5SY0Z5RmI4dTB0MjJsVzFNalRnQVNRUVZ5VmRNdFhJaUtoQThoNFprWUFjZ3RJZW94THM?oc=5",
+   "published": "Wed, 02 Dec 2026 02:10:00 GMT",
+   "score_parts": {
+    "recency": 0.702,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中尾明慶、北海道で日産の“生産197台”激レア旧車と対面⇒まさかの展示場所に「なんでここにあるの」 (ハフポスト日本版) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFI2dlk0c0lvc3E4eUVQM0p4X1V5ZElUZWJwVk9PQmNNVGJBVzVuQXctUXdPY0o1RXRiSmVLc0hfeGxZLXJrQ2pVZ3BNVlJPQ2tWa0lyX1FHRXpqUzFXaF9nNGN0NThic25PdHZ2V1VHREE2UFhEUzRaS2ZuUlB4eTNsOEh5RW1pNG5tcVl3?oc=5",
+   "published": "Wed, 02 Dec 2026 02:10:00 GMT",
+   "score_parts": {
+    "recency": 0.702,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“３シリーズ320i Mスポーツ”2019年式アルピンホワイトⅢ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbmZLYzI0WVM2MTJ6M2lFdFVCQWRVbXJvVTBxSmpxbEY0SG5nX0hjTG9xa2tIdjhHV2xPc2tzMzdzMGptUGt5bWdYZzl1WWFPOGFGNWRXS0ZXRW8wNUhfc19zazRoZjNlMS1rS3FxZ19fN1lqVEZIWnB1NFhtOXp1TnZ3?oc=5",
+   "published": "Wed, 02 Dec 2026 08:56:03 GMT",
+   "score_parts": {
+    "recency": 0.843,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ビートルやゴルフなど旧車にも注目！27年ぶり続編『プラクティカル・マジック／魔女たちの秘密』の意外な見どころ - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5cld6blpYbVNob2FhZEk1dHRWQ1hPazJhc2pMVFkzSWZXOGpWNDF3cFlBcVFPVHJzQW5SR2oyZjJjM0VOWWwtM3R5Y3ExRzNXWC1uSkt6WQ?oc=5",
+   "published": "Wed, 02 Dec 2026 00:10:50 GMT",
+   "score_parts": {
+    "recency": 0.661,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.598
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“アクアS”2019年式サーモテクトライムグリーン入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zVkt4YUdXcHp5OER3TGdGM2psSG0tWEhfY2s5c2pUWXo3TU9kUnJveVQwMGFfYU83UDhTVkVDdnlsekNONE53Z3lkY2J0aHMwdkxOQldMaDM3S2Q5LUZRU09OajRONEY2UjNKRXFpTkMwbXd0bDBKalBZTnBCams?oc=5",
+   "published": "Wed, 02 Dec 2026 06:31:15 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“５シリーズ530i エディション ミッション:インポッシブル”2018年式アルピンホワイトⅢ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4SUlSbGdqQVdwTkJ0alEzNHNhQTJzaU8wMk5ySzlzaHV1blkwWEUxLWI3Z3hwWmlLOGdQOFl0YWkzZy1Uam1YcjVVcGhIWG10WW9EeWZrdXdzS0NmSzdtT1lob2NhSnlDQk5maXBpT1dGYlo4a0lDamlQVmdvQzQ?oc=5",
+   "published": "Wed, 02 Dec 2026 06:31:19 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“クラウンハイブリッドRSアドバンス”2019年式シルバーM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SSFVmS2VXX0pscENueFQ4YlhWNVh2NTkxZXBBSTI5QXVDZnI5TkFPdkhLTWs2SnprMXFCM2E1aDVaSXhzTVpfVC1DR3N1dDRIbjN2eHdXQjIwdm1jUFdNMjVQelRDMks0M0ttWGxsZDdFZDhQaEljXzdPd25RQVk?oc=5",
+   "published": "Wed, 02 Dec 2026 06:31:15 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＭＩＮＩクーパー”2020年式ペッパー・ホワイト入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84MV84dXl3Vl9yelJ4OGU4RGZqVEhCVmR0S0tPQ1dCWGZKZTNDSXQwODd6X3pfRjdxUkdxRU9YUnA1a0FMdXFRLW1jNzAwdk13V2NWeklmdkNJVktuLWwwWDIxMHBtc01IT0s4bkdubW92NGh5WDUya2hSeDBOdkE?oc=5",
+   "published": "Wed, 02 Dec 2026 06:31:15 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  }
+ ]
+}
