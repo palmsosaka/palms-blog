@@ -8,232 +8,232 @@
   "novelty": 0.1,
   "threshold": 0.35
  },
- "total_items": 162,
+ "total_items": 174,
  "candidates": [
   {
    "source": "google_news",
-   "query": "アメ車",
-   "title": "コムドット、賞金2600万円で“デカすぎるアメ車”を購入 ド派手な外装と豪快な乗り心地に大興奮「モテるわガチで」 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NS29XcUUwdmQ1bmRMUjNWZE83aEhPOGdraXdNb1VfdWRha0FBbUpyeGFrNEtnYUxfWUpWSnl2VXNaaUFSSXB3SnJLLVBjYVdZWEtFNXpJS0lOQW9lOG1hX3c5VW1KSE14M3pXR013cTdwQ1dBRjFPN3U0Q2tPY3M?oc=5",
-   "published": "Thu, 03 Dec 2026 10:02:51 GMT",
+   "query": "堺 交通",
+   "title": "「発覚のきっかけは交通事故」スマホと袋投げ捨て、泣きながら車蹴る不可解な行動 コカイン所持容疑で男（20）逮捕 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSHFvUDA2cU94dHFYaFRGSENJSDVidXNNQkpkOGFzR1ppOW9sNF9pSHFqZEdYY0pacGQwdjhBczJ0S2x4M3FDZmFZZ3BmWTlrNWR5TDZjS29mVlNPZ3c?oc=5",
+   "published": "Fri, 04 Dec 2026 09:57:00 GMT",
    "score_parts": {
-    "recency": 0.777,
+    "recency": 0.989,
     "engagement": 0.0,
     "keyword_hit": 0.5,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.633
-  },
-  {
-   "source": "google_news",
-   "query": "アメ車",
-   "title": "コムドット、賞金2600万円で“デカすぎるアメ車”を購入 ド派手な外装と豪快な乗り心地に大興奮「モテるわガチで」 - Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDliNkFUY0VrcGFrdzFqUG9ldGt3c1NEM0hwOG1xYWxwOEN0Vm82Y3o4U3RRWTA3elBPQWhrQ1plZkNjZ2NENTNKcGhYQjExaGtGbXg0a0Y4R1U0dDlHVExGQmszN0xmNVZpd3BYVi03RHhaa2hhMUhfQVBGYXR6cjJzWGoxVjFlaFBsU2pR?oc=5",
-   "published": "Thu, 03 Dec 2026 10:02:51 GMT",
-   "score_parts": {
-    "recency": 0.777,
-    "engagement": 0.0,
-    "keyword_hit": 0.5,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.633
-  },
-  {
-   "source": "google_news",
-   "query": "アメ車",
-   "title": "コムドット、賞金2600万円で“デカすぎるアメ車”を購入 ド派手な外装と豪快な乗り心地に大興奮「モテるわガチで」 - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMeUJFdW1mY0ZlLXFKMnFqVWw5REs3X3FiNGJydjRBN3dURURSVDk3aWMxWklkWGk0M1Z2aWJFZjVhS3lFYm5YckVEd3JjT2hFd0dKNFJwWmhQQ1ZiREI4?oc=5",
-   "published": "Thu, 03 Dec 2026 10:00:41 GMT",
-   "score_parts": {
-    "recency": 0.776,
-    "engagement": 0.0,
-    "keyword_hit": 0.5,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.633
-  },
-  {
-   "source": "google_news",
-   "query": "アメ車",
-   "title": "6速MT搭載！ 新たな「4ドアスポーツカー」まもなく登場へ！ 旧車風「丸目4灯」×スポーティな“フロントリップ”装備！ 赤キャリパーもかっこいい光岡「M55 RS TYPE-B」先行公開 - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ca2p2dmxzY1BxSXFfLWpkLWdYN041XzEzTlRnazB6bHNkeUhNMHozZnZKT0JKdmZlanZmMWtHeTVlWkxUZ1pVOHVLQlRtTHQ2NzRfcVdTRmZydnVtUlJvMTRtUTVod9IBa0FVX3lxTE5wUkY1aUJ1WlBFcXF2bGExbFR3T2czb3Ria3FLeHZ4Z1VjZF9YM1pubzMtQkUtRklUemkxODBicTBhemtrbUlsUmxheENIUzQySlhMXzFpSzU1dVM3TnVtZnNiRGJETVZEVldV?oc=5",
-   "published": "Thu, 03 Dec 2026 09:10:00 GMT",
-   "score_parts": {
-    "recency": 0.758,
-    "engagement": 0.0,
-    "keyword_hit": 0.5,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.627
-  },
-  {
-   "source": "google_news",
-   "query": "自動車保険 制度",
-   "title": "【自動車保険】2027年1月から参考純率は平均14.4％引き上げ。公表されている等級別の割引率で計算すると、20等級・年間保険料10万円の人が保険を使えば3年間で「13万2432円」多くなる - LIMO | くらしとお金の経済メディア",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0WVRuc3duLUFUQ0RtT3FwNW13a2llR3ZvZlpTa1JYVUxTM05EZURWRktjX3V4UWJzMGRoZmgzU1lpLW9XbE4yUm5mSXc?oc=5",
-   "published": "Thu, 03 Dec 2026 11:49:00 GMT",
-   "score_parts": {
-    "recency": 0.814,
-    "engagement": 0.0,
-    "keyword_hit": 0.25,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.594
+   "score": 0.697
   },
   {
    "source": "google_news",
    "query": "車検 費用",
-   "title": "【軽自動車の車検】ディーラーはやっぱり高い？約4年ぶりとなる車検のリアルな費用と封筒積立の支払い術を公開 - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53VTJUN05iX3Z4Szc3eWxrdnpINVdvUkNEbzI1dXBZMFZQeENOS0xBSlkza0tWTVJPSXhUb0V1S2ZKNll4emlVT0NKNXcwcENRZ3pfYVQ1SWNoVVFiTnhR?oc=5",
-   "published": "Thu, 03 Dec 2026 11:00:00 GMT",
+   "title": "「17等級の代理店型」より「8等級のダイレクト型」なら保険料5割安!? クルマをもっているならやるべき車検・タイヤ・DIYの維持費節約術 (WEB CARTOP) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0Q5dDZQZFQxMXRyYjNFX0V6OGZyTHlWanV1ZFY4OXk1NnMwaXU1aW5JeWxtMkhIT1NZaUZoU09PVE9fOUJKMFN1UGJHWDFnUk85RjE1bTg3UVdWeGQ2YW5uWllGdkdqSG1GaFQ0U19MdUoyR1JaMWpSX0pyWGl0X0hpdThjWVlGLTZQYVNn?oc=5",
+   "published": "Fri, 04 Dec 2026 08:20:06 GMT",
    "score_parts": {
-    "recency": 0.796,
+    "recency": 0.956,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.687
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "千葉豪雨の車両レッカー費用 8割を国が負担 藤井総務相 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GRnlNZ2hPZkx2MVBmYWdmRFRJRFU5a3dRWGlGZGcwYXAzeWFvcXBuU2djeG5YNEFDVHktYUozbUY5WG1YTUlRU09Vd1QwVUY4M3JsRXVXU3VKSkFwTE4w?oc=5",
+   "published": "Fri, 04 Dec 2026 05:11:17 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "タイ財務省、旧車買い替え・EVバイク支援に計600億円相当を承認 12月8日の閣議提出へ - newsclip.be",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJWlQxbHE5RDRQaFQzbndMNm9nbjNvUld4ZHVFV3hPb2lGYmpUdjF1T2VfMGg0TzVLNl9adzJ1NW9VdGJGWTBJLS1iS1dSUjZxLWZWS2dQbEFGaUd3?oc=5",
+   "published": "Fri, 04 Dec 2026 04:03:22 GMT",
+   "score_parts": {
+    "recency": 0.867,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.66
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "自動車の板金塗装専門店「池内自動車」、第3回「フロント研修」を都内で開催。社内で「ホワイトカラーからブルーカラーへのジョブチェンジ」を実現する仕組みに新たな可能性！ - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Uc0Zfd3h5XzNGTmtMUDcwRGo1RDZkazc1eUFkWDlRUzVsbGRIdTREeFdEVHVybVlIUUhLX0lsVkFZanp6bExEQ3hRbUlZVmg5TzVjZjl5N2J3SGNyY3NiWEpWSlhrcDZ6OXc?oc=5",
+   "published": "Fri, 04 Dec 2026 03:00:02 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.653
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "自動車の板金塗装専門店「池内自動車」、第3回「フロント研修」を都内で開催。社内で「ホワイトカラーからブルーカラーへのジョブチェンジ」を実現する仕組みに新たな可能性！ (2026年12月4日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94a1c0RDJpcnMzWXRheTVhSlBtcEoxT2JjYTdMQ0NiQzlEeElUWXBIWUdiQjAtaENvVHcwbF9xczJvU3VUekFGenc0RUlWbTZvS0N1UjZMeW9KZE9tQ0hpRUN3?oc=5",
+   "published": "Fri, 04 Dec 2026 03:00:00 GMT",
+   "score_parts": {
+    "recency": 0.845,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.653
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中古車販売詐欺 女性から現金約90万円をだまし取った疑いで46歳男を逮捕 鹿児島県（KKB鹿児島放送） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5MWo4NXpnMkZRNk1qdlQtY3oxTkc0TzJ4eFZhekV4NmRWWnBNNEV2VWhybzIzVlE3aEVaYjBnM0ZHN2JXYURWSGpVZDdzYnZmZmg0eHhnRGllWXN5ejZ3N3ZmTV9fYXpqcGF4VGtjQ0ZrSjVraThXelRVWG5Tcnc?oc=5",
+   "published": "Fri, 04 Dec 2026 09:24:36 GMT",
+   "score_parts": {
+    "recency": 0.978,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.589
+   "score": 0.643
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "新着情報“Ｖ４０D4 モメンタム”2018年式アイスホワイト入荷しました！ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3dENmpSRFBwUGlNT2J3ZzFnV00tTmRFU1ljWWJnOWRlZl9Oa0lOVWItbm5ZMmdtZV9HVHF4ZmJ6YXVHR3k1VHpKaUUwT1V0VzBYcnY1dkFfZS1MbWJpUWcwT0cxRTI5NmdmUVlLUENyTlpwNnhxRnZkUHQyc053Wm9B?oc=5",
-   "published": "Thu, 03 Dec 2026 09:37:50 GMT",
+   "title": "新着情報“ＲＸRX450h+ バージョンL”2024年式ソニッククォーツ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUdZR0RXcVlKV0JFTDY0Q2lPblVNeXFfRnRMc2ZDR0xPR3lfLS1sYzBITXNfeDh0UGVQS0J6YXBjUUtnSjRRSDV1M0JSRFgwdGNuMWlBYk9SRGtjWXIzVldhdFl2MEp0RXRoMnJBcFo1aEFtQ0FlVElFd2s4ZHVLNA?oc=5",
+   "published": "Fri, 04 Dec 2026 08:42:16 GMT",
    "score_parts": {
-    "recency": 0.768,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.58
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "新着情報“２０８GTライン”2020年式パールホワイト入荷しました！ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMU1fb3FVQkhNeTd1ZDVBTDlvR2hvMjRMS3RsR1FHdDQzQW1qdHJ5RHVYZW95bjdLYk1yNkpzYTh3YU5jakVrR3RrWnplN0twclprY0V4dDF5S3NpazRmQUp4QThpNkhEcmVSS0JPMmRMbHVtT0R5Rm9aTFY1VGE5VWdn?oc=5",
-   "published": "Thu, 03 Dec 2026 09:37:47 GMT",
+   "title": "新着情報“ステップワゴンe:HEVスパーダ”2026年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GWXFISXlTbUxCcnlkdzBJbEtabVFHMkZyLUozeUZvNDM5ZFhkeW16MmJzbUgyNEp1M05wZDU4TUVRLWJDQkZXZWZuRHdEME9VdnFYRTNaZFA4X3ZKOWh6azFUaHdyZnowVW4tQVgybjNQcE81QkVSbjdWOXpId3c?oc=5",
+   "published": "Fri, 04 Dec 2026 08:42:23 GMT",
    "score_parts": {
-    "recency": 0.768,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.58
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "新着情報“シボレーアストロオーパス 4WD”2002年式パール入荷しました！ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVW55dzNxQXFubmhzZkhBaVkwcGdQaHBPcWt0dEtjWHVkSjZ0ZjhYMmJvQWl0RTg2U3hIcWRpVmc1VTVZVEVHYV9VdXpicncxRVBMR2J3czNtMzVIaHN5QnpfQzZsMnljdjVzSHFVLTlXUTgtOHpRN0JuZVRTTzZQUllB?oc=5",
-   "published": "Thu, 03 Dec 2026 09:37:46 GMT",
+   "title": "新着情報“ヴェルファイア2．5Z Aエディション ゴールデンアイズ”2016年式ホワイトパールクリスタルシャイン入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sUThrUTBZajlIYzVpaFBwM0cwSmQ0MnQ5OWlIQTJFQTBUQ2luaFlMbFJMWno5QzJaZ2hoUEpiUld1N0hhSkVsOVloOTdyYS1md21adEc4SG1zVFl3am1IWjZhbnh4VEpoNGQ0Tk91dTJHRmZBckY3NnZtRWMtdw?oc=5",
+   "published": "Fri, 04 Dec 2026 08:42:27 GMT",
    "score_parts": {
-    "recency": 0.768,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.58
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "ホンダ フィット（GR系）をグレード比較！装備や中古車相場で見る選び方ガイド（グーネットマガジン） - ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lZkdxTjJ5VTFVdWUtVGpDcDU5cE5UeWM2Q0FBYkE2NXlMWkc3ODVqeFZ6Tm81eW5PMWkxd0NHV2F5SVNDUUQ0S3pxV21UMjNnbDhpSFh0V2hTWTh4UE5HMzBmZVNwOHJUU204aktDN3E5blZ1?oc=5",
-   "published": "Thu, 03 Dec 2026 09:00:00 GMT",
+   "title": "新着情報“フリードe:HEVエアー EX”2025年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85N1d2a0xILVk2M0tNV29vLVE2RHZhZ0ZraXVHVDd3aHVPdW1BNDUxQUM4NGpiRkhSbTVKU3lLVWk5NV9ZTDlFSjFQTk1ZbjAxakVHRmRJRUVrT1FHakdMdVVjUUJIbUtWMXNiZ2hCS1ZUMVExdVBvdXNtejJuQQ?oc=5",
+   "published": "Fri, 04 Dec 2026 08:43:40 GMT",
    "score_parts": {
-    "recency": 0.755,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.576
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "新着情報“レヴォーグ1．6GT－Sアイサイト”2018年式クリスタルホワイトパール入荷しました！ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXlfdzlpSlUyNXUwWEJyU2xEZWpQLUI5MWtlT1hDWFFkbEZzOGdoU2FPaDNtZWhtVmVkdlQ1Z29wOEM1LTF5eVk0MWh4Z1lTLWFod1lFR3JEbTdBeWItWlhUTmtvWTVLc1hhbndXWWRzZFVvU0JDeVlCcHhKTGc3U2pR?oc=5",
-   "published": "Thu, 03 Dec 2026 08:33:43 GMT",
+   "title": "新着情報“スカイラインクロスオーバー370GT”2014年式フランボワーズレッド入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUWg0TGRQQ3lZZ2FWX0s1dFktRFB1cy1VYjNEQzRSaENQOU9JcW9ReUtlbkZlSW43VGtTcnVGaExNb0NRM3JweUpYcmx2ZmFYcDJnN1laOFpSNG1ZNllXbDdQbXJRSnVCRFhTazBYU2pPbk44cVRUMEpDT2dLejQ?oc=5",
+   "published": "Fri, 04 Dec 2026 08:43:40 GMT",
    "score_parts": {
-    "recency": 0.746,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.574
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "ガリバーアウトレット秋田広面店の店舗ブログ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsNTF0b0dENFpQX0xrNHk4dlNuT0M4X0k0a1o0WXB3b1plMEhVcGlaT0RrT1VLOVJiVkxuaEhwek1Cc1hmc2VxdzNWbDlsWjhDX3lHQVhGeHFGNENhUEJBVkItWXFQeTFMZDQwRVVQRlJuWk9NV0dZeG9FSHRxVGs?oc=5",
-   "published": "Thu, 03 Dec 2026 08:34:03 GMT",
+   "title": "新着情報“アルトラパンショコラX”2014年式シャンパンピンクPM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mV0lMY01DQi00T0VnSlQtUmRQbzRzN1BkVDN0amRBdl9FUzFDdWN1akMxQWU0eF91NmgtU19zOFVpU3A3NU52OFlISzFBNnhKUXhRWjlocXpWay1Qa0l6QnlVZXN0NzhtS2pmei1iYzcxSVctVFZTUjF0ZlVybkE?oc=5",
+   "published": "Fri, 04 Dec 2026 08:43:42 GMT",
    "score_parts": {
-    "recency": 0.746,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.574
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "新着情報“Ｎ－ＢＯＸベースグレード”2023年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjZ0T3dQcFdYRlUtMDl6Z0cwYTlrQWtkekxLdnVzUjg4d09NR0UxeUM1OWg5eUplNEhZdVZmVXkxQUo5M2tMVllFZkdYY2hPSHlxMU5aYjdtUE0zVkc2QWZqME5MWUxTdU5YMmpQZkE1MDVkZjFlYTlmTlFRSlIycTB3?oc=5",
-   "published": "Thu, 03 Dec 2026 08:33:43 GMT",
+   "title": "新着情報“ステップワゴンスパーダスパーダ・クールスピリット”2016年式プレミアムスパークルブラックパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkbUtIMUVXcTYyanRoMEdTb3h6ckZJTkJwbTI2Zk8wZUQzek5TVVZYR2hINWNkdmd4VE5vYUg3SUNUN19pcDVYZjRuOEpTckIzYmtkMnhKclJZYW1fWVAyR2VBckRQaDRjQnk0MnNXTm9aa1VKN0s5UEMyY21LQQ?oc=5",
+   "published": "Fri, 04 Dec 2026 08:43:41 GMT",
    "score_parts": {
-    "recency": 0.746,
+    "recency": 0.964,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.574
+   "score": 0.639
   },
   {
    "source": "google_news",
    "query": "中古車 相場",
-   "title": "新着情報“セレナe－パワー ハイウェイスターV”2025年式ダイヤモンドブラック入荷しました！ - 中古車のガリバー",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOek1McWxTTENyVXlKaFQwUTZacjVoWFBwSTBWdTREbG5mVWRFTE8tdWJZV1Rxc3lOcmZMNlpVMzNOeU5uNzFSZGNzbHpIUVhVUC1EXzVicE43S2JxdEl3YlJFM0J6allSQTJSMndsV0MtY08yMDFTUXBwTmlFa1NYSE9n?oc=5",
-   "published": "Thu, 03 Dec 2026 08:30:40 GMT",
+   "title": "新着情報“ノートS”2021年式ピュアホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUDNJS0kwVFNrSTdhYmhDZVBSQkl3MG5qVF9SemEybmMyYS1WRWN2cjk3NGtzU1hHbzZwSEcxdnhiR0RjWk4wZWtSRFk3Rm1KZ1pmLUFQVldpTU9oY1lrclFVbVFHa2dSRHhJUEtNMU0tODI0amhJdGVmZlNKTnc?oc=5",
+   "published": "Fri, 04 Dec 2026 07:21:50 GMT",
    "score_parts": {
-    "recency": 0.745,
+    "recency": 0.936,
     "engagement": 0.0,
     "keyword_hit": 0.25,
     "theme_fit": 1.0,
     "novelty": 1.0
    },
-   "score": 0.573
-  },
-  {
-   "source": "google_news",
-   "query": "車検 費用",
-   "title": "「えっ、何これ」愛車の“小さな違和感”を放置した30代男性→彼女とのドライブ中、交差点で直面した“誤算” - TRILL",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TYVNmeHVsakxfZkE3czVSMm9nZmNsU1JnQ3V3aVBFZDA4bXlzTDBDNVlQSklSYzFHZmFyMXI4d253Z0Z6MzZqc1Z2a1JGSTQ?oc=5",
-   "published": "Thu, 03 Dec 2026 15:35:00 GMT",
-   "score_parts": {
-    "recency": 0.892,
-    "engagement": 0.0,
-    "keyword_hit": 0.0,
-    "theme_fit": 1.0,
-    "novelty": 1.0
-   },
-   "score": 0.568
+   "score": 0.631
   }
  ]
 }
