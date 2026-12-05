@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-05",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 196,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "〝ロケの達人〟高田課長はなぜ部長を目指さないのか？愛車は燃費リッター3kmのアメ車 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZTZrNmJEaXJWeGZGTl93RjlaMGs5U0dSZElTTXNwbnJ6d19mSjJzc2twSDhNVXBqVmxsUGxIWmRlVHRxOUV6Si1qSFNQdGdabUxucTFXQUdNa1R1Mi1EVHc0eVB1ZExRYnExZm5pQVR1VmgtWXlOaA?oc=5",
+   "published": "Sat, 05 Dec 2026 01:44:00 GMT",
+   "score_parts": {
+    "recency": 0.98,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.694
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "〝ロケの達人〟高田課長はなぜ部長を目指さないのか？愛車は燃費リッター3kmのアメ車（東スポWEB） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRWdoa0xJdUEwdjVTcjlqZ0NrVFlzLTVyUXJVQmItLUhubEFjRGpZdXRHVFA5SUNVay1rSlF5ZENoWXRyTU5kcWVYa2xSTHhvaEJDUGVHUWZzUUNpY1BFVktwcy03OGRfazZ5SzRqNEFPWGRSa1JabmMwLUExZE0?oc=5",
+   "published": "Sat, 05 Dec 2026 01:00:34 GMT",
+   "score_parts": {
+    "recency": 0.965,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.689
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「旧車好きがたどり着いた究極のハコスカ!?」RB28改キャブ仕様で楽しむ令和のストリートチューンド (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWxXRy1PTWhoeGwwYkRUVWowTzVEQTgtSmZZYTdLRl9kOFRuWU16RHJ6OGUyR2k1RWRXd0pTRUl6UUkxNUxhTVdfa2tLc25yX2dtOENBaTN1ekJfOVRIVHRVZjhUU2JfbDg4Rk5wbEdlRkNrUWpzaWh2cUM4MmtEVFhoOFdwd0JmdTRQbzBn?oc=5",
+   "published": "Sat, 05 Dec 2026 00:25:09 GMT",
+   "score_parts": {
+    "recency": 0.952,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.686
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「旧車好きがたどり着いた究極のハコスカ!?」RB28改キャブ仕様で楽しむ令和のストリートチューンド - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IemhlZW5oM1prVkx6ODRxU21uRC1ueVdpZ2JBT3Bka0l3R3ctc2ZFSG9hcUpwdEt2a3YwdG1vOHpYLVNhTmVib21DSE1JV0ZiajRtcUdfcmNVMVZoRDI3eDF1UXVMNk5R?oc=5",
+   "published": "Fri, 04 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.912,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【ツーリングスポットあれこれ】旧車専門の有名ショップが手掛ける、贅沢なカフェ！（Rotti.） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc3dLY1E5aGtFUEE0NHNoOG93dXQ3U2l4VjlWNkFkUVdUZENGSTRCbzZhazhhLWVLRUNkQm42endOV0c3MVJtS3RFWG5maWNxMEVEbUZPRkNZNlIxd05NWTVwbU10dGUwN3p0Y0J6NmZ0OWZCTVpNSlphcTFuU1ZiakNkOTN4YWV3?oc=5",
+   "published": "Fri, 04 Dec 2026 21:01:18 GMT",
+   "score_parts": {
+    "recency": 0.882,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.664
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｘ１sDrive 18i xライン”2013年式白入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUZ2ck1Rekt0RkpLdm1TSFVNSzg5UHFCYjc3REFjTGYzS3I3ZHhGLWxEVy1NSVN4dXE0S3ZYdXJucGRWLXhxYlNHWENzVDAyaS01UHA5MzF5Tm1vX0hZaWdxWVZZVXBpSWVuSHlxdmVhbGs1b3k4NHJ2cHk3d2F3SFVfUQ?oc=5",
+   "published": "Sat, 05 Dec 2026 00:27:33 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.636
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｓ５スポーツバックベースグレード”2019年式フローレットシルバーM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFIxTzdNeVBmbFNnTEEzdGxtNHEtN2pSZy1SX3NMOC1rQ085UkFTeGR1RmRPV3lGYUtpcFFnOHBseHlIUk9XTC1FUHdDdzZDeG5PNmNoVnZ6eWxvY0JweVlIRE9sMVZBak1oUDFHbmZkMXFVVFZpZS1WM1hKZHU2cTdrTQ?oc=5",
+   "published": "Sat, 05 Dec 2026 00:27:33 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.636
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“シャトルハイブリッド”2019年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80RDBWR0VaSzNHclFTaEtfZnU2WkU0bUNYRVFWMGpEbWZjMTlpSUVQLTJnNmlBOTlvdndwT1VkVnJSd3ZyQWt6dVpwT1hHUmhDVnVqTlNmUW5pYzFqV2V5emRRQWdPR2lGMVoxRWpLWVRQR1RSMXphdC16MkVucjA?oc=5",
+   "published": "Fri, 04 Dec 2026 23:12:33 GMT",
+   "score_parts": {
+    "recency": 0.927,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.628
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「しっかり仕上げてから売る！」マセラティからいすゞまで、横浜の旧車専門店のこだわりがすごい (FORZA STYLE) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGNJSXFkYzlFN1dYSmd1N044X01kel9nYi10M1ZON3FnS0hMc25yQjc4ZG9aRDJHMFlhbTgwVVNiUHMyck4zVks4MlVvTjZJVEVmcDRoU3ZGQ2VsU0UyTnZ1c0pDM180UnltRG8xVGpiODlXeG0wQ2RZNFdUdzVmYkNIQ2FtNXF3WFhBdXV3?oc=5",
+   "published": "Fri, 04 Dec 2026 12:15:04 GMT",
+   "score_parts": {
+    "recency": 0.699,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.61
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「しっかり仕上げてから売る！」マセラティからいすゞまで、横浜の旧車専門店のこだわりがすごい（FORZA STYLE） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tRlI0M1JJUGc1a29aYTVqTVkyWi15dmFOVjFVWFVPcE1yVmxIMHUxNjc2VEl3cDItM1RYMDBxS1JZcDh4LWYyc1B0cU01d2txSGJPaGdnQ1lXb1ZodVV5dDVTTVFDcG1JSXdFVXk1VlkyczQ5OVFPZ1dZX3RPX2M?oc=5",
+   "published": "Fri, 04 Dec 2026 12:00:37 GMT",
+   "score_parts": {
+    "recency": 0.694,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.608
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＧＬＡクラスGLA200d 4マチック”2021年式デジタルホワイト入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXFmTXYta05kZ0tmQW11cDNCNmxfMndVVkg4cU1ibkxTNkQ5TDA3UHZjZlJMTmNtV05oZVdqUTBzYlBtX3NKQ2p4NnZ0MDJlQWVaaTVyRHdhQkpuQkRlc1p0R3RNVVU0bVV6a0xGSEFQTnlvWVhHdHk5bkprajk1YW9B?oc=5",
+   "published": "Fri, 04 Dec 2026 16:26:41 GMT",
+   "score_parts": {
+    "recency": 0.786,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ムーヴキャンバスXリミテッドメイクアップ SAⅡ”2017年式パールホワイトⅢ/ファインミントメタリック 2トーン入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVE53SWZvZFF4aC1FbFdJV2dMRUh5NTVvQWFaQVFvalQ1bnRBUTQ3UW91WHM1UEZtRVFlQ3NoREFyUkVMenNfbHhJaXdQcm9qbG5Wc0lyai16bm9YekR1V1BpaERaeEN6LWZlX2MybXdETllWMUJMSGJldlozb0pqUzZR?oc=5",
+   "published": "Fri, 04 Dec 2026 16:26:41 GMT",
+   "score_parts": {
+    "recency": 0.786,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "紅葉見てきました！ガリバー熊本東バイパス店のスタッフのつぶやき G010131796277732634 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vbWs1Z0FDSVF0bUoyNFFabDFnaTlkTkJsdExhWlFVZ1RyOXNndmVkeVFxeG04X0lGOF9fQ09aeFF4ZzZqUmNJaWE1SWNLM2dhdTNkeUszZUVPVi1IRjdycDhHTEFTYkpMRk9TSEhySkxtQmpEekZ0a0t5S1lwZw?oc=5",
+   "published": "Fri, 04 Dec 2026 15:37:03 GMT",
+   "score_parts": {
+    "recency": 0.769,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "車の雑学クイズ！！！ガリバー熊本東バイパス店のスタッフのつぶやき G010131796351132161 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HRkZnMjRhQXFhRTdTLUJlWl8tUjJXSVUwcmI1QTROa0s3eVh5dUsxbTQ1bV9VZ2FUczhoN3hNWUloWTVCR2huY25UZE1oM3daSG1GWGF2WG0tU3JpU2xzbnM2Y1FCNEpEWHcxWVU0RVM4Vk82LVRZZEd6MkN0Zw?oc=5",
+   "published": "Fri, 04 Dec 2026 15:37:03 GMT",
+   "score_parts": {
+    "recency": 0.769,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "堺イルミネーション2026 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWko2NWU4dzhnNGlhZ2VwSjUxV0pmeW0zaFZsdndGN0E0VEpBRUJBOXBLSExoQWV5N1lPYmE4WFBuOUk5dl8tSWozTUxsQ3hLTmg4dno5MzBxUVBqYXMyZ3AtMWRyVkszYVI4SnM0NzQ5WDVPV1dxZ25yYTg3SmVwV9IBhgFBVV95cUxPS1ljRXhSaEpUYkc1YlBhU25LS2ZNZlVHMEdQdmFRRjFLekJQd1hoRkVsWnZXVW9tbVdaNkV0Tk05eGZDUWM1WGwzX1Z2aDl0S1hSaUtVYi11WmMyX0ZueUhJbkpuX2JJZy05TE1kaG9yTzdKV3laa0d1Q184OXRaWUVnRFJ3QQ?oc=5",
+   "published": "Sat, 05 Dec 2026 01:00:00 GMT",
+   "score_parts": {
+    "recency": 0.965,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.569
+  }
+ ]
+}
