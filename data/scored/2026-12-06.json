@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-06",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 186,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "足着きが良いにもほどがある…。超ウルトラ低シート高のスポーツバイク「AARアリゲーター」を旧車好きが解説 (Webikeプラス) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1FuX2FDWGIzRE1wV0dVUzZwa1RKZzN5TVNQM2hzTWFkN1F2M0RjbWV6Rk41U1l2NGhhSWVJTWQtUG9LTTA5dmV0ZDUxUzhMdGEycG13cS16RHZrczVBd0FIclY0VGN1d29JQ1VlTjNNRzVBSTlEUmphSDZiSGM1WVo5MkpVeXJXaUVzNVRn?oc=5",
+   "published": "Sat, 05 Dec 2026 23:44:35 GMT",
+   "score_parts": {
+    "recency": 0.954,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.686
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "足着きが良いにもほどがある…。超ウルトラ低シート高のスポーツバイク「AARアリゲーター」を旧車好きが解説（Webikeプラス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14aWEtRDMwZVhZWHZyVDB0UW9lTzRiQjVGM1dUVXhOYnBRekREY3JURG02cXBqN2U4anRMQ1hwZmZpUU40SUNIOGcwNTBLZjdPR1M3OTZHUkxuZ0E2Z0xaY2NicTFoaV9vZDZpSnNacVFueWhGRG45T1E5MW9NdUU?oc=5",
+   "published": "Sat, 05 Dec 2026 22:41:18 GMT",
+   "score_parts": {
+    "recency": 0.932,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.68
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "足着きが良いにもほどがある…。超ウルトラ低シート高のスポーツバイク「AARアリゲーター」を旧車好きが解説 (Webikeプラス) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQThMWUJ1bFg0WUt2WkVRSTYzZmh3RG9jb2pKWmxxUVd2QVlMXy0teGNTRjJmbzRWY1RNdmc4YWY3WjhOMEVISWd1akJXSXNhaTF4c3JlZ1RrYktRZE9SNGhGNWxnV0ZSZ3pwXzRtNTktS0hpTXdyMkdaMkFTQzZEQndmajJXZXNlblhKMjZ3?oc=5",
+   "published": "Sat, 05 Dec 2026 22:40:02 GMT",
+   "score_parts": {
+    "recency": 0.932,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.679
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "「おやじ！ もういい加減にしろって！」〈老後資金2,500万円〉を豪語していた71歳元公務員の父、高級車を乗り回した末の自損事故、43歳息子も大激怒（THE GOLD ONLINE（ゴールドオンライン）） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sSTBBUjdFT0UzVm9RUjNkWVoyc2RtMDhiVkZUVkhMeFoyWS1XSkJMNVN2aWhMOEtFZHo4eTRJSFM1VFVjRDNqaEVzcUV1ZlVEdlNGcGdzX3prUXdLSnp5NkNFTkV0Q1VQZlE0ZWktT3V5akNQQkgzb080ZUhEVXc?oc=5",
+   "published": "Sat, 05 Dec 2026 22:00:37 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像5 / 9＞時価2億！世界に1台だけ現存するバイクがここに！世界の名車・旧車が集まる大分・由布院「岩下コレクション」 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNcGtra2tXaFJJWjhZTEdfb2RzYmNiYWNzVFFwYkRZRnhBRUMzR1g1WmhZbjFXYjA0dkJUQXkwX1FraFhkaER0RWFPOTMyRzlXdllxRExpS2hVdVZzc3Q1alNRdTh3bVJ5WFpOaDc1VW42UnVjRTlKLWxNWQ?oc=5",
+   "published": "Sat, 05 Dec 2026 21:11:13 GMT",
+   "score_parts": {
+    "recency": 0.901,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.67
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“プリウスαS”2015年式アティチュードブラックマイカ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kanRrakdCWVdWLWpoZ1NPYm41bHhWUnlUTUdEb3hEU00yLXljMXhrRW1jTGc2TUY3VnIzRktfRVd6dWZBd3ZaaWR5WWtNa0dDVE9zV1gzczFxQ2UyQkd1SUI3WkJXcm5zc0FWWUhzVTI4Ylh5SFdRQ0tVOUEtVjA?oc=5",
+   "published": "Sun, 06 Dec 2026 00:52:30 GMT",
+   "score_parts": {
+    "recency": 0.978,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.643
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“オーラG FOUR レザーエディション”2022年式ダイヤモンドブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXdOS3NNMEZ5OEcwQmtieWNUQVhybDJfcTZ3dDk1anpfbi1MMUgtQm00bTl1emphcklLcW9zUFpFa2llcFVBeUFLa0pnZEFMenhwQWpBZFBMWk96Rk1nZk5TSTlHbnBlSkZZcXVQNGl4OWxPcnpKaXFmaEw4MmVjZU9R?oc=5",
+   "published": "Sun, 06 Dec 2026 00:28:36 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“クラウンスポーツZ”2025年式プレシャスホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjBvOENwWnZrWjEtcFlSNld2RWVWdEpIcFlUUG5GQV9XOUoxaF83NzRHSThHWFlLWlFpWjROLTZEUld1TFExSndBcVJiRkZjNTAzY2NrRFY5UHhJdTZ1dXFyZGYwakU0ZVA0eTJwcnJSVHhteUFfZ1I0NnBRSVhDVFJR?oc=5",
+   "published": "Sun, 06 Dec 2026 00:28:36 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "所ジョージ、おすすめの“旧車”「寝てたのが今掘り起こされたって感じ」 「家族に負担をかけない」で楽しめるホンダ“名車” - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGa2lHckc0Y2pySVZ4bWJKaWlzNDJZdFo1XzFhS3Y3aU8wTF9VampZd0J0Y1dfLV9WNHNidUEzUGtNY1Nrc3dMcXpxdHR5amVyQndaYlM4XzRYYmlFY1E?oc=5",
+   "published": "Sat, 05 Dec 2026 16:00:28 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＧＬＥGLE400d 4マチックスポーツ”2020年式オブシディアンブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qWUJKSHVxam9ONXpGVjZCSGd1NkZRazg5T1drSWVaNnNxU20xc3JTSGF5UDYzRnUwRFNKajZJam5ocGxWSC1JUzVEVE1GVW9WZGZXejNYZnN2bkh1a2MxWWx0VDZURWVYMllMTFFjUFktV2xwN3plQS1qc2VYNDg?oc=5",
+   "published": "Sat, 05 Dec 2026 23:10:02 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＸＶ2．0i－S アイサイト”2018年式クリスタルホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNmE5VkVlZ0pIekQxRVFUY3JGVm9qeHlDRDlBTHhpdkhGenFELVZFa1RCaHpnTmpwMk5tRmtGZmRlbzhGMlZia1c2WG92QjYxMU1wV19fYjNQcEIyLTVRN2U0aFhxMFVfd1JvWXJYRUZ6bEpmdGpPMVFLejFkZXpuUXZzQQ?oc=5",
+   "published": "Sat, 05 Dec 2026 23:10:23 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＣクラスステーションワゴンC220d ステーションワゴン アバンギャルド”2022年式オブシディアンブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55eEdSWm5Ed01JNWFLMGJIOUVtQ1JVQ1ZFT2FRd2J1bHVKNTdtUVdiMHVLck94amdTY1hrVGw1bzV1RGZWank3azZEeTMwaWs2eGtxdzRBZkxyckxUSWs5M0RFZzdGdUNrdGY0bFB3ZHRfNlV3YV9vWnpNNW91dVU?oc=5",
+   "published": "Sat, 05 Dec 2026 23:09:59 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "〈千葉豪雨〉冠水相次ぎロードサービス要請が急増 レッカー車もたどり着けず - 日刊自動車新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTjdyU0JDUG04bDdObE1SZjZWbmtlOFpQNkptNFN5QnNnVmR6b29xWkV3QTlUZE1aWGdvdXNaUDZTZFppR0VUdjFwdXpMLXdieVE?oc=5",
+   "published": "Sat, 05 Dec 2026 11:59:13 GMT",
+   "score_parts": {
+    "recency": 0.709,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“クラウンクロスオーバーGアドバンスド・レザーパッケージ”2023年式ブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzF1QkRkR1ltZ0hhcUJVTk5vdjVFRzlScmFOZnlROU8yZ01FSi1BWTdCS2ZJRV9zbzBtOTNWQ1F2LVkzWGtXR05STlNEUkF1TUYyeUFET3dOMDhQMng0cXpDYlA5R0d0VlNyRC12VlRaUG1jSzRrYmNuXzBMN0F0aEJ3UQ?oc=5",
+   "published": "Sat, 05 Dec 2026 16:22:41 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“アクアG G’s”2017年式ブラックマイカ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmhBNjMtT3FVQ280Ry1yUjJXS0tBVXJ0ZmRQbWJ1U2dCTWlvcERMSlE3UW5jNFRKNXB3em1mME1ha0RGZmdCd2VSVHhHeGdUYW5Hak13SnB3NXdUUlhwOEZmRk9GbzViRzdwZ0FCX0tQbkxXcjVhV1R0SUoyMVczbVZJRQ?oc=5",
+   "published": "Sat, 05 Dec 2026 16:24:41 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  }
+ ]
+}
