@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-07",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 95,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "名車オーナーでも欲しくなる国産旧車！ オリジナルを保つセリカLBを発見！ 【昭和レトロカーミート2026in蘇我】 - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nb1lkNTlhMHJ6aXdwNVFhLUdEeE9iZ0lDaDFMSzZUXzI2TFJZME45bE52WE5HdjF2QTV3bWltaXRSMDhMMEhnRmU5Mi1oQQ?oc=5",
+   "published": "Mon, 07 Dec 2026 00:24:00 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.689
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "何人寝られる？『懐かしのアメ車テイストがオシャレ！』なハイエースは7人乗りキャンパー仕様 (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcXdyZURMMFpoX3FvdHQ0V1B6UndweXRBeE9LOVVZX2U1MTBrajRUQXEwNlExMWVuXzBPZVRGeDJEeUxsNWZfTzQxWW42ZnVKYVhOMHg2OHVOYzdETGpxUjFITmo2NE5ybFZTSHhHLWVOSnZWZFFDOTRvaTZRTEF1clJ4ejM0MEJ3N2Y0aUtn?oc=5",
+   "published": "Sun, 06 Dec 2026 12:03:00 GMT",
+   "score_parts": {
+    "recency": 0.707,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.612
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "画像・写真 | 滝川クリステル、車で事故「相手の方が重傷」 所属事務所が謝罪、今後について報告【全文】 2枚目 - オリコンニュース",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53QWg2a0gzVWt5TEtNcGN4amNzYlAyYXhNWlNYZHhLSGxQbFlaMEpwMHlUZnltT2N5RmdmbnF3TW5QOUNUVjFqWGtHaUdOX1h6cFhXTlRWVVdpUQ?oc=5",
+   "published": "Sun, 06 Dec 2026 10:22:00 GMT",
+   "score_parts": {
+    "recency": 0.672,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.601
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "こんな旧車オーナーは嫌われる!? 整備士が語る困った依頼とは！ 愛車を守る「主治医」の重要性 (ベストカーWeb) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHBOQnlkS3pUMU93ZG83eHlad3N0bUVnUlNmM1U5V0ZwaklSTnBReV81RlVmZWRicnc4SmFybnNzZlVNYk1waE5oZDJiS1RMX19LRlQxa1cwbTdvTDY5UW5iLWtGWEJicjd4RHFLR05kSXFOYnNldzBfOW90OUZ5XzB2Umh2cHNuVHBRemVn?oc=5",
+   "published": "Sun, 06 Dec 2026 10:05:45 GMT",
+   "score_parts": {
+    "recency": 0.666,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.6
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "画像・写真 | 滝川クリステル、車で事故 息子と警備員をはねる 3枚目 - オリコンニュース",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45RUlMMGNGeUZQYTRKWnM5ek5sazhBVlRXUFNEQ0tYckNQX1dLaVlnVmo0TVg2T2lYcDZRZTFEYm41ZzdNVjAwX1c0ZnpBR0tPcmlkUzJLa3NOQQ?oc=5",
+   "published": "Sun, 06 Dec 2026 09:17:00 GMT",
+   "score_parts": {
+    "recency": 0.649,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "自動車の税金が高すぎる…JAF調査で96.9％が「負担」と回答、2027年度税制改正で自動車市場はどう変わる？ - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KaEFnb1ZUZ19WZnNsNzFGVG16dnZPQUtkOUFkazdDRmZ5TlU3aXFwaERJcEUxNE9XUW1CTDU0S1kxb3R3MHZzYUlSb1QzMmYzRTU4NnlvcHBSRmZKSV9zRlNVWldVT0UybUtsOGRKeGpHczQ?oc=5",
+   "published": "Mon, 07 Dec 2026 01:15:19 GMT",
+   "score_parts": {
+    "recency": 0.982,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「シルビアがパトカー!?」第三京浜開通で神奈川県警が導入した美しき追跡車とは？|Today's memoriesあの日の記憶 - JAF Mate Online",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PTm1fMDdreklTZkhIcnlvLWpSb002b19zbTBfUUNJT25sOXp4dTJMc3N1T2RzemVSZklBdGxiME1ZZDV2RmFIM1JGdDdzaW1vQzFLWlpqZEJxZFpBamJ6VjZR?oc=5",
+   "published": "Mon, 07 Dec 2026 00:03:18 GMT",
+   "score_parts": {
+    "recency": 0.957,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像12 / 22＞イチョウ並木を旧車100台がパレード！「トヨタ博物館 クラシックカー・フェスティバル in 神宮外苑」レポート - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vQ2hFOVdvYTFWWGdacmpIWmRrX2psdUlybTlFWUo5XzhndXJVcXVGZEZxMUh3by1HbVY3a2hTcE4tWHQwU3l3REFYcnBXenBCZnFXU1RSY0xRTGdCWmFHNmhISzJmeFpxcFE?oc=5",
+   "published": "Sun, 06 Dec 2026 05:41:22 GMT",
+   "score_parts": {
+    "recency": 0.574,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "＜画像9 / 25＞時代を彩った名車がずらり！クラシックカー in Nostalgic 2days【その2】全25点 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuZE9za0lfcjlmaXlGb0k5QzZ6cHQxYjNuTTMtYktfZGFiTEphdU9ndGJ6YkZ4aXRfQ3JHS3BTU25ZT3NhLVUtOVE4OXFhaEc5akR6d2VCcmtyZGNBYnREaEstbWtSU1BiWHc?oc=5",
+   "published": "Sun, 06 Dec 2026 21:41:32 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "＜画像11 / 23＞【全51点】超貴重な昭和の名車・旧車がズラリ！ 日本の名車コレクション［1/2］ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Kd1EwcmVkSXFWYkl3cWRtVzVyNXg2MzM4ejNsR2VncEJyWXlaVXF1U0J5b0xZZURhc0VjOFlaTEdZV2Uzenc2RGQ4OVp6dkdkeThRRTI2OE5vVmRrSURrUms5T2N1LUtiZXc?oc=5",
+   "published": "Sun, 06 Dec 2026 05:34:10 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「旧車好きがたどり着いた究極のハコスカ!?」RB28改キャブ仕様で楽しむ令和のストリートチューンド - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Mk1vRGF5cFZxUVRBaXVMUU5DRktvQzJaQ2laYjhKRjhiZVhuTVZFQmJtb09xM0plemZqVXVWd0hpTjMwSlBEZU9aaU54TUlwYlFONTVnbmQ1ZVpaVVBaam1kVl9LZw?oc=5",
+   "published": "Sun, 06 Dec 2026 05:05:11 GMT",
+   "score_parts": {
+    "recency": 0.562,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.568
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "セイビー、東京に自社整備工場開設 神奈川に次ぎ2拠点目 - 日刊自動車新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZ0U0eFN4UV9VQXBHbjNRQWdBSTkzdE0yR2tkUFRmcl8xQTdSODFtTklaZEtYT0ZXZjBCLVVwN2Q3RUpRV1VSdHdsdGhTLU0tNGc?oc=5",
+   "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.872,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.562
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中古車の実車確認なし購入が44.2％ プロトコーポレーションが調査発表 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oQnFGVFpSN19ZU1c1RDNDbGI2c3lTQWlmVkZKV0c2RlVxcmdpUmdLdzZTY1pKdF8tTWZCeU1FSDh4Z2VIcUE?oc=5",
+   "published": "Sun, 06 Dec 2026 10:11:56 GMT",
+   "score_parts": {
+    "recency": 0.668,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.55
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "「ライトはちゃんと点灯しているのに…！」費用節約で初めてのユーザー車検に挑んだ20代男性、検査ラインで青ざめた“まさかの不合格” - TRILL",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83eDVwOGUwSzR6cVFxTVVyVm9VdGtRYmZLamwtMGktVnJpVE1lc2VtWFFSVklRbW12MGFZdF9MakVaM2pfdVBqNW9sZThvYTQ?oc=5",
+   "published": "Sun, 06 Dec 2026 08:35:00 GMT",
+   "score_parts": {
+    "recency": 0.634,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.54
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "＜画像13 / 25＞時代を彩った名車がずらり！クラシックカー in Nostalgic 2days【その2】全25点 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BXzQ5V0VzTDNIWjlTR01QZy1KTTh2eXpQaGExZElnOWMycWdwQXNtOWxmT1JIV1YxeGFaUmJtcFF4WFJqX2M3T1B4cjhzczd2Z29ua0djbXZsM2h4SGxpMmItS29ZOEpyMkE?oc=5",
+   "published": "Sun, 06 Dec 2026 13:36:24 GMT",
+   "score_parts": {
+    "recency": 0.739,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.522
+  }
+ ]
+}
