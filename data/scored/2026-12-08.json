@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-08",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 216,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "【キャデラック】全長5.2mのアメ車フルサイズBEVはインテリジェントなアメリカンラグジュアリーだった［ヴィスティック］ - carview!",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFd6R1JnVU5NME5zRWtJa2FLMkhQamtfeGhWLWJsWDNvWU85M3VTSjNGd29lTTVVTS0yVmpocGEzTjFYN3Z4Y0NuaVdyTFVZNHFGdUQ0ZGZES0dhbmNJRHNHc0VEb295TU9mVzMwWWtJUnN0dXl6Q3NSajdHWE5rcmFHTE1yR1dC?oc=5",
+   "published": "Tue, 08 Dec 2026 04:14:39 GMT",
+   "score_parts": {
+    "recency": 0.944,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.683
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中尾明慶、希少な1964年製“アメ車”で爽快ドライブ 車愛が炸裂「結局1番楽しいしドキドキする」 - 宮崎日日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yM0xyUWVhRkFqZzZoSjlpQ3p4c0VHLVltOHBUaXo4c2J1UDR2ZktVTzY5WnFBNUNwUnJINmZuNlhxc1lCQXl5T1ZEUzdUX0RPOVpLaWtJMEFnMS1qY1VwTw?oc=5",
+   "published": "Tue, 08 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "中尾明慶、希少な1964年製“アメ車”で爽快ドライブ 車愛が炸裂「結局1番楽しいしドキドキする」 - オリコンニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTEFoLXBSRExxOFMySl9PR2o2bUxFZ0duQS1temVoQVNHMzNJcl9nekJURXFYajBGcW12ZjV4YzFLTVE0UlN4aDRKUGhjTTFQczRGUVN3?oc=5",
+   "published": "Tue, 08 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "中尾明慶、希少な1964年製“アメ車”で爽快ドライブ 車愛が炸裂「結局1番楽しいしドキドキする」（ORICON NEWS） - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObXJHVENpNGtFeEd4UTBRbjdFQW81SlJJYzBZVElrNF9faXhVVUJOTklTd3R6ckpGTlJRR3ZKMWpTSV9jWkl3cGRDbVprT2p6ZXRoSEtQZXdKRF9uS0MtUVVsWGhpVHR0X0UwTTRBRTdyNE94SVFwd2FfRFBYSkl6eU4ybjU0Zw?oc=5",
+   "published": "Tue, 08 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "関連動画 | 中尾明慶、希少な1964年製“アメ車”で爽快ドライブ 車愛が炸裂「結局1番楽しいしドキドキする」 - オリコンニュース",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90Q0tlYkJaVUstdzFlMW1hRDhwamZKTmFSRlRQRWoxOE9jT3NOa2VidXB2Q0l5cUc2SFFXRW1kZnY5MnE5QVpKTEdwWWNjY29zX3U2WDltVzYxaUlxTXRjWS1oclpEZTNnTWc?oc=5",
+   "published": "Tue, 08 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "画像・写真 | 中尾明慶、希少な1964年製“アメ車”で爽快ドライブ 車愛が炸裂「結局1番楽しいしドキドキする」 1枚目 - オリコンニュース",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lNXNhNFJPUTFYd0xLU3hzY1Z2cnE3LWtOTFVIVlVYUU5CaG5xX0VaZXV5eTY1c2JPVjRaSzQ2Wk44WkQwVG9KUmZPN2tYbVctSXlsTzBSeDZTQQ?oc=5",
+   "published": "Tue, 08 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "中尾明慶、希少な1964年製“アメ車”で爽快ドライブ 車愛が炸裂「結局1番楽しいしドキドキする」 (2026年12月8日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RWFJVV0NqWlJhT2Y4em9DMl9ZZS1aMmxrbHBLZXBaV05KRmpkNGt3TC1ic1R4b3ljbGs5MHB1U3ZZLXJOYnBaQThMQnkzckc1OXh1bmZsRzNFNlFWbkE?oc=5",
+   "published": "Tue, 08 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.908,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "谷保天満宮旧車祭2026が12月13日開催・旧車など190台・観覧無料｜自動車交通トピックス - JAF Mate",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yV25QS0ZzNDNncVdLWFpNQXZ0TmZ4M0I5UnZiYlNJZk8wVGVkM0VwbG9XbmNJY1hESmk0cE9ITzB1Mm5TNVA4RjBVREl4bW5ka1lnb0VHVkc0SE40Q2RjdGpWNWRlN25QdWRF?oc=5",
+   "published": "Tue, 08 Dec 2026 00:26:34 GMT",
+   "score_parts": {
+    "recency": 0.865,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.659
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ノートX”2021年式スーパーブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdndoWUVKMEdVN1dMcktyMkdmWTFnSHJQdEwycjJncGlWSVhqX3NWVklyeFYtSjVBaGxrbUhKazNSNFF6Um5YSFE1bXRObmpmYUJJQkx5WEhXaEZmM3IyTkRONDdPM0x1Y1RMODNhV2YxQkhSMS1aVnYyT2hyLW1VcHctNA?oc=5",
+   "published": "Tue, 08 Dec 2026 05:05:24 GMT",
+   "score_parts": {
+    "recency": 0.962,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "弥彦村が職員6人を戒告・訓告 水道料金の誤請求と公用車の車検切れ運行で - ケンオー・ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVeThvdmJycHB3cEoxUXdvRnBRVVJObjNjTmhRb2RrMmQ4bklxc0h2cEZIcDU3QXJTMmZWQzNrRUc3TXktbzloM1hB?oc=5",
+   "published": "Tue, 08 Dec 2026 04:49:11 GMT",
+   "score_parts": {
+    "recency": 0.956,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.637
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "スズキ クロスビーのフロントバンパーと左フロントフェンダーを交換しました【福井市 板金塗装・保険修理】 - www.goo-net.com",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sSkQ2WldiOVVjVGV1cVN2RnZCZEdsZ2JISFJTbFM0M3hPVWg3dnZ0LWpGLXU2azZkWnBEb1JmdXdrUm0wT0tSZ0VlRzR6UE5ycHB1UklJRm43QzlYcExKN1NiOA?oc=5",
+   "published": "Mon, 07 Dec 2026 23:27:30 GMT",
+   "score_parts": {
+    "recency": 0.844,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【OPEN】 １２月８日（火）営業開始していきます！ガリバー50号小山店のスタッフのつぶやき G009361796634182081 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjdjVxZlVBYS10bWxCb0R1QjBlRFhTdGR5QU9mV1BGMzRGMW5uX0RSRUZVYy1mMFR1Ri1xS3NmTDVNZk9PVm1OUV95SXZ3Wmx2eWdTRmY0NEpZb2pRSUl5NkJ5ZzE3SHlPNEVURG9jUE5valJWeExmb1RmMmo?oc=5",
+   "published": "Tue, 08 Dec 2026 04:02:06 GMT",
+   "score_parts": {
+    "recency": 0.94,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＭＡＺＤＡ２15Sプロアクティブ スマートエディションⅡ”2021年式ソウルレッドクリスタルM入荷しました！ガリバー朝日店の中古車入荷情報 G014071796689017280 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZeEd1eXFvd1k0N21Bb1k1Zk9RTUt4TmFjWE5aQWpfQi1NdDROamlKcG02ZUVfVVF5M3BPQ1EwUWFzdjJqUTVYcHplMGV4eWdocFNqWmhXNDFiN3NzdUJCY1FJQ3Z0WVlvSlNQakFzRVAzUjVyQng0OUliUHc?oc=5",
+   "published": "Tue, 08 Dec 2026 02:57:56 GMT",
+   "score_parts": {
+    "recency": 0.918,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.625
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "先週末も多くのご来店に感謝！家族みんなが笑顔になれるホンダN-BOXの秘密とは？ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxSUtaSjRPYjR3aXZidXlJT1lxdzBNX29nQTA4U2FLYXBQVm9EWk9yMUFLWkNibDMtNUxNZndmd1ZVRmRWMnlraU1wa1dPM051WEU5cGV4VTVfS2pRaXVzSWVOSkpkcXFwT0VxSXV5cmRTMXI4aXNoRFNKZ2c?oc=5",
+   "published": "Tue, 08 Dec 2026 01:36:36 GMT",
+   "score_parts": {
+    "recency": 0.889,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“デイズハイウェイスター X プレミアムセレクション”2018年式モカブラウンP入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KSnVsR2xYekJldUZhcGNHUUJ0bUNJUGdzTWVmMmlqc0FudGdDVEZTc0V4eGMzUXk0TDR2Z0tDa010TkUtLTlfUmthaUFXNmtYM0V4Z1d2dFp4b19sYzhEUXBRaGQ0VFM4bmZvZzlZQVg3dS0yY0dTR0l4bmhuUnc?oc=5",
+   "published": "Tue, 08 Dec 2026 01:12:13 GMT",
+   "score_parts": {
+    "recency": 0.881,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.614
+  }
+ ]
+}
