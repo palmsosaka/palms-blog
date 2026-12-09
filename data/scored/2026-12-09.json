@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-09",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 221,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【PR】【旧車＆ネオクラ好きに朗報！】レイズ「TE37V」30周年モデルに待望の14インチが登場！ 初代の面影を宿した特別仕様の中身とは？（carview!） | 自動車情報サイト【新車・中古車】 - carview!",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUFxYWFKOElRdFhfQUEtdklobHZNUUdxSFlOYm44RWVRQ1A2RTBWQlVTT0hVX1ZjbFBRYnJ1M2pvSGp5aVplRkFvWHFwQkFjamlwdDZlS3psYVREeHhWMlhKNGdXYlFGZ1hmVHZIT3B0ZU96cC1teVAyNlRCQzdXQ3h1b004dWVPVmhEcA?oc=5",
+   "published": "Wed, 09 Dec 2026 00:30:00 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.721
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "【交通事故の加害者に支払い能力がないとき】任意の対人賠償に入っていない車は約1割の「約943万台」自分の人身傷害保険で備える - LIMO | くらしとお金の経済メディア",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93eVlGWVBpYkhod0k5bk1PRE05bE14ZHN3dlNhY0N6OXFvdnZGdl84ai1CbV9NQkV1Yk9qMWplVld3X2ptRm1hUlh0U1A?oc=5",
+   "published": "Tue, 08 Dec 2026 20:05:00 GMT",
+   "score_parts": {
+    "recency": 0.811,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.693
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "テリー伊藤、“特注マフラー”を付けた1970年代の日産の旧車に大興奮⇒甲高い音に「昔を彷彿とさせる」 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JSDhlRENLZDl4UFJqd1BjRmV1R2RmRXJSMGRfUUtlSWZhRGdnWU1CRk9lSkxxNVdGN01MNXMyLXNsV243NkNsS3RmZDc3UDRCN3VvdEZONFlBSjF5VDVsckxJbXhwWS1PSVVNZFRuUGwzVEtT?oc=5",
+   "published": "Wed, 09 Dec 2026 02:31:00 GMT",
+   "score_parts": {
+    "recency": 0.945,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.683
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「GT-Rよ、道を開けろ！」旧車好きの夢を詰め込んだ600馬力のスカイライン・ジャパンがヤバい!! (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3lpTmlwQmVMYnRzNDEzbnR2dmtLM0tSU0oyNS12RVphdnlNbVNESG5xaDlMV0xqQzZqWlh4SzRHR0g5bW9GaVRTbENrZXo4RFJEU3ZZSVNPQTFQT3lhdk5FQndaRlB2LUtLcTdwNGxMQkdCQjc0cHIxZ044WTQ0c00zN1pnVEVqWlpiMWxn?oc=5",
+   "published": "Wed, 09 Dec 2026 02:14:17 GMT",
+   "score_parts": {
+    "recency": 0.939,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.682
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "テリー伊藤、“特注マフラー”を付けた1970年代の日産の旧車に大興奮⇒甲高い音に「昔を彷彿とさせる」 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXBKWGVIaW00YW01VXEtUTNNYWZmdFZQQWR5Zllwa0ZzWUdELUxnMlFJR3ZMdEhiSDRfWUlha29PRTNKZUhHb0NOU0QyVjI5SUU1VE9oMTBqNWdpa2xKZXRqNUsyWjN4b1RsZUNmMlExMUJXTGdDbFNmSEQwSXVnU3N5dUdEUjB2a29fNHc4VGkyOUF0YnlhdG53Y2tfVTVrTEVlZGh6WUk5SlRM0gGyAUFVX3lxTFBvTG5MU24tYXIwdGVvUXhlXzRjZVI1bXF2bGJFRWFicmRETmRJQzV4d2h0dXZhcDlSUDZlQ1ZpelQ2RmRoMHJURDZLZVZYSkVHNHZfRWt4eTNpOFNDQU9OZzFNQzN1SGdrX1lIYVZsVW9TZXZJa1l6LUMtdGdQeVV6Rzg2YkdyakU5eURwTF8yU2Q3ZXMtcWJSWU5EYkdrNlpjTGFsY2Zuc0xweDN2bTcxNGc?oc=5",
+   "published": "Wed, 09 Dec 2026 02:12:00 GMT",
+   "score_parts": {
+    "recency": 0.938,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.681
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「GT-Rよ、道を開けろ！」旧車好きの夢を詰め込んだ600馬力のスカイライン・ジャパンがヤバい!! - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MejlOZDZkXzBqNWRZMTN3MWVvOTRGOUVScEtLaGZWY0d4TFIwelFpTDJyYkxCMno2TFRiZS00d0lEUlVxUGZ2NGt6M0I3WTdYeVB5MFJrRHRhR1ljQmFxUUMxakU?oc=5",
+   "published": "Wed, 09 Dec 2026 00:52:50 GMT",
+   "score_parts": {
+    "recency": 0.91,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.673
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「GT-Rよ、道を開けろ！」旧車好きの夢を詰め込んだ600馬力のスカイライン・ジャパンがヤバい!! - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kX2VFb0NsUVRBUU9NSklxV19SY3Y0TU9iMW52NWF2VmtTd0k2aGJLOVBuV3VJUTZTaTZGT2NhaFZCd3NjZHV6Q2x0Y1NieE90Rkp6cWRFMHk2aG1ZakZ6X01MZ0g?oc=5",
+   "published": "Wed, 09 Dec 2026 00:42:59 GMT",
+   "score_parts": {
+    "recency": 0.907,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.672
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「GT-Rよ、道を開けろ！」旧車好きの夢を詰め込んだ600馬力のスカイライン・ジャパンがヤバい!!（MotorFan） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XcDE0b1I4amZBQXQ0Q0ozTDl5V2F5b1hfSDNEYU9SQUxlNXRNRXRmM1RnRXROVlRuenlFUTRSNGJOMHNuNkt4T09EMHlvbE1tU0RERnlhMEhNYnF3RnZPUFFJR2ttQUc5dXViYWRKVmVHb21kYkhOYWw2WVV0SzA?oc=5",
+   "published": "Tue, 08 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.861,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.658
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「GT-Rよ、道を開けろ！」旧車好きの夢を詰め込んだ600馬力のスカイライン・ジャパンがヤバい!!｜Infoseekニュース - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aZ1hHQjRPc0tCZlRxdlJIV3YtOWFxQ19iblNCc1BjWWtERmk2U3RkaWtlNkhYbms2UU1vYUtLOHBFZTdaOXVOTGtNWkZtcFZVZEhQZ2xEVkVUZkhHaWt2TDhFVG4wcmNT?oc=5",
+   "published": "Tue, 08 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.861,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.658
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバーアウトレット薩摩川内店の店舗ブログ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGtyWDZFYi0ybHZsSmVwMzBoOEt2VDZxMTFpRk9ubjlqYkxpRUJsOGVSYldDVVUyeV8xNmNvYWk1b1JUQ0lPeks1SmpEM25UUzVQRHRCZFBBZGlrWUtYMnNxUzlDZUZiME9LSjhta2dlWXphSDJVTjFQMmZwdC0yM3B1TFg?oc=5",
+   "published": "Wed, 09 Dec 2026 03:42:50 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｎ－ＢＯＸカスタムターボコーディネートスタイル（2トーン）”2023年式スレートグレーパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mZ3JYMHJ3dmFJMmdBSG01S2liZVN4WXlyLVBiMGE0RE9uWGJia0p4dE5qVnhtMDBQajhzVmhMY1lTN280N3E5bENjM01vVGJRWWVvWU55YjV6MmhiSmEtTy1iYkx5TVczcDEtQ2lHOTI1aVJtRlB0S0lkcU81dWs?oc=5",
+   "published": "Wed, 09 Dec 2026 03:34:52 GMT",
+   "score_parts": {
+    "recency": 0.967,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“タントL”2011年式ライトローズマイカメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclNGeUdhSlRMT0xNUFBrUWU1T0NRcVJkZDg5YTlra1BBMllOY1lEOS1sZFNuUnVINzVmUWdmeGdQQVF6WG43SHdreDFmWE9oRGU0Q285clNBeHUwVVNJSmlWTnE0NVZmMWVjVjN2dGZlLW1BQnhtR1lxUHZpMnBHeA?oc=5",
+   "published": "Wed, 09 Dec 2026 03:11:37 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“セレナハイウェイスター Vセレクション”2012年式スーパーブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3U2aWY2UEloN2xlUDRRVUN5MWRwTEJ5a1VtYTdEVGg0T29pSy1XdW96U1BpcjBZNXRYbG1nVGpobjBnc1NyTmJQX1RGSjhsNTlkOGIwZVlib0dxYU5fMkVNUUJOM2M0MnhDXzdPTVNRSVJHdEs2WlJPZnh2VHkzV2hITFA?oc=5",
+   "published": "Wed, 09 Dec 2026 03:11:39 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "【家計調査】車の任意保険料、60代の世帯が年4万7855円で最も多い。30代の世帯の3万2291円より1万5564円多く（LIMO） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84OG1PN3NSdTJDZWpiWENMMjZSQ1dNTWJwVXpPakswNDBMeDB5dGlBRy0xUXlrTjdiellYVTVqdENReWRkU2VBR0czQUVKYmFFZUd3UkRhLWdDR0kwSGZkNlllck51eDdfRzJWREI3d0FUcE9xQ2pobzdES1pwWVE?oc=5",
+   "published": "Wed, 09 Dec 2026 03:03:00 GMT",
+   "score_parts": {
+    "recency": 0.956,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.637
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "2月公表の家計調査で、車の任意保険料は60代の世帯が「年4万7855円」で最多。30代の「3万2291円」より1万5564円多い結果に - LIMO | くらしとお金の経済メディア",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qWXd6OFBwYk1fellaYkV1RlgwalZsRzkzSklleU5hLWpLdnljOVFpQWQwMy1odkVFUFloaXZtcEVjTVkwMGM3N0ZWZV8?oc=5",
+   "published": "Wed, 09 Dec 2026 03:03:00 GMT",
+   "score_parts": {
+    "recency": 0.956,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.637
+  }
+ ]
+}
