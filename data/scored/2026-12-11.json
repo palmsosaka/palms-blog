@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-11",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 207,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「11選 王道シンプルから無骨なクロカン、旧車風チンスポまで一挙公開！」【4型以降対応】いま買える！ハイエースおすすめボディキット［Vol.1］（MotorFan） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10OEdHVmFDRHVwRFhheDg5UEM1a3g5TnN5VUpKZnd6MmhZQ3NWZ3JBR1hRWlJwSHRvM3lrMmItbDlCUDd1NF9vX1B2QWlTSlhXLXc4OUxJb1VJRnZ2NVQ1UGgyWUdaRmI0NkdoaGVWazlnTHFXM0l4eXhQd3M5NUU?oc=5",
+   "published": "Fri, 11 Dec 2026 06:03:00 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.671
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「11選 王道シンプルから無骨なクロカン、旧車風チンスポまで一挙公開！」【4型以降対応】いま買える！ハイエースおすすめボディキット［Vol.1］｜Infoseekニュース - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTWZUMUhEMS1aQl92TnJmdV85Qi1kZG9JUnpyQVJHLU1xSUJwY3VzbWQ2cEtLcGZlbzh5RU9JbzZfajYteFFjRWVkcWhhcm5pWUJ4WlE4Q18wbk9BZ0FMcFFvSlVLdkFi?oc=5",
+   "published": "Fri, 11 Dec 2026 06:03:00 GMT",
+   "score_parts": {
+    "recency": 0.904,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.671
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "日本車は壊れないの前提だけど、アメ車やドイツ車は壊れるの前提らしいな | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41aG9jdHotaGhzTmVCMHdyZDRiN0tfbW43bkN6VDFfNGFEQlNEQU5raVY4SXB3TzhIU3NN?oc=5",
+   "published": "Fri, 11 Dec 2026 03:19:24 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.654
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "新山千春の愛車ランクル70！旧車風カスタムと夫婦キャンプ - JAF Mate",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Kcl9ZMXpVLVFjamRRY1NWSFBpUVo1bGhZQVZDR0ZrZUxYaU5YbkpsOUhDalVlakpzSWhUVUpFUFZpMDdvb1l5YmhIcUVhSnVmaTE1ZUdZQVhaTm5WbUZN?oc=5",
+   "published": "Fri, 11 Dec 2026 01:13:01 GMT",
+   "score_parts": {
+    "recency": 0.803,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ライフG”2010年式ピンクゴールドメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3VMaTFyNkFYVWd2M0Z5dWR4Y2VveWhFak92OVdIUEhYSlZ2MXVpU2drT1JrTEhhSW1YNDhkaWQ3OXNUSHlDaURwdzVFVnkxNndPT1ZEWmE3QmhUZU44TlhORkd5aHZYX0tIZ1JhQllsY2dQN3lIS0hMczc5VDh5b0RpUQ?oc=5",
+   "published": "Fri, 11 Dec 2026 07:22:38 GMT",
+   "score_parts": {
+    "recency": 0.931,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "LIFEHUB、折りたたみ電動モビリティ「AVEST AIR」「AVEST GO」を発売 車載や介護保険貸与に対応 - MSRweb",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGdXlsQ2FtZS1wNnFQZW1DNnlVT09jb1J2UFJiUHUtajdqM2FLWHN5WUVWdzROQWEtN1gzOGNCbUQ5dGY3ZmRB?oc=5",
+   "published": "Fri, 11 Dec 2026 05:57:22 GMT",
+   "score_parts": {
+    "recency": 0.902,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバーアウトレット外環河内長野店の店舗ブログ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TWEZYNGxaTXoxWEdPX3EtRGV0clFXdG1Ld2NfbHJ5ejNGQjJxRUxZeDdlOTRhNEZpaDNNd1VMSU5DemktYzJtMWhLblNWVFRrc3MyN3ZTYmRmSEYyUzZJN1ptUndrdEZPaklIdzVNcF9OY0haZ0dzMHh3MVVmSGs?oc=5",
+   "published": "Fri, 11 Dec 2026 06:06:09 GMT",
+   "score_parts": {
+    "recency": 0.905,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ジムニーシエラJC”2020年式ピュアホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zbm9QREIwNUVieDMwbUpEdTNKbGVDdDlPa1ZtNjU0Ym9wdHlDaFF5Z21rMWU4dWItWkE4SzdpRUFKOTFURFNBQkpCY1ptNll0RHRtNmE5MzU1VnZUX29aaGZRUjlaRHZNSmV5ekhQYl9VSFpXV0VkdFBaVzJoVmM?oc=5",
+   "published": "Fri, 11 Dec 2026 05:43:57 GMT",
+   "score_parts": {
+    "recency": 0.897,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.619
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ノアG”2022年式ホワイトパールクリスタルシャイン入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVnptOXJqN25YcjVBX3J4ZVZmcTFfdUt4b0F0QlgwYjNKNFVEdHdCSWlPQ2lEV3VzaE54bV9TMW5kQjJBcWFPMk5yWW9Gd3otM0N2Y08xNHNOSS04dmgwaFhBVlRHUnFXYU43dmRMQ3Q0SUNiYXhpNm4xWk55Tmc?oc=5",
+   "published": "Fri, 11 Dec 2026 05:00:04 GMT",
+   "score_parts": {
+    "recency": 0.882,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“トライトンGSR”2024年式ホワイトダイヤモンド入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uUWJWYXhuRUJyVjV6elhWVGVRVmVURmhUTU4xdndOQzVfVGVZR0ZaVmZDbmIxNW82RDJlNkFFbG0taEVrQlplWVF1VmE5NDB4QmJOYzBybVZmNU5MMmljUzBFSy1xX1RKUE50ZTNOeXk2QzVrNEtOd0RtNUlVdw?oc=5",
+   "published": "Fri, 11 Dec 2026 05:06:15 GMT",
+   "score_parts": {
+    "recency": 0.884,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ムーヴキャンバスセオリーGターボ eco IDLE非装着車”2023年式ファイアークォーツレッドM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb21KT2hYeXBWcmhJeDFtSE9KZkNiZVVwWU5Ta3d2cURQOGxPZTFDMkJSRnBXMzg1cmZzTGxSSjlvNmRQSHVpenJpUmZwNU02ZnVxQ1pmQ0pGSUMxeVNfOGRfSHk0X1pQZGx2TllQUWtYN3RYWXE0SjNpN1BxT0NIZVdCTVk?oc=5",
+   "published": "Fri, 11 Dec 2026 05:06:15 GMT",
+   "score_parts": {
+    "recency": 0.884,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ａ１スポーツバック1．0TFSIスポーツ”2018年式シャムベージュメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQnB0T1lHLVd0RlJNcUpEelptM0liNkxCb0VsWHdLUXQxWjdkNG43eExJNndDX3pGUDBIcFJUV1VfcXFyQ04yLUNORllKanVhM0Z3S2JnUkpLa3JEX2lKbGJVYk9hc1h6NjU4ZU5SZWhkR2R0dmtyMXJCd0ZyYko5ZERB?oc=5",
+   "published": "Fri, 11 Dec 2026 05:06:21 GMT",
+   "score_parts": {
+    "recency": 0.884,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“フリードG”2022年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkFVSzBGZ2lqWDNoWU9yMkFCQ1hpLUFOZ3MwWm5LcjZtV2pzMHJpMzNhNUx6QUJpa010NkMxTVpUUXdxcDFQbDVyd1RuTXMwaG11N2lhVW1FdlVOcldueEdRZmdlZlRZQWFsODg4cU15OEFQVzI4SXVNRkotQ29FWEpDcw?oc=5",
+   "published": "Fri, 11 Dec 2026 04:41:50 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｔ－クロスTSI 1st”2020年式ピュアホワイト入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUDNpM09RUW92eGlKTUNwOG9aNzBtYVJBblJLR0Y3bDFpa3ZuS1JaNGphWEhnX3NVWjNSQkwtTGhSY0YwdmhEVkhYMDFSV3FkenZpbGotdWNlMmp3WmJLY202b2pveEVuYzVfY1FVeUF3MDhJQjVxRVA2Q3hsUXVJUVNR?oc=5",
+   "published": "Fri, 11 Dec 2026 04:42:02 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー前橋南インター店の店舗ブログ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJQmlDclZBREVUMEItMGl5LTVhdUFsZWhfV0JjQk5xMExIY3NsUmphM3JOQ0pkQmpZcTBQd2lLcjVSWnNyRG54UGQyaHdjemk3MjFpTnl3MmY3bF91aWxFWmQ0ZnR6S1B3VHAwXzlFbmtSb2hNdnV2aEdna2RoLWM?oc=5",
+   "published": "Fri, 11 Dec 2026 04:27:36 GMT",
+   "score_parts": {
+    "recency": 0.871,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  }
+ ]
+}
