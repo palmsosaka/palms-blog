@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-12",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 205,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "神川町でモーターフェス スーパーカーやアメ車、国産旧車など70台 - 本庄経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2bmVWb2ktQXVIUDJOeDZtWnNkVnZZZGpOb3N4WEg2cXJ5dkc1NUd1MHVpWnFwN204cjFONmFHYkIyQjNfTWJXU25UcVpLT1FXam5z?oc=5",
+   "published": "Fri, 11 Dec 2026 16:49:44 GMT",
+   "score_parts": {
+    "recency": 0.626,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.688
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "「これぞ往年のキャルルック！」レトロポップなアメ車カスタムを全身に纏ったバモスは、もはや別モノ！ - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Wlg4N2RHM1c5THh5RVpOVVlTQkFMMmk4V2hEbmMyLVlLYVAxOUxmTEFVY1ltRElQV01FcjlENVdNbnBXMU9PSGZBLWFXS1BuWXhjTFNpR3pOR1lUb2FrMlZaSUNZcnM?oc=5",
+   "published": "Sat, 12 Dec 2026 08:47:52 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.688
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "「これぞ往年のキャルルック！」レトロポップなアメ車カスタムを全身に纏ったバモスは、もはや別モノ！ - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wd0FXUmp6MnZuQ2NmdE5sNU5DQXVzaWIyZmhYUDhhMTNlbkxwWWJ2X1RIWjVfQU9YZ0JUWkpPWWJITEVranV1M2RQakc0ZTBTSjR5R1czZEh0dVZESDVKZmJJRGZGclE?oc=5",
+   "published": "Sat, 12 Dec 2026 08:47:34 GMT",
+   "score_parts": {
+    "recency": 0.958,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.688
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力 (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVk5hbFF3VkQ5Rkd3MkppV2FCSzdPZm41cHJoVUdjNkltWnpZblRKZHRUaDE5ckJmclBPakVRQnFHSzBRejZlcDlYNTRJZk9LYXppMzBON1R4a2xtTzhfQ3dvVFc5MEp3dzNLSm01VEcyeDlnb2pFRkwzZkRXaGU0Wl9qTGFVOG5RSlUzQnJn?oc=5",
+   "published": "Sat, 12 Dec 2026 08:00:16 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.683
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力（MotorFan） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3V1BlRmszd1VXbTVKV2xXeVdsS3RnQ293N2p1VDBieU1KWHRfNl8yWWZ0bk1NSE1hTDl2b09haS1ZblNQQktwNVhhWDBlMGJwZ1dNZ25URl84N1dHay1VaThucEQ1SGRySUhyUWZ1ZTFRNzJFdEx6NWtlVDJrYmc?oc=5",
+   "published": "Sat, 12 Dec 2026 07:00:00 GMT",
+   "score_parts": {
+    "recency": 0.921,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.676
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、静岡・富士の旧車ショーで“1988年式いすゞ車”のカスタム仕様に一目惚れ⇒「一度は乗りたい」「これ欲しい」 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlM2E3MU5wWENmUDlaVlFUbXRGdm5XUzlEaGh3ODY3NjV1YkVEX2ZmWXZuNUw4UDVnYkI4U0dZQTZJMzVVeXFkaFNPakhNaWw2ZHRscm92Z0N2alFyYldpQ25pQVZVYUE1czM1Rk05WlNrVzRwT3h4OXkybWI4eVE?oc=5",
+   "published": "Sat, 12 Dec 2026 05:28:13 GMT",
+   "score_parts": {
+    "recency": 0.889,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、静岡・富士の旧車ショーで“1988年式いすゞ車”のカスタム仕様に一目惚れ⇒「一度は乗りたい」「これ欲しい」 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnZla3NwbkljQUhnaWVBT3V2N0x4R3Z1RkV6dDJBTkdqUmFmRTdpU01ESk1hY0RSZHJIRzdpdmVGZ0Vmc2h5ZUdobUYtLTBsSVNpUzRIWjVidUtINkc5Y0VMdVhxZlJjdFN6SGJhOUxkMlNnTFhGVXVwUHE5a0IwX3hnSWNIRkZBRC0xa2J3?oc=5",
+   "published": "Sat, 12 Dec 2026 05:28:13 GMT",
+   "score_parts": {
+    "recency": 0.889,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、静岡・富士の旧車ショーで“1988年式いすゞ車”のカスタム仕様に一目惚れ⇒「一度は乗りたい」「これ欲しい」 - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IWElNRkRIaGQwZGp3SjVjWnFJeXNQT3o2TzlWSmZaeEZseEJmeDZhNjZwclpzc290X09mQzR0R0JWX3YzdjFVSy1ndE5rLUxnei1tSVhhNFh5TVp1QkRSMlZGaGY?oc=5",
+   "published": "Sat, 12 Dec 2026 05:31:26 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、静岡・富士の旧車ショーで“1988年式いすゞ車”のカスタム仕様に一目惚れ⇒「一度は乗りたい」「これ欲しい」 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzMUt5NzUyU0trUThHR1ozYjRhSTFtWFZ3SzRLVG9OS0ZvcVl5NGNhdGk2N09OR2FHbXNYMW1nYXBUcm1VUVp0VXhkMHBJT2RBaXMyUVBESU9lcVhvU1VVd0dVdk9wMzNMYnpJNDY3eWtzZ09m?oc=5",
+   "published": "Sat, 12 Dec 2026 05:31:00 GMT",
+   "score_parts": {
+    "recency": 0.89,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.667
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【画像】田村亮、静岡の旧車ショーで“1988年式いすゞ車”のカスタム仕様に一目惚れ⇒「一度は乗りたい」「これ欲しい」 - ハフポスト",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOMEI1Q2NnMzFvSU5aazJfWXhWcEVZeFlVcXgzQU5kSXdwZTNFU2wyWHVjcGRxSXRyYmFxTE00VXE2YmpVdkM4ZUtYbVdIOWliUVR4NWhJVkF1ZkoxTzVMYzZRTzBjNDR1a1pXOTY3cDNKSEowMXBVQQ?oc=5",
+   "published": "Sat, 12 Dec 2026 05:15:57 GMT",
+   "score_parts": {
+    "recency": 0.885,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.666
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "田村亮、静岡の旧車ショーで“1988年式いすゞ車”のカスタム仕様に一目惚れ⇒「一度は乗りたい」「これ欲しい」 - ハフポスト",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3lzbjQyazJqUVo2VHZ5NVpfMTZXeXFEUjg1UzNPY0lkQ2xLZjhUMzFTcTZUSEV2UWpaaXJJYW1lZjlPekxMVllEM0ptTFc5MTYzejhodFpQbURhcWIxVUVNWmlScEV4Yjlhd240cWZfRnZUWjdsQWtVTTh4elF2eUw1QVJCeWoxYUNNQTVYYXgzZ0J4QXRjUG81TG1CSjFN?oc=5",
+   "published": "Sat, 12 Dec 2026 05:16:09 GMT",
+   "score_parts": {
+    "recency": 0.885,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.666
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力 - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zb3lPa05sOHJoYkIyTFRhd1JuTkp4ZUNfNTVTNTZ1WnVJbWxvVHg0MzZ3Y2hDUTJQVUEybmJHT3M2aFpZY2JOelh2ZGhJWnM3RW1KTW9TZWlYTnVpVW9N?oc=5",
+   "published": "Sat, 12 Dec 2026 04:07:54 GMT",
+   "score_parts": {
+    "recency": 0.861,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.658
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力 - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBocEhINjBBQmZMUEk4NkdiMWZ6N3Q1Yk9hTkZhVXowdUJ5ajA5cy0ydzE4bkpwMlQ5Z3ZLRVpSTlJYM2U0VjhjcXdOTWRaOHV5b1FGUU1Yd3JfRHlkaVVr?oc=5",
+   "published": "Sat, 12 Dec 2026 04:07:52 GMT",
+   "score_parts": {
+    "recency": 0.861,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.658
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力 - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OSW1fYldnaWJLZjg2eGhjQ3IxSy1pNHBwTTF0Q1Jsc0RSOVphcG81SkNoQm1fTnlCcE0xdDczdVgwTGx4T09lVW9sWlFjczRFT29aY1lya042ekxiTW9z?oc=5",
+   "published": "Sat, 12 Dec 2026 04:06:10 GMT",
+   "score_parts": {
+    "recency": 0.861,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.658
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "国産旧車から新旧スーパーカーまで多彩な250台が集結！ 第3回『伊勢崎オートモービルフェスタ』開催 約1万3000人の来場者が趣味車を満喫 - AUTOCAR JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hdkJ2RDlKb0lqb1RiUWlycjdsZ0Q4VHRhcjJWa2tiVjN4S05lZVdpZE0wWXBDOUl2bHBDdXF1OG1vSGNhU0JvLVNzZw?oc=5",
+   "published": "Sat, 12 Dec 2026 03:25:00 GMT",
+   "score_parts": {
+    "recency": 0.846,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.654
+  }
+ ]
+}
