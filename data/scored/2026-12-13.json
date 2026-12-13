@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-13",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 194,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "S2000や初代ヴィッツも旧車扱い!? 「旧車」と「ネオクラ」の境目は？ 税制13年〜世界基準まで徹底比較（WEB CARTOP） - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95VTB4dlJHMXdnVk9qZDdDMkFZVkVOdlhnblpNdVU4b3BEWGVaenY1OE1SdWR5TmRMRF9ZNVhBbmNqd2dSTDlMeFpmMHZ3ZTJ6d1RhMm81cXlzNlh0WmhVQmFnWUt4WF9WRFFmelFlZVBoNl9xX1lMamkzd1N2UQ?oc=5",
+   "published": "Sun, 13 Dec 2026 03:51:03 GMT",
+   "score_parts": {
+    "recency": 0.894,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.668
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "【旧いアメ車×ヴィンテージトレーラーの黄金コンビ！】レトロモダンな移動式「レストハウス」が快適すぎる（NOSWEB） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWlZvcWRtNVRySmU3WGRzRHhvZUZ2WmF6WnZDR2ZoRzFqOUwzUTV4X3RRU2ROZkpxbkx0SXBobzV0cEM0WHUxT3ZYRElPY1hmQVhaYTZKUEpGOE9PdzdtTXZQQXRremdFMDZwaV9BTzBKWVotc3RoWFdRSGk2MjlkMURRN1M0WUJXTWwydWpn?oc=5",
+   "published": "Sun, 13 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.878,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.664
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "S2000や初代ヴィッツも旧車扱い!? 「旧車」と「ネオクラ」の境目は？ 税制13年〜世界基準まで徹底比較 (WEB CARTOP) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3Y2QXhUMXhsNUNDWjhERlZtejc1UnVUN1hmQXVwRG5lNjJmbGZ1V3otcHNzdjV6YXVtdW83SVctRXdYc1Y0LVBPdnpmclgtT1g5ZzNfWDBVcW5lbUVYYnJmVmZqOUc4RVN4V1ZvNXFWNWlybzhDSnR1YzlRMEJtVVJaZnJhU2NQbGhsRGt3?oc=5",
+   "published": "Sun, 13 Dec 2026 02:51:09 GMT",
+   "score_parts": {
+    "recency": 0.874,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.662
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "S2000や初代ヴィッツも旧車扱い!?　「旧車」と「ネオクラ」の境目は？　税制13年〜世界基準まで徹底比較 - WEB CARTOP",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16Mk5Ebm0wWUZXOTAtaHZqczI5bkhJbl9LZ1VLdHBiUU5Hc0FVSU94OTVlX1BRd3J6VGdJUzJ6bHlfLWROUktlYWZIRzBSSHBnNjBxeWkyTzTSAVhBVV95cUxNejJORG5tMFlGVzkwLWh2anMyOW5ISW5fS2dVS3RwYlFOR3NBVUlPeDk1ZV9QUXdyelRnSVMyemx5Xy1kTlJLZWFmSEcwUkhwZzYwcXlpMk80?oc=5",
+   "published": "Sun, 13 Dec 2026 02:40:12 GMT",
+   "score_parts": {
+    "recency": 0.87,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.661
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "S2000や初代ヴィッツも旧車扱い!? 「旧車」と「ネオクラ」の境目は？ 税制13年〜世界基準まで徹底比較 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dVEwRE5FX0RaV2IxRDJkcWZUMEhTaHVZVFljNVhTSnJwb3RrdldsYWhrTW5pSGJ0Y1RGQVN4Qk1aR2xjTzVja0hXcG52TzkzV2U5Y2dXSThmdTFUek53?oc=5",
+   "published": "Sun, 13 Dec 2026 02:40:12 GMT",
+   "score_parts": {
+    "recency": 0.87,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.661
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車ファン必見【セイコー×スカイライン】60年代製ベルマチックの文字盤にある“88”が象徴する往年の名車とは｜菊地吉正の時計考 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOV92VHdvSGZIN19uMV9US1RsdE5laFVVNTA2cU1QXzVmY3gtcGZSamlZWnBDa0laOGlZaWh2MmpNaUttbl92THN0dXpfLTU4T0RnbW4wN0pxek1vWGdSTkJzM0hsb3FTV18tTmFSSEdvWVp2eWIzd254aW52cnI4enF4M25rNlBUWEZhTFRR?oc=5",
+   "published": "Sat, 12 Dec 2026 23:34:09 GMT",
+   "score_parts": {
+    "recency": 0.805,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "張り詰めたガリバー帯広西七条店のスタッフのつぶやき G014271797121425000 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1makNjSDVRMUtlT3FMMExTdFlnWDBzODZBdFNza2ZCejlpX1hvR0tBSUhkVG9mSFY3cVQtVDllWFl4LXRmdWJwSy1CN2JwMTFTMHZiSFFiWGVkTHBPTEcwNktrQll2anBOZG1PandTdFRHLTJVVnlvLQ?oc=5",
+   "published": "Sun, 13 Dec 2026 07:26:13 GMT",
+   "score_parts": {
+    "recency": 0.969,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "【現場の状況】交通情報 東名高速 横浜青葉JCT～東名川崎IC付近 車線塞ぐ横転事故で規制渋滞12月13日 - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XalpPLUxFMkJuMXZOSTRIREx4TGtwS3NPUXFqTWpyVkhWNHhyS1VIQlhHWHVFdW81d1FB?oc=5",
+   "published": "Sat, 12 Dec 2026 22:41:02 GMT",
+   "score_parts": {
+    "recency": 0.787,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.636
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車ファン必見【セイコー×スカイライン】60年代製ベルマチックの文字盤にある“88”が象徴する往年の名車とは｜菊地吉正の時計考 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42cURIV2ZrX3F1MEZ4U1UwUkxaX2VpSnlnTHd2MU9pY0pmd1Exdl9qRy1QMXNJZktObVBzYTVQdHA1M2hPTklKb1F6Zm1aNVQ0YjNicG43U1I5dTlOOF94STRJeEp1bnpRUGZYNFNEb2FjRURDV1piT0tMa003VVU?oc=5",
+   "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+   "score_parts": {
+    "recency": 0.783,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車ファン必見【セイコー×スカイライン】60年代製ベルマチックの文字盤にある“88”が象徴する往年の名車とは｜菊地吉正の時計考 - Watch LIFE NEWS",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QVFhhNWtrQ2tJUVVYMUdSekx4Uzh3cGRNaW9TZzhNMWlZQl9hWVFWc3duOHlBQS1iREJwc2pRbnNVYmtNZWJSYmNDQnhEWXByRE1Xek40MEFzdGpuRThtOFRUdFhveE1aNDdxRQ?oc=5",
+   "published": "Sat, 12 Dec 2026 22:10:42 GMT",
+   "score_parts": {
+    "recency": 0.776,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ユーザー動向から見る中古車購入2026 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KMUV0WlVZZ0lmWW5kQlB4WGg5NXlfRlVwWEdtUWZlOVkwbkFiTW1ERllRVUZINmZoeDN1U3RsWC1kOUdFdUsyaXRVNENJNkpZSC1Da1ZhUVpnUGdGQk9FUlJYRUlZUFQxal9PQjZ0OUFfMHNG0gF6QVVfeXFMT1RzZUVhQ1hvb3dqbVVmZWZEX1I5bDlzNVVZd2o0WVBmX1UyUXlvSmVlX0lFYzVjTlVmYjVMZFJQV29pMXZTcTQzdnJUNzRsdDRMc2xWRkw1eFZVN2xDbUdKR2xyQ3RqTUdtaGRpYXQyWmhPMHA5MHFuWVE?oc=5",
+   "published": "Sun, 13 Dec 2026 01:00:00 GMT",
+   "score_parts": {
+    "recency": 0.835,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.6
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像24 / 37＞【写真特集/国産車編】ホンダの第1号車や歴代CB、YDS-1、マッハ、コレダ…バイクの名車が集まる「岩下コレクション」全37枚 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pdG1qLTNaRXgwWERLZGY4dG1UU3BUbTRrS250U3dWb2JFaTZWeGxlalcyNFhWTk9aTWkySWhzV1JBTzNTQmJoNkFkZVJ4dEJFVThqczZKNFpPRW92Q2dwcWtidERCTHlwV3pKaVNhWnYzUHRsdkRQNlN3Zw?oc=5",
+   "published": "Sun, 13 Dec 2026 07:03:25 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像29 / 37＞【写真特集/国産車編】ホンダの第1号車や歴代CB、YDS-1、マッハ、コレダ…バイクの名車が集まる「岩下コレクション」全37枚 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xejNtWjI4WV8xWTl0c1NmZjd0bXA2TlFxaDYzNDNuSE4yQXZFaDFIYllxRnk4ZnlnU2xpODhPNW5yVFNWMU42SVNzblZndnBvbXpyN3BHZjlNblJvNTNCcE04eUhfSkE4M3B6R2ZtY01GN1lqZXgtSnByQQ?oc=5",
+   "published": "Sun, 13 Dec 2026 06:09:14 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "28年ぶり復活の\"新型ちいさな5ドアハッチバック\"「ルノー・５」！ 旧車デザインがイイ「新モデル」どんな車なのか - くるまのニュース",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jbTRjX004dUt3OVVJNEhWcnN2ejhjN3hzVmMzbWswVkxPdTZDY2NHNmF4MlY5bzI2emZCZ3cyQzlQajFzMU96YXIySQ?oc=5",
+   "published": "Sat, 12 Dec 2026 12:10:00 GMT",
+   "score_parts": {
+    "recency": 0.568,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "28年ぶり復活の“新型ちいさな5ドアハッチバック”「ルノー・５」！ 旧車デザインがイイ「新モデル」どんな車なのか - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTFSSE4zR052NndLak5KaHBzdzVKcGFMUkF2eXFyTGpDMUdkYXFpRXlnekVqRXI5VXVGcEhhVVZwazNLSjhYSHVrYURQTU9RX2k0Y3VnamV2ei1rNkN6WXJGbG51UkNadnJqRkxuX3B2bzJwYXlnRnYwb2ljUnlwWmZFV0l0QkJq?oc=5",
+   "published": "Sat, 12 Dec 2026 12:10:00 GMT",
+   "score_parts": {
+    "recency": 0.568,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  }
+ ]
+}
