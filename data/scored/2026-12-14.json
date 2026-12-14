@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-14",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 130,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "自宅の前に知らない車、邪魔だからレッカーで動かしていい？ 弁護士に聞いた - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZOVpEeVpQWmFUV09HeUI4TTJPN1JXV2lfQ3ozT2h2Tnl5eWxDcnhMWU4xVFE5UmxfTUxoWTcwRGF4ZExneExvcE9XRllpaW5CdE05RVBXbFJ2UG5TWU42N3hPcmNqYWFiMnQydEJCUkdIZk0xcG81cXhWMA?oc=5",
+   "published": "Mon, 14 Dec 2026 09:03:19 GMT",
+   "score_parts": {
+    "recency": 0.997,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.699
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【旧車と共にある人生】精緻なる機械との対話— ホンダS600に宿る原点と審美眼…カーオーナー・大橋利夫氏 - CAR CARE PLUS",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SeGdoWHlqeldDSnlvX2JZb1I0UFk3OGh2OE5QWm91UnE0Ti1TUlVaY1hHRGY4YmN2SWxaOXdIcVBWUEI3Z0dhMFJTUk8zeFptd3U4ODhKSFdHWmFxLWV1MTBn?oc=5",
+   "published": "Mon, 14 Dec 2026 07:24:21 GMT",
+   "score_parts": {
+    "recency": 0.962,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.689
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "ランドクルーザー300の維持費はどれほど高い？ 3年間の保険・車検・税金を実額公開 - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yZmloYzR2UGJZa05MZlB1b01RMVptZ3U4cUwwSmJsV2JqX0Vmd1hDcHFrbE9OX1Bhb2dzQTNISFd3dG5LalM3OTFwZWVucUQzeC1sRGE2aw?oc=5",
+   "published": "Mon, 14 Dec 2026 02:45:00 GMT",
+   "score_parts": {
+    "recency": 0.865,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.66
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "ランドクルーザー300の維持費はどれほど高い？ 3年間の保険・車検・税金を実額公開（ベストカーWeb） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzlzZ1dtVzdTdXVWR2pBM1hybWxtRzdFd29GWGJ5N2VseG5HbkpZTkhpbmgzcGk3VmxsN3RHOHdFeGVRaDhWM1ZKaHRmYVdEMmRJMmVraDZoVGVrQWl4MEFycDRmM1Nxbk9Ccmpob0ZpbmtQZGQ2RUI1cHZZU1JKbUJYaGVRMG12?oc=5",
+   "published": "Mon, 14 Dec 2026 02:45:49 GMT",
+   "score_parts": {
+    "recency": 0.866,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.66
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "たくさんのご来店ありがとうございました！！！ガリバー1号静岡清水店のスタッフのつぶやき G011221797212464758 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DWUxGb0JvVGtoc3ZiN0F6WUJ2alFaZXdKdjZ2YnJUc1ZYQlg5MHRJZmVUTUY4c1ZhZnlPUDRVSzYtX3prREotOUpYVkkyRHJXbEtSdWFjUmlsREZ6czhpVm9CcHVMUnRfeTZQVHFJeEhOY3VtbGlqd3RNMjVKdw?oc=5",
+   "published": "Mon, 14 Dec 2026 07:27:28 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "中古車情報メディア『カーセンサー』新CM L'Arc-en-Ciel結成35周年を祝う特別版CM完成 名曲『Driver's High』のオリジナルMVを使用 - MOTA",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93QkdjR19uZ3hPdlFQQ0R0VlhPdkFzUllBSHU2QXBBTkpWYzlEeVlRWFZ6aGFnM1d3ODdZdXB6MC1zYUZGSDJiN2Nn?oc=5",
+   "published": "Mon, 14 Dec 2026 03:07:49 GMT",
+   "score_parts": {
+    "recency": 0.873,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.612
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "車検・車庫証明不要、普通自動車免許で乗れる「3輪バイク」！ 買い物や通勤、農作業にも使える ブレイズ「EVトライク」全カラー入荷 - くるまのニュース",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yaExybnRUNmpqRlRSZkUwR254QzQ0Q1Vkczc4YXAydWktektOWTRxV2pSSHdWeGZZRjRNbDRmNWZhN2hpRjZ5d1FxWQ?oc=5",
+   "published": "Mon, 14 Dec 2026 02:10:00 GMT",
+   "score_parts": {
+    "recency": 0.853,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.606
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "車検・車庫証明不要、普通自動車免許で乗れる「3輪バイク」！ 買い物や通勤、農作業にも使える ブレイズ「EVトライク」全カラー入荷 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zQjB6bzFrYTFLc0lBNnZNVDNxUThZSEFySTBHcDlINDAwTkQ4RzRrN0w1bm1iYjJDS1l1UWVsQmxnTmRzRzl0c0wxTEhnQWstT2Z3Mkd6QWVZcThkWjUyenRael85aURYSEJR0gFrQVVfeXFMTjNCMHpvMWthMUtzSUE2dk1UM3FROFlIQXJJMEdwOUg0MDBORDhHNGs3TDVubWJiMkNLWXVRZWxCbGdOZHNHOXRzTDFMSGdBay1PZncyR3pBZVlxOGRaNTJ6dFp6XzlpRFhIQlE?oc=5",
+   "published": "Mon, 14 Dec 2026 02:10:00 GMT",
+   "score_parts": {
+    "recency": 0.853,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.606
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "韓国の中古車市場、年末に価格下落…Audi Q5が7.56%急落し「4,000万ウォン台」崩壊 - BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQTDVzRU1OazM3UHhFNkRRbWlMUVpVRXhPdXU1M1RzOEpqa0VLTXMxYWtHQlY5Q21YMlc4dnlqQ1k3VWVUdG1wTV9pcWpGenRUeXl0UGIzTVVjZW9TTHZhVXNkV0ZIdmNZbmZRbGt3ZkJ6RGt2?oc=5",
+   "published": "Mon, 14 Dec 2026 00:35:00 GMT",
+   "score_parts": {
+    "recency": 0.82,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "newmo、大田区で自動運転タクシー実証へ - 2027年後半に有人乗車を計画 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLNUg4d1ZUSEU2dktPelVyS1FobkIyZ3lTTktFQXBDZm9UbnVhMHluMmJySUJRY1pkTnhWMnJxeWExOU1pY0tLNkVzLTViWFJoTmp6d2todWhKZjc4UGVfU2t2azZUN284?oc=5",
+   "published": "Mon, 14 Dec 2026 08:15:13 GMT",
+   "score_parts": {
+    "recency": 0.98,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "「アウディQ5・メルセデス・ベンツCクラスが4,000万ウォン以下に」…12月、中古車相場が下落 - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42Rmw5WnRnMGd6RUZHcUVPWGZmdTFuOHZFYWIzTTlWSnNpN2Q0X1lNNXgxbm4zb0pBREdMM1lZMEoyTFBuR1BiZlY5OXVEREJQazV3?oc=5",
+   "published": "Mon, 14 Dec 2026 00:16:33 GMT",
+   "score_parts": {
+    "recency": 0.814,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "「車両データ」を握るのは誰か？ 完成車メーカーの囲い込みと小規模整備工場の生存危機 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zdkJPWDFiNF8zUklDandvVDhHNXdjVUpUOGVoRXZ1bW5lSWJ2NzBKNURPbmZuVklrN0pDTVNEQWJtUHNSczVtSk1pZVpwSjJrOUxBak9HMUt6cjhpZmo1NENPOUFialQzSXRBeTZ3?oc=5",
+   "published": "Mon, 14 Dec 2026 05:51:00 GMT",
+   "score_parts": {
+    "recency": 0.93,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「新車なら約600万円」三菱アウトランダーPHEVが中古車サイトでは…新車コンパクトカーよりも？“意外な光景”が明らかに - TRILL",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TVzQ5NUxUMGdHTEQ5ZG5UZHlxUDFjMU5CS25kbzB0Q0YweE83Wmt5V05GUXg3NVBWczkyd3Z1ekw0UWFiSnc1UW53ckVhazA?oc=5",
+   "published": "Sun, 13 Dec 2026 21:35:00 GMT",
+   "score_parts": {
+    "recency": 0.758,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.577
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "「もう普通車いらないかも…」 新車121万円で\"30万円\"安い！ 車検＆車庫証明ナシの「\"3人乗り\"トライク」に大注目！ 特別に\"豪華装備\"なVF「アーバントライカー」 - くるまのニュース",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ajcxRG9aakJRUzYtRWZMZk9JMHNSRGpBSVMtM2EzbWV1T1BvcGFJSFNNcjZVOV9TT0k4MVNvUVJJZ3JmYjZoMlA3Yw?oc=5",
+   "published": "Sun, 13 Dec 2026 21:10:00 GMT",
+   "score_parts": {
+    "recency": 0.749,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.575
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "「もう普通車いらないかも…」 新車121万円で“30万円”安い！ 車検＆車庫証明ナシの「“3人乗り”トライク」に大注目！ 特別に“豪華装備”なVF「アーバントライカー」 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96SF9rZGt3ZWItRDByOTRTT3c4MEdNRkROay1FOVRsMmo5Mlhvc0ZyUy03QUtxS3hENmxzV3RIclV6ZXh6RlFmTHpPTUx6R1prekR3azVqekJiWEM0NWd3ZGdsOTFTWjZpMzRV0gFrQVVfeXFMT3pIX2tka3dlYi1EMHI5NFNPdzgwR01GRE5rLUU5VGwyajkyWG9zRnJTLTdBS3FLeEQ2bHNXdEhyVXpleHpGUWZMek9NTHpHWmt6RHdrNWp6QmJYQzQ1Z3dkZ2w5MVNaNmkzNFU?oc=5",
+   "published": "Sun, 13 Dec 2026 21:10:00 GMT",
+   "score_parts": {
+    "recency": 0.749,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.575
+  }
+ ]
+}
