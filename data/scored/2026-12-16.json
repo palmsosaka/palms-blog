@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-16",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 216,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "岩城滉一、愛知のイベントで1931年式の“激レア旧車”に乗車⇒「俺が生まれる20年前」「日本の財産」と絶賛（ハフポスト日本版） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDdzNPd0lzNTdObTNMS3VJOXNEeF9WcFhOU3NBUXFMYy02Vkp0NWdtcC1kUlhLZGRXNjZsZnpFdVprMmxadmp0MnFKTVBNd1lIUzZMcGpNT3N0enZPVTAtenJNWWE3QWthUUVQNDJwWGVNV3ZWR0F0U1AtWm1mSGM?oc=5",
+   "published": "Tue, 15 Dec 2026 09:15:43 GMT",
+   "score_parts": {
+    "recency": 0.878,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.663
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【画像】岩城滉一、愛知のイベントで1931年式の“激レア旧車”に乗車⇒「俺が生まれる20年前」「日本の財産」と絶賛 - ハフポスト",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01clFYX0x0Nk5nRTVmT2tERWJXVU5CLS1RZkxGb2ltak80NFdBcXlwdDNSajUxVERlekpMZmNORi1pY0NHLVhtb3poNkE1dUVvLVVMWXBVR0xxbkJzZFN0SUJVZDlEeU1yNW1VQ3hGNlZVdUtSWWpvWg?oc=5",
+   "published": "Tue, 15 Dec 2026 08:03:01 GMT",
+   "score_parts": {
+    "recency": 0.852,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.656
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "岩城滉一、愛知のイベントで1931年式の“激レア旧車”に乗車⇒「俺が生まれる20年前」「日本の財産」と絶賛 - ハフポスト",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdRd1g5aEc5dndUQTMxWUdxZ1RlaXZOd011TFlSOFBVRGJwd1p0LWJSQVJWSnpQOENoYUoxWEI4R1ZZREM5MWZvckUzb2pwcTRnQ0g1VllIdzA1UXVNZWNVWUhXSU51ZTNyaEgyWXRHYy1KU1JWcmVzbWtGOW9hLU4wZFdRdjZJRnFIdDNBbkhuX1hCeFZWVnF4VmhPZllL?oc=5",
+   "published": "Tue, 15 Dec 2026 08:03:11 GMT",
+   "score_parts": {
+    "recency": 0.852,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.656
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像ギャラリー No.003 | 中古車の仕入れから修理，販売までを手掛ける経営シム「Flip City」，日本語版トレイラーを公開。2027年1月29日にSteamで発売予定 - 4Gamer.net",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTUyVGlmcUFnSlZfeWZMZzh2ajR3aS0zdC1fQUhSQnNXc184alV6aElLcFpCV3FNa3JLa25TUGYyYngyVjloUDdkYmdjZmlVUlJ1aVM1RlR6eGJvUzdfSHpOdWFYdlItNWw0SGN5T0ZRUVlpUTBsTVRTX2pXQW02R3Fn?oc=5",
+   "published": "Tue, 15 Dec 2026 07:43:33 GMT",
+   "score_parts": {
+    "recency": 0.846,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.654
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中古車の仕入れから修理，販売までを手掛ける経営シム「Flip City」，日本語版トレイラーを公開。2027年1月29日にSteamで発売予定 - 4Gamer.net",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBONy1CVzdfdlplY2xlVHlscmZ6TWZ3VVdERG5HYkJ4ektmQXBwQkl6aGJEcHhNVjh6ZHRTaWNwcWtWcFB4bVU2UzhfcEtCUWl0UHpPQjFyVkRKNndiWDJXeHBuUQ?oc=5",
+   "published": "Tue, 15 Dec 2026 07:38:54 GMT",
+   "score_parts": {
+    "recency": 0.844,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.653
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力【写真・11枚目】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBocEhINjBBQmZMUEk4NkdiMWZ6N3Q1Yk9hTkZhVXowdUJ5ajA5cy0ydzE4bkpwMlQ5Z3ZLRVpSTlJYM2U0VjhjcXdOTWRaOHV5b1FGUU1Yd3JfRHlkaVVr?oc=5",
+   "published": "Tue, 15 Dec 2026 07:21:24 GMT",
+   "score_parts": {
+    "recency": 0.838,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.651
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力【写真・10枚目】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zb3lPa05sOHJoYkIyTFRhd1JuTkp4ZUNfNTVTNTZ1WnVJbWxvVHg0MzZ3Y2hDUTJQVUEybmJHT3M2aFpZY2JOelh2ZGhJWnM3RW1KTW9TZWlYTnVpVW9N?oc=5",
+   "published": "Tue, 15 Dec 2026 06:21:25 GMT",
+   "score_parts": {
+    "recency": 0.817,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.645
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“レヴォーグ1．6GT－Sアイサイト”2017年式クリスタルホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGJDRDMxc1c1VFZDTUY2WUdaQzJDNkNRSzBjcmhYdVFIOWVSc1JydnVuYkhhbDVNVkFSenlMMWx0a0szQnRQdlhha3V2ZmJrMlRmaVQ5WFJyTHlVUHo4alUtelJqaGc5NlByQVN2QV84NWNoeWNYSDFPUUl1ajNTb3ktV0k?oc=5",
+   "published": "Tue, 15 Dec 2026 13:31:00 GMT",
+   "score_parts": {
+    "recency": 0.966,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＡクラスA250 シュポルト 4マチック”2015年式カルサイトホワイト入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2VLMDRFVVlzcF94cDJpV1FETDd1MGp1U3JNd2R6cDdfWElJamFZcXN3Um90dHdZZmZTalZacHk2VHlsZ2xWQ3pYOEY3d3FDRkx6Wm5HeVJMMnBZcnlMLVAtY1Z2OUdiZHlzdlU2VHpBZ3l5cndWRHB3ZUtNMWREbEprbw?oc=5",
+   "published": "Tue, 15 Dec 2026 13:28:33 GMT",
+   "score_parts": {
+    "recency": 0.965,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "「えっ、600万円で落札…？」パンテーラで知られるデ・トマソが作った、もう一つのV8 GT「ロンシャン」。アメ車の心臓にイタリアの美意識を纏った希少クーペ - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkRyNk1NZHlrbFhtTVZKYUQxajBpR1JFelBGMlY5S0VCcXcwVlNTZEJZbmtOdk1JcXBUek1VOWN4ZXNmazJjZTNMWEV0MlFMZ0EyY29sMFV4LU5Iek5oUWNvYnBtV29VcEVTVGtld1ZvNlNKNS1uTUhCTHJzY1hCTjZqNmkzeU1kNFVLcGdoZ3lpMEpXLW5VcEN5cFh4aWpzNjRiNHhqbDkyR1E3UFNtc2ctb3pNSjZmeWFVWVN30gG6AUFVX3lxTE1NN2ZVRHlSdENxV2Q3bXZacUhNbFlJSzFxRjY5X2RaeHhMOVYxZEVTejN2MW85SkFRZ2txSzJGZi1objhsN3lGX2hBNmYtd01DUnRkYnB2UWYzOG9BaDgxdUlCdnJEeWtFWmo0REd5MVkxWm1nX2JCS0xxOXRpc3k1S0s5NDAtMTBEODY3OHdTSGczdlI0dnpKNE00akdQbFRRRmFVV08tMDBXRkxsSktLZm5zYUxPaUs0UQ?oc=5",
+   "published": "Tue, 15 Dec 2026 05:20:19 GMT",
+   "score_parts": {
+    "recency": 0.796,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "JAFのロードサービスカーが絵本になりました！車を助けるヒーロー『はしれ！レッカーくん』発売 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vSUs1M25hcHEwSndZc3dwV2c0eXBVcnN0aUczSzVhQ3FqcDNRbjRlWGJoeXlOZlBzQWh4UlNrdFV1Z1AtbHAyUUY0dHVzcmxGcnNCQWNHT043QlNNdU9Rc2NxS3JxNl9zUy1JckRsWGlBa1pScVE?oc=5",
+   "published": "Tue, 15 Dec 2026 03:21:18 GMT",
+   "score_parts": {
+    "recency": 0.754,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "自動車修理サービス業界トップ10の顔ぶれ - pando.life",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3V1RmcXRDamRveFMyc2txdU5UckRvZ3FpcEJCVEtMMTV5aTBPWDFsdkpvQkpYWHZNamhFeTNTNXdWNFFLdEZ5V0VR?oc=5",
+   "published": "Tue, 15 Dec 2026 11:22:46 GMT",
+   "score_parts": {
+    "recency": 0.922,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "徳島県から保険レッカーで緊急入庫！走行14.7万kmのZE1リーフ（40kWh）、「全体劣化による漏電」を自社テスト済みの5万km優良バッテリー換装で修理 - www.goo-net.com",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tOUtnRVQ5NG5SUEpqLU9GNzN0SzExQ2p1c3BDU2ZlQTFIVmJPNERGc0dOUWdzbjUtTlZKbHU5cm9EMEZqTFRwdVFpOVVZRzNDUzRfY1VmUk5TcHcyQXd2cmI5bw?oc=5",
+   "published": "Tue, 15 Dec 2026 05:57:16 GMT",
+   "score_parts": {
+    "recency": 0.809,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.623
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ステップワゴンスパーダスパーダハイブリッド G ホンダセンシング”2018年式プレミアムスパークルブラックパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0tGWS1OTXBWUVNPeXozR2QxUHJnZHZuRGV6V1hiN1NOeTNHaXZLeWtjS2JLWG9CSUdFSlU5bVo1TGVlbVBJWlpNWkViSGxndWgwY25QejZLaEEyRW9JV1pncnJiT3h4V3BQajBqbXctM1hRdDdWZ0FvUWxWODd5bQ?oc=5",
+   "published": "Tue, 15 Dec 2026 10:29:55 GMT",
+   "score_parts": {
+    "recency": 0.903,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.621
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー米子米原店の店舗ブログ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdElDcUlaYnBiSEN5aUZUNHl2ZFBGVDRFWGJ5V0t4SnVXSWFFNWZKcXBabDR4RVFsUnBGNWRlaHhPNEM4dVRNRmxPLVhOUFhjMG1hcUZyU1Nhd2V2M29wcXl1MjF3cnRrdU9OS2daVjI2TF9sTDJJZEt0TE9nc25tS1V3?oc=5",
+   "published": "Tue, 15 Dec 2026 10:21:20 GMT",
+   "score_parts": {
+    "recency": 0.9,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.62
+  }
+ ]
+}
