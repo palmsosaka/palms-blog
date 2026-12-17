@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-17",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 200,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ルーミーG S”2018年式パールホワイトⅢ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVZQLTFwQUJkV0NmTDZoOUxFaVlIRk9tcGJYZUVxY1ZxTnFZQjU2Q29UNTRKa0ZaQnZ6RnRuSTZhalI2R1g5TGgyTXB6VnJzMzAyM2tYUldjQWtPM3BjM0I4alAtQzBfQTBza3ctODB2bVNucy1Uc0ZrZURVaDVpMzRB?oc=5",
+   "published": "Thu, 17 Dec 2026 00:50:53 GMT",
+   "score_parts": {
+    "recency": 0.983,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.645
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“アルトラパンL”2023年式茶入荷しました！ガリバー札幌石山通店の中古車入荷情報 G000211797466608513 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpYTlYQnZnWmtwOU8wMlJnc3pWMHJYM25rT1BBbXYwM1pKcUxHNWpJMkJfS2VMR2lzT2ZFY1lhTm5sTUV1SVhoMWZWbnpZOHVfUkU0S2V3eG9mYW92dXZFRzZsOTVuMFRSQzFXUjFXdnNzUlV6QUlrRkRHZ0RyQQ?oc=5",
+   "published": "Thu, 17 Dec 2026 00:22:58 GMT",
+   "score_parts": {
+    "recency": 0.974,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "「えっ、600万円で落札…？」パンテーラで知られるデ・トマソが作った、もう一つのV8 GT「ロンシャン」。アメ車の心臓にイタリアの美意識を纏った希少クーペ - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkRyNk1NZHlrbFhtTVZKYUQxajBpR1JFelBGMlY5S0VCcXcwVlNTZEJZbmtOdk1JcXBUek1VOWN4ZXNmazJjZTNMWEV0MlFMZ0EyY29sMFV4LU5Iek5oUWNvYnBtV29VcEVTVGtld1ZvNlNKNS1uTUhCTHJzY1hCTjZqNmkzeU1kNFVLcGdoZ3lpMEpXLW5VcEN5cFh4aWpzNjRiNHhqbDkyR1E3UFNtc2ctb3pNSjZmeWFVWVN30gG6AUFVX3lxTE1NN2ZVRHlSdENxV2Q3bXZacUhNbFlJSzFxRjY5X2RaeHhMOVYxZEVTejN2MW85SkFRZ2txSzJGZi1objhsN3lGX2hBNmYtd01DUnRkYnB2UWYzOG9BaDgxdUlCdnJEeWtFWmo0REd5MVkxWm1nX2JCS0xxOXRpc3k1S0s5NDAtMTBEODY3OHdTSGczdlI0dnpKNE00akdQbFRRRmFVV08tMDBXRkxsSktLZm5zYUxPaUs0UQ?oc=5",
+   "published": "Wed, 16 Dec 2026 15:37:22 GMT",
+   "score_parts": {
+    "recency": 0.791,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.637
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "やや希少で高価な2Lか!? それともお手軽な1.6Lか!? 先代スバル レヴォーグ STIスポーツの中古車購入の最適解 - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qN0lnRGt6aVJ0SVN5bVdxNkk1Z19LYUJTZFd6MEZCRDFlTWttbktDb255WlBMeE5EZGdNd0s0cWkxNG42bzUxVHY2VElqTklsM3lPX1Zmaw?oc=5",
+   "published": "Wed, 16 Dec 2026 23:00:00 GMT",
+   "score_parts": {
+    "recency": 0.945,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.633
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "あま猫、愛車の車検代を公表「フェラーリの車検とは思えないレベル」 - ENCOUNT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LSDRTWjN2Y0VSQ1lmM2JYUXowVFlyV2tEaFpYN19PMV9nZUZtcFljcDhhX1VHZVdvLVhYZzUzTnpJd0g0MG80Ym52WUtaWG9pN1pR?oc=5",
+   "published": "Wed, 16 Dec 2026 22:15:23 GMT",
+   "score_parts": {
+    "recency": 0.929,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "『旧車GIRLS』より1/24スケール「スカイライン2000GT-R」のプラモデルと、冬目ケイ氏が描いた絵筆を持った女性の3Dプリントフィギュアキットとのセットをハセガワが発売！ - 電撃ホビーウェブ",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ESWs0VDlGY3lRVkJZR0xoYm1RYlF5cW1ST283XzcxSnZ2cUFETXRyUTVfdmFhaXJRN01fUlpibDJITkEzU3EydFlySlZYRWRW?oc=5",
+   "published": "Wed, 16 Dec 2026 12:30:36 GMT",
+   "score_parts": {
+    "recency": 0.726,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.618
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「飾らない旧車生活がカッコいい！」仕事も趣味も楽しむサニトラの“ゆるふわ”な魅力 - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MeFJxanF2VDdQU2VHUnhOa1hzUm1zNGdGaTU4T0F2SXAxcm5NXzZ5U05XNWNweFRMNzcwbEY0NEplNmxCSEtTMVRqWFl4RTBMNGlXc2NjNXZaRHp1UFBr?oc=5",
+   "published": "Thu, 17 Dec 2026 00:16:05 GMT",
+   "score_parts": {
+    "recency": 0.971,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "中尾明慶、名車『デロリアン』＆松田優作さんゆかりの激レアバイクに大興奮「変態が全国にいますね（笑）」 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TMS1SSlhDZEpwSEl1eXNXYlY4X20zakpQaTRJd3k5Y0pKZFZlbW43Q0dhVmczejZGT0NvVGtMeUs5RjZnZlhXUVlfelN5VExQQkk1T2xrSFJycHV2YVRReXBZZWxabGJjRHRuZGZ2UUZqeE1iclhqR0V4TQ?oc=5",
+   "published": "Wed, 16 Dec 2026 23:30:15 GMT",
+   "score_parts": {
+    "recency": 0.955,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "中尾明慶、名車『デロリアン』＆松田優作さんゆかりの激レアバイクに大興奮「変態が全国にいますね（笑）」（ORICON NEWS） - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3RTZkFHTzVEMTYybWU4M1FTT0xrbldpRlo1RWY2Y3VVQzdpMEVrS2dldGNGT1FYN2VrNnZ6Z2RXTHlTMU9zWmFnM1lqcTRZcjhGU1czYV9lN09ldWZGdEZaeDFZNG5xbnZNYlhsY1R2OE96TVFtemRYR0NSM09NR2dnaXh0UQ?oc=5",
+   "published": "Wed, 16 Dec 2026 23:30:00 GMT",
+   "score_parts": {
+    "recency": 0.955,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー初売り2027！今年は12月26日から！ガリバー奈良三条大路店からのお知らせ G009261797422149396 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyMHJLYzdMcUk3QmNaMTVabWdpZC1JUjdSdDllVUxLZDdmSlpubnhGOFN5WmRVVkp0VzRsb3hUenN4dS1VLXU1ZjNmb1J3QVNaNlFKVXJxZm5GWkh6M0s0dko1eWplV0lnWjR6T080UkVrQi1mM1JWbTllcjd4UQ?oc=5",
+   "published": "Wed, 16 Dec 2026 15:24:17 GMT",
+   "score_parts": {
+    "recency": 0.787,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【お知らせ】 １２月１７日(木)は店舗休暇日になります。ガリバー50号小山店のスタッフのつぶやき G009361797064624685 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44SDdpc0JGU1RvSUF2b25PY1pTSWZMYWlVeGtWOW8xM1NrLUY3bE1HNzU0S1MySER6R1d0b1VNOTE1cDFrRWo1ak95bm9DRTNVN2NnemtKcENrUVp5dWpBZXlrTHJId2Itci1GUFBMSjFuVk93QXZBaDFQX20?oc=5",
+   "published": "Wed, 16 Dec 2026 15:24:17 GMT",
+   "score_parts": {
+    "recency": 0.787,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.586
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【新車価格30万円値下げでも話題】ホンダ「ZR-V」に“中古ならさらにお買い得”情報は本当？ 初期型なら総額250万円台～に落とし穴はあるか - carview!",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeG94SGZMTFNUUERpbEI3RzRfS0hJZUhrSVptQ3ZPOEJOd2NXaVBnZmJvYVhrMVZjOXI1ei1HeFJYcFROM1dWc0FmeVNKblY2N0gwbWM2bGxsV29PMG5uTWNUNU9EczlpODRTZEpXelRoUkhGUGtES0U5ZjRwcW1xMVRoYWxtLUJaTHBqdg?oc=5",
+   "published": "Wed, 16 Dec 2026 23:00:00 GMT",
+   "score_parts": {
+    "recency": 0.945,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“コペンアクティブトップ”2006年式シャイニングレッド入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tREY3MTNPRFpLaXYxdG1jMEJSbXk5cFdUREF1dUpCbWJzdjdxellFQUR0ZW5iMnJtNFBTcEpGQnM5TUVUVms5LU1WczdPNER6M1ZtMnVqaElKaU9HSWhMRlU4ZUN0eDBCLUJaRG1UUGFkS1lEaUI5bnI3WHkzNGc?oc=5",
+   "published": "Wed, 16 Dec 2026 13:28:52 GMT",
+   "score_parts": {
+    "recency": 0.747,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.574
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ステップワゴンスパーダe:HEVスパーダ G・EX ホンダセンシング”2022年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hWXVyTzc5b2xydldlNnlpMWlnOW42SlM3RHY3enRkZVRRZ004SmtVTk9ERHAta2ZRLWFKUklIa3ZDT1ZoZVBBTE1Kem9MZnFPeWlkRUpHTFV3bkI0bEpvalFKa1JLX2tWajNsWlRaemFRbzhMM2Vpc2l1TlQ1R1U?oc=5",
+   "published": "Wed, 16 Dec 2026 12:18:46 GMT",
+   "score_parts": {
+    "recency": 0.722,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "エムケー精工、AIが最適コースを選択する洗車機を12月21日に発売 店舗の立地も考慮 – 日刊自動車新聞 - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WcFhkN0h5eU9xblJHdzJDU3BqYklEMkRjVDdUOW9BWGtQZVo4OG9sb0NidHRteWNfbVRz?oc=5",
+   "published": "Wed, 16 Dec 2026 20:00:00 GMT",
+   "score_parts": {
+    "recency": 0.882,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.565
+  }
+ ]
+}
