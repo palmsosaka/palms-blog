@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-18",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 237,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "タイの旧車買い替え・電動バイク購入支援策、日系はじめ15社が参加へ - newsclip.be",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mOWtjTFJHU2lEMnJsM0Q3Q2FVVTJjRjVmOWF3b2tsdnJqcXpzV1pPempKUlVVbHg5Zi14ZzVEd3RQR2pGXzVPTXNTVGJOd0JJUmNaU08wV2xFNGtq?oc=5",
+   "published": "Thu, 17 Dec 2026 17:24:31 GMT",
+   "score_parts": {
+    "recency": 0.863,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.659
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ユーザー車検のハードルが上がった？ 義務化された「OBD車検」の落とし穴と「対象外の旧車」でも払わされる謎の400円 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SWVhhX1JHbkpDakhUSEZQWXdOekFlZ0VVRXlxZERPRHFLZG1SYzJIcWh4eWFNWDh1ZEY2YVViVmliN19XMWp6ZHlyUVFJUkd0ejl1NEFfVHZWNDlYYW5aYUdIRkdjeVgwd2E1UjRtUkdYSllZend5Mll5ZkRNZlE?oc=5",
+   "published": "Thu, 17 Dec 2026 08:21:21 GMT",
+   "score_parts": {
+    "recency": 0.675,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.652
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ユーザー車検のハードルが上がった？ 義務化された「OBD車検」の落とし穴と「対象外の旧車」でも払わされる謎の400円 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWZNUlFpY3kxNnZRTFJycGo0NldMLUVmMWZYSzh6SmtlVzQ3NVNOMlRRRzVKdEZIOGpmZVhHVktJXzdPeVpoWXVpaEc4UEVkY0doOEpyQkVaVkxOVDlsVUpTLTBnMGZVbnhlR2ttTGw3eE5YREE4SXY0bnY1ZTNKZklfODg2bVlzeU1tdUd3?oc=5",
+   "published": "Thu, 17 Dec 2026 08:21:21 GMT",
+   "score_parts": {
+    "recency": 0.675,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.652
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ユーザー車検のハードルが上がった？ 義務化された「OBD車検」の落とし穴と「対象外の旧車」でも払わされる謎の400円 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQdGtMaG1nNG5rcFMxR2l5QmJYR2Y1cXgxWWRHeEZkcUp3VVRqWkNoS0FqQkRhdE5tNW9zUkhKX01aeDl4Q2hiNkpLSHlWanpBYmY2LVp1dVBIS3lHY0NB?oc=5",
+   "published": "Thu, 17 Dec 2026 08:10:29 GMT",
+   "score_parts": {
+    "recency": 0.671,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.651
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ハセガワ、プラモデル「『旧車GIRLS』ニッサン スカイライン 2000GT-R（KPGC110）w/フィギュア」本日出荷開始！ - hobby Watch",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVaW1NVkcxMkNxdGozYTRINW00Y094TFM2ZndLOWpZaVVGMmNyclFfdmx6bk5TSVJLRDF4REdVdm5LVDRxX3AxOC1vTmNzMnU1bm1ibnJoOHdpTXF3cF90dzlqQVJXdVE?oc=5",
+   "published": "Thu, 17 Dec 2026 15:00:00 GMT",
+   "score_parts": {
+    "recency": 0.813,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.644
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ハセガワ、プラモデル「『旧車GIRLS』ニッサン スカイライン 2000GT-R（KPGC110）w/フィギュア」本日出荷開始！ - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZUFNMkJGcnRGNnJsaXRfU1dILTcxU21nNmE1TXRkTFFNS29GMlRCRWhtRVFkRzA4dTdPNG1wTzFCeXhrMjM4U2JOU1hEX3BmeXlvSHN2Ni0tQTk1dlMxN0lxMWhZRWVTZTdOc3R3?oc=5",
+   "published": "Thu, 17 Dec 2026 15:00:00 GMT",
+   "score_parts": {
+    "recency": 0.813,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.644
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ハセガワ、プラモデル「『旧車GIRLS』ニッサン スカイライン 2000GT-R（KPGC110）w/フィギュア」本日出荷開始！ - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BSzRlcFFXMWsySXhYZVJJVlkybXhYbU9Xd0dOZVNhZ3VIOG5KR0NUa0RqVmJSZ2pycDMzLWlXTHNZcFUzSndIRGYyUWU4c25QZmtnaHRYdFo1d1Mydks0?oc=5",
+   "published": "Thu, 17 Dec 2026 15:00:00 GMT",
+   "score_parts": {
+    "recency": 0.813,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.644
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "車検不要でコスパ良し 高速道路も走行可能 満タンで300キロ以上イケる万能バイク「「250ccネイキッド」3選 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzRlFHVFlGSnVwbHl1YnZueWM1Snd3elNYY0xvQ3FZUmhkdC1CdXZTeEUxeXRtcmd5cHA2c0ZQNHJyV0RPSnpKWXdaQ0JGb1MyX19oOUh4cDhZdkxoT2IzTm0teWdDUXdUaGUwRWdTVE9fbFl4UWRn0gF3QVVfeXFMUHNGUUdUWUZKdXBseXVidm55YzVKd3d6U1hjTG9DcVlSaGR0LUJ1dlN4RTF5dG1yZ3lwcDZzRlA0cnJXRE9KekpZd1pDQkZvUzJfX2g5SHhwOFl2TGhPYjNObS15Z0NRd1RoZTBFZ1NUT19sWXhRZGc?oc=5",
+   "published": "Thu, 17 Dec 2026 21:10:00 GMT",
+   "score_parts": {
+    "recency": 0.942,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "トヨタ「GRヤリス」級サイズの新型「\"ちいさな\"スポーツカー」登場！ 旧車デザインの「218馬力」モデル！ アルピーヌ「A290」とルノー「サンク」どう違う？ - くるまのニュース",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43SnR3Z3AxcFhPSVFpQkljLVAxYVpTQUtjMEFlQWZYZG5uOFhvZE1QMHEtN0VjLUhhdUN4a0F2YllJS3Y4dnlIX2d1aw?oc=5",
+   "published": "Thu, 17 Dec 2026 12:10:00 GMT",
+   "score_parts": {
+    "recency": 0.754,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "トヨタ「GRヤリス」級サイズの新型「“ちいさな”スポーツカー」登場！ 旧車デザインの「218馬力」モデル！ アルピーヌ「A290」とルノー「サンク」どう違う？ (2026年12月17日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxcUN1bXNsTEFFeUtLUV85VUU2Z2tYNlZNWXZObzV1b3VPRFlObWRvcTNwUlZRcmxlbml2aDVRcWh2UTh0V2hVVFB3NnRBZi0zVUEwdFNQaWI1a1ZYWmc?oc=5",
+   "published": "Thu, 17 Dec 2026 12:10:00 GMT",
+   "score_parts": {
+    "recency": 0.754,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.626
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ホンダ シビック（FL系）グレード比較！ 装備や中古車相場で見る選び方ガイド（グーネット） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzZzOTV3emxwM09YcFRhZnZmRWdab09ZR2stZTk4MlFkWEg1RU1aRWd3QXFmM29jbzRTWDdIU0YyaVd0Yjl5czJBOW8tQ0ZuelREcndaR3BIZTZRUEJBUm9jNmhlem5GSFczcktlRlRMd2F0X1BUN3NjZ0VtTklxbXNaMW1IdnpR?oc=5",
+   "published": "Thu, 17 Dec 2026 18:00:00 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "“角型4灯”がインパクト大！「ステップワゴン」ベースのレトロなアメ車風カスタムカー誕生 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14QzY2UlpBLUl6SkRCcjAzakx6c0Y0WWRQQ1RTUkI5YXN1QUlOSXdCOWVLWHotNWtSenRSdVNJZ0VYM1NSOF9VSVluUmh2Z3pjc2Izb1VQY01hU1A0U3E1djVfbGF2elJLaVhHM2J3cGNPSmlrX1NXR3lJS20zd9IBekFVX3lxTE5XNHFobmhIQm9GNWtCTGQ1REJsa3V6VVJfZkRmQnRwTkdZa1d4b3l4SWxISERjYWtoTUtrczdYRmFhYXl5S1FuSjZrUDNJNkczWUtyQTdrcjRvZHhPaTQwbWJBUEtzU2dEOEdjczZZMkRHYXpuM2ZaT2N3?oc=5",
+   "published": "Thu, 17 Dec 2026 07:05:36 GMT",
+   "score_parts": {
+    "recency": 0.648,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "“角型4灯”がインパクト大！「ステップワゴン」ベースのレトロなアメ車風カスタムカー誕生 - www.goo-net.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV01XdDlaNUEtelpkcjlGUzhVUV9ONnVPemFrRXIzZkw5c3ZUT3h0TUlJRFZSX1lmUkpKLURYUFM1a05rU29ZZHJ3WVVMdURFM0NkZVlKbi1JVVZsR0ZhdHZEUVpFVVctakMzaFo0MTBqalVGdXJNczMzbmYyOWFZQlhUbw?oc=5",
+   "published": "Thu, 17 Dec 2026 06:56:52 GMT",
+   "score_parts": {
+    "recency": 0.645,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "202612_008-006 | Motor Fan｜自動車情報のモーターファン - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IZVhPLXNyV1VyaHlvemhmYzJjYmU0dlA3MzYyaC1qbnpHS1BYUW8zUWN1TjhPUlZMSTJnUEVrdDhoYjRlWDFTekJrSzZlSFZDbFc2MlpmNjlGVWpIeERNanRB?oc=5",
+   "published": "Thu, 17 Dec 2026 22:31:50 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "千原ジュニア、新たな“愛車”購入へ？ “矢吹丈が乗り回した”約60年前のアメ車に心傾く「めちゃめちゃ運転しやすい」 - 佐賀新聞",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iZDRheGxGSG5Ray1xbmctdFM2TTlLUEwydU5PejlvVF9Zc1hZMUdaTU1vSkF2Wk10T1JSWXg3RUVVM3g1UV9OM3FxNjExODhYQUp2VnFaV0hqVWJrQjFGSlBnc3A?oc=5",
+   "published": "Thu, 17 Dec 2026 06:24:43 GMT",
+   "score_parts": {
+    "recency": 0.634,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  }
+ ]
+}
