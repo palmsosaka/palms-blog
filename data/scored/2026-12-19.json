@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-19",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 226,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「旧車の弱点を最新技術で克服！」フルコン制御で“真の快適性”を手に入れたS30の新境地 (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHJlUkFiMTVUQ0U1eEJoLVJhVnZGZlhPay1YUUFDZ09TZkgyZmJHN2FKWGZJR0FIeUp2YV9teHB5QWE0ajh0czVDNTAtNzdkYnhVQmdhV3BnOGZXcUVLWjNjWlJLRkRiNjRWOWp1NTYtQno4SGJiNG9GZG9tQ2dBVXRDekNwX0FZNE5XV093?oc=5",
+   "published": "Fri, 18 Dec 2026 22:12:39 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.689
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「旧車の弱点を最新技術で克服！」フルコン制御で“真の快適性”を手に入れたS30の新境地 - Motor Fan",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YWW13eHVfRXNfVGNhMl9iWFFNRDBGeXFNZzlxbXpYaGx6cmo2MXlYbHJCcng4MlByek9qNmx6cTMtMkNPam1fQmlYZGMtdw?oc=5",
+   "published": "Fri, 18 Dec 2026 21:30:00 GMT",
+   "score_parts": {
+    "recency": 0.949,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.685
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "新車から3年、約1万7000km、劣化の具合は？ 車検のないVストローム250SXを整備して気付いたこと - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMG5wb0N6NVhncFJmN1YydUtEZldqM1puNy1mdWRpMmh0a3hZd293VUxQcy16dkhvbmtSLUgwSnZtOExWTjNQWTFUNjZVcEFQazFmVGtRejhvMzh6ZG0zY3J6NXN5TUNH?oc=5",
+   "published": "Fri, 18 Dec 2026 22:10:00 GMT",
+   "score_parts": {
+    "recency": 0.963,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "限定数十台!? 超レア中古車・先代ボルボ V60／S60のポールスターモデルがオススメになる理由 - carview!",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjhtQ1NOc3k0VjVBZWlDMVlTUUplOHZpUVVPTk1TcjMyRl9uYXo4cVQxRERvQmlBS0JSODR5SE9XMGowcm5uMkM4cDhfcUdaRWpoMlYwX2ZjSUVBOGtVU3FiYVB4T09DdFlnbkkxY1pIdGM5LUYyMno2QlpiU3ZtdnpHaVpRem12?oc=5",
+   "published": "Fri, 18 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.938,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "限定数十台!? 超レア中古車・先代ボルボ V60／S60のポールスターモデルがオススメになる理由 - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YS2RKOHpQT1prdXE3STZSYkRjMUZjalBTRlhWZmF5QVM2OVMwRmFHU1IwdGxrd3F3U01VMmZ2NlVCYmRjMlcxdmlqeGJSNHhYMGZKdWh2cw?oc=5",
+   "published": "Fri, 18 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.938,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.632
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー初売り2027！今年は12月26日から！ガリバー益田ゆめタウン店からのお知らせ G012861797579554850 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUFIY09wX0FNdEZXaGwxektPcFh6bjZKeW5TYnhyZkJVWDNlWGE5YXhFZW12RWFBSEpWNWtNVzhyWkdGUTM4VGs5bnFudHdLcnE5T20wd3VRZUw0dnBIMXVYX2xweEFyV0RIWGM0RjVMeWdLMGdhcEhKc1RUdGVyN213?oc=5",
+   "published": "Fri, 18 Dec 2026 15:20:53 GMT",
+   "score_parts": {
+    "recency": 0.821,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "福田充徳＆本田望結が登場 愛知県で希少な名車が揃うガレージや国産旧車専門店が営むミュージアムを巡る2時間SP＜愛車遍歴＞（WEBザテレビジョン） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LMzFqaWxfenNLZ3hkQnVyajkweG5qVnpkcnpEdEpiMnhwc2RsRjZpQXB4Ujk4UzVzWUx2NDRDcFUwTHJ2YXpCQWJ4ZUMyUHhvazBPczRVZ1p4ZmoxRklDOEJ1R3RRUHNVQ1FDdHpRRG85T3NuSDhzYWNFRHUzUUU?oc=5",
+   "published": "Fri, 18 Dec 2026 05:17:18 GMT",
+   "score_parts": {
+    "recency": 0.611,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "福田充徳＆本田望結が登場 愛知県で希少な名車が揃うガレージや国産旧車専門店が営むミュージアムを巡る2時間SP＜愛車遍歴＞ (WEBザテレビジョン) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeG1UMVZtRnh5OWtBalV5X1hXdl9Ycm1PRzFzaWRUMDRSUkNmcXZwbEF5Sk5seXZGZzNMcnNhaEJCYUdMeFZMSFNLaDJUZ0JwcVFqZTF0U3lILWJsS3F0M0xVQm1ZS0ZkOHZpQVF4U09QY3EzRjhLLUtXUVZZZnFYN0t0UEQzQmtMNlV6eDV3?oc=5",
+   "published": "Fri, 18 Dec 2026 05:17:18 GMT",
+   "score_parts": {
+    "recency": 0.611,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "福田充徳＆本田望結が登場　愛知県で希少な名車が揃うガレージや国産旧車専門店が営むミュージアムを巡る2時間SP＜愛車遍歴＞ - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEx4YW1hRWt3eXN3NklvN0FIV21lWGxkYk13ejhkR2h1THl1MjJ5U096ekR4MkR5ODhIMmYtcG92MnRwMUd1MW84eGJCVGI2S3RBdWVJYzd4RUhQRnJzSWpTU0xVRTE2WTU1YlNISVYzNE1kc2Y5NlV5SVFkRHdtTjZzVdIBgwFBVV95cUxOaEx4YW1hRWt3eXN3NklvN0FIV21lWGxkYk13ejhkR2h1THl1MjJ5U096ekR4MkR5ODhIMmYtcG92MnRwMUd1MW84eGJCVGI2S3RBdWVJYzd4RUhQRnJzSWpTU0xVRTE2WTU1YlNISVYzNE1kc2Y5NlV5SVFkRHdtTjZzVQ?oc=5",
+   "published": "Fri, 18 Dec 2026 05:17:00 GMT",
+   "score_parts": {
+    "recency": 0.611,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＭＡＺＤＡ３ファストバック20Sプロアクティブ ツーリングセレクション”2021年式ソウルレッドクリスタルM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVThOT0JYai14OTA3NldtSTFsOHJTeG5XOTgwZ2N5dExEa2N3MzNBU3Z3Tm9BTVBWTmRsTDFCT1BKSnFWbGFhMzlIWEJwY29hek9OTjczRkh2ZlU0S01xMGVsc0VyLS1JWU0tZ2lMTmE3Y1dtZHp6dEhOZnFsclFwU0Y3QQ?oc=5",
+   "published": "Fri, 18 Dec 2026 12:47:09 GMT",
+   "score_parts": {
+    "recency": 0.767,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "車系YouTuber／自動車ライターの黒木美珠さんが「アメ車ガールズミーティング」を取材！ - MSRweb",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9maGY3U1Z0VGlVV2xoWHA5Z2lzOUcwSWoyaHFKVXQxTHB6SDRxUUlnT08wWGk0c1Y0MFpibGFKNEx0WG4zQTFn?oc=5",
+   "published": "Fri, 18 Dec 2026 04:36:53 GMT",
+   "score_parts": {
+    "recency": 0.597,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "スタッフのつぶやき - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CSDFTMll1SGZYZ1RqaUM0WEZRTjViLS1KcF9KY25tQVV4bzBlWklrSzNQTHdqSUItZDRBTTNQZ3BrWEZaaVNxLV8ya1ozbGVfaGxMSktKU3lZTHUzbWRWZTA0UTAxUFBObW5NZEktYWtGSkNpSzJ0SHJn?oc=5",
+   "published": "Fri, 18 Dec 2026 11:30:47 GMT",
+   "score_parts": {
+    "recency": 0.741,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車に『電球色で明るいLEDバルブ』を実際に装着してみた！【連載：遠藤イヅルのB11型日産サニーカリフォルニア再生&快適化計画 #25】 - AUTOCAR JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SaFB1cnNlbXp5QlJZRTc5a0ZVckxIdE1zcW10OS1CQUVNcng4NS03TTZ4VGJGaUszbG9kdnpYdUs0RWtRQUs0ZkJxbw?oc=5",
+   "published": "Fri, 18 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.565,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車に『電球色で明るいLEDバルブ』を実際に装着してみた！【連載：遠藤イヅルのB11型日産サニーカリフォルニア再生&快適化計画 #25 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xUy1adWtRUVVkRXVWa180QTVQZ0UyY1BWd2ZrY3N4SFEwbUFtR2YtUTBfLUFXVXVfWjdOeUJwMS01U3dESk5fNWZFcUVJbFd1U2VvY2s3U3p5d0VmeloyYk01U2RERHZScjRQUUUzU1hrb1h5bXBXWlJjTXA5UTA?oc=5",
+   "published": "Fri, 18 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.565,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車に『電球色で明るいLEDハルブ』を実際に装着してみた！【連載：遠藤イヅルのB11型日産サニーカリフォルニア再生&快適化計画 #25】 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZzTjJqMVd5ek4wZ2dwY0F2NnpKTU1tZEZjdTRaTEVIaW83OEkzZUl3czJ2V2hnaTB1UE1pbU5ObXF0UVhFVUFUbG9HX1NIdmllSW91SGVGTjJlcHk3TlZTSzBmV3lYdkU0UTJaeTVzaXBCTDVIajJINnhtN2tGR2FKcVp1OWlkZDRVd0ZR?oc=5",
+   "published": "Fri, 18 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.565,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.57
+  }
+ ]
+}
