@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-20",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 196,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "IKURA’S American Automobile60年以上前のアメ車が現代でも放つ圧倒的オーラ！ 1962年式〈シボレー〉コルベット C1 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oUFJDMzNKemxfNk1RSWQyT2w3Y01jU0NEZ2gyRXVENTktR01yTUw5eEVZNkVWdXNHaTBqdm85bVZwTHVIQWFQTndBMENROEtHWTRtUWYxUHNPUENLWGw4RjJKMTFHbzlvWm01dXNYM2V2WWM?oc=5",
+   "published": "Sat, 19 Dec 2026 23:00:00 GMT",
+   "score_parts": {
+    "recency": 0.987,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.696
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "今グングン値上がり中のY2Kアメ車における名車！ 2005年式〈シボレー〉アストロ スタークラフト (Safari Online) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUkNJNXdtbHJMSExPNWtfdUxlcnBwRVBQSEJuZEhpZW91TjdiWW14bDdPeUt3YWJRRThfaVJrUW0zU29UVUJPX3c2WWVQUXlpcFJKZ0o4WU1IQUFfeFZrbFpkX1I1cVZsdUNwdkhXT2tJandXcmlmWW54c3ZqVHZBVC1DSXNtUmlpOHJ3N1VR?oc=5",
+   "published": "Sat, 19 Dec 2026 14:24:43 GMT",
+   "score_parts": {
+    "recency": 0.808,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "「ドアパンチ」被害者の約半数が\"泣き寝入り\" 修理費は数十万円も…加害者にならない駐車のコツ - アットエス",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xSjV3TzM0c3U2ZWpTdXdmT1NYbDNqdDgzOW1IazhkVGNENGh6TFRUSWltYk4wd1ZUX0xiREV2cGQ2ODZEdFF3b1g5aTJuTWZKdk1fWVZPcnRzRDI3dElMaw?oc=5",
+   "published": "Sat, 19 Dec 2026 22:10:00 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "12月も買取実施中！！ガリバー厚木及川店のスタッフのつぶやき G005711797683278168 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qWG1IQzh3a0xKZDNRUkpxOWhjZnpnRkVQbW9QRWlfTlRidmNCUnJodWV6UHFjWXhwX0pnZzRMN3NocVNxd0RYcXFXMnNYNDBSLXJOMUVpT0hPREZGT3JzZDBvVDhkTWZkOERxOE5OaUZOaHZTOEhOZTZmdm1fUQ?oc=5",
+   "published": "Sat, 19 Dec 2026 18:03:16 GMT",
+   "score_parts": {
+    "recency": 0.884,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "アメ車は、売らない国で走る(フォード・キャデラック・シボレー・ダッジ・ル・マン・F1) 金は北米で稼ぎ、物語は欧州で走らせるTRUNK # 167｜TRUNK - Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OcUNydmpRMHMzT0h0ODFhTDdMNjVJQ3FKMDJjNlVlWXAybDVUT0R5YTNLUVFOVHBodVg0?oc=5",
+   "published": "Sat, 19 Dec 2026 08:27:41 GMT",
+   "score_parts": {
+    "recency": 0.684,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "★ガリバー初売り2027！★ガリバー浦和産業道路店からのお知らせ G013491797684948295 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcE5obGJqMmtqZ2FxNGVJOWFKREF1Y0RMcnlOU2x1ZlRwOWtFUVlaTmtYNEVZVWFtVzlVNVZSY3hjelF1c3ZDNGNaOVRHcTB5b084Z2VLdXpkTW44T01SLWdpYVFwdGQ1RElnOHJaS1NWbmFhRjFrMWZKSHphNEdBU1Z3?oc=5",
+   "published": "Sat, 19 Dec 2026 16:16:57 GMT",
+   "score_parts": {
+    "recency": 0.847,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.604
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー初売り2027ガリバー掛川店からのお知らせ G012251797673941910 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnB0MGtVQUlXcVp4dEVOem1fVlEyYThtRUhXT0ZzOUdrRzFMQ19rWkdhV2xEcUltWm5ZaDN0MTVVMS1EV19IbGhObzRRc2hKY0ZjOXJoaWo5WWNneWxxM3ljSzN3cHVuUW5GSmhDWXQ5VTJscGFVcFIyY3FheFU4Q3JQZw?oc=5",
+   "published": "Sat, 19 Dec 2026 16:18:18 GMT",
+   "score_parts": {
+    "recency": 0.848,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.604
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "テスラ「モデル3」初のユーザー車検、事前準備と費用の注意点 - Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XWXFEOTRNa0J3Q3czZFBTbVBjc29CX1JhUFpGYkhrM0wxWHh4bU1kNHVQZDJkZF9aVWhkbDRRNE15WjJhS2ZHbHRaWTB0WUkxN2ZqeHhJWnR3ZTBMTFJpQW9xSGg?oc=5",
+   "published": "Sat, 19 Dec 2026 11:47:55 GMT",
+   "score_parts": {
+    "recency": 0.754,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.576
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fV3c2aFR5LXBZVnlnUS1yVlRFZUlrZ1RFRkk4OENBM0c3MHhBTFpWQTdjN21vWkJUd2p4Z3V1SlhMT2I1Z1lsYjBfRzV4amRPUks1aXFjU2t5aUZoMTNOMm1PTk1rV21wd0pEZ0Z4RWtXTEFoQjE2ckNhZ2xkRU0?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】 - AUTOCAR JAPAN",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tNThqV0c2RV9hazBmOThmZktKTThtUThfVldodmZUSl9FczZNV08tNzlhemVaZGY3SE9WVWNXaHlCczlPNHE5MDRZNA?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFlmMlF0am5LYko0dTVJVGF2LVVaX2d1b2JFVjVsN2t0LWFYUGZBT1I0a3pSSl9ZbUg3N3hBZW41M1hJMUpxUlNlZzd5aUNPemJqNWdLMHBrY0RWdHREYU5vMWVIVnFaZ2tEZjM3QVhSMEZhejczZVRJbXhVLU5HZEl1dklzYmo0Q29fNVVn?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】（AUTOCAR JAPAN） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnE2LTduZUU5LUZuU0dqMjJRMjBhdzJFZWpSemRYOS1qTkZyMHNzd2NRTUFQRXNKNk03MWtLV2Q5WVR2bGg1RzRkRGh4cklPTHRMbFRDR0x1X2pmQnROUUNmSDkzV2dUdDBiQXBIcDJ6YnF1WElhZ2MwSWZHNzNhekVXb2NlR1dkQk5kQUpNYTdUd3Ew?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【画像】国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】 1/4 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44OVdPTmY5RktUWUZuMXhoRmFtbThIQmowdGhOLV9kbnpIVTUzcmVYa2x4Qkt6MnFfOXFVQ3E1cnNHV2JsVmFFSVRCUktUbVNabWdmS3FZRXNQVVJoZDU1OTR5SEJLQ1pXc19aQ2tTTXZHclFDdVZaN2F0d0o?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【画像】国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】 2/4 - ライブドアニュース - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93ZUVpOE8xS0d6eC1wVXNjRTNsZFRXbk05OF9nazZldmtqbFpuM1JTclJZSmM0ZDBTZzJ2d3VxSXM5dTlEaXZLTWFqb292YjNNbDdpb0tnODcxX2dZR1JZb2ItNEtKZDJaVnpNSVJmdjd1TDB1MV90dEVWVVg?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【画像】国産旧車を中心に趣味車100台以上が埼玉県戸田市に集結！ 5回目となる『トダクラシックカー同窓会』開催【会場写真100枚以上】 4/4 - ライブドアニュース - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rLWFfUUJ0aGxGOG9Ec3g0UlJET2lEa2pKZ1lxV3RPVnRjSHpBSlBaZHhoUzdoQ1pfclJSQ0FMUV9CaXp5QV83Z0ZMTk1RUnFZMHdMYjRJenptQVJXOEhLWmw5QmxsdzFndm05TjhKTHNYVjlzSENOeUgwdHI?oc=5",
+   "published": "Sat, 19 Dec 2026 03:05:00 GMT",
+   "score_parts": {
+    "recency": 0.572,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.572
+  }
+ ]
+}
