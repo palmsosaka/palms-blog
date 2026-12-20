@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-21",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 196,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "エアバッグもABSもないのに事故率が約8分の1！ 製造40年超の「旧車」が示す現実（Auto Messe Web） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZkxHaVRRdnpHcEduWV9ZeklyZzJKQXByeTN6VDNHazliSENzV1UwR3BFUHhZQ0M3cnEyZTlsdnZDazdUR3A2ckxLRkdNYUo4UWFOUFZ5UmlZX2dsbVBoUlFnOEZBbFNabDdXUVRKajNJay0xRTRPcnlFV0FPMWs?oc=5",
+   "published": "Sun, 20 Dec 2026 22:16:33 GMT",
+   "score_parts": {
+    "recency": 0.965,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.789
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【中古車が狙い目】前期型「GRヤリス」の最上級仕様がお買い得!? 「スイスポ最終型」の未使用車とほぼ同額…購入時の注意点は？（carview!） | 自動車情報サイト【新車・中古車】 - carview!",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNXplZFZxOGl5cjVvZ2dKOEN1VUFKSnprR0M5TDJGQjJWUkdURGZHa2NXWW9vS2xtMjdfWmkwcHdsQ0J4OFd3Y2ZIV1BvQ1YydHZOUVh0NFNoUHJwMHB3bkZtSURuMEtkTmhneGFjbUZidlVLaEZGMDVncWJMT1RZNGNFazhqMEtxT1RLLQ?oc=5",
+   "published": "Sun, 20 Dec 2026 23:00:00 GMT",
+   "score_parts": {
+    "recency": 0.98,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.644
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【旧車と共にある人生】精緻なる機械との対話…ホンダ『S600』に宿る原点と審美眼 2枚目の写真・画像 - レスポンス（Response.jp）",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVFpdDV2ZnJWelJxNDFRRGNVV19QRjBlT2prZ0l0YVZpYm1mSGcxa21HN3Z6dUtIZ1IwZ0U1di11bUVLeHdYNE1hRkx5aml1ZEdsWmhrYVdxVHJhRFBLNFlkWDhRbm92NGUtZHJaYmREY3ZnNFNaMDFKZlFMUFdVaDVzbE9jR3A0djN5UEJHSQ?oc=5",
+   "published": "Sun, 20 Dec 2026 10:00:04 GMT",
+   "score_parts": {
+    "recency": 0.709,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "リベラーラ初売り2027！！！！！LIBERALA リベラーラ岡山からのお知らせ LB00431797749649962 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDBYYVRsVjgtVDNnRFZzMXFoNlNtaDZsTFZyUmZXZEJ4STFNM3FEeFVaQVRrZEN6bjBBaTVEbi1NNXRQM2dvLVBiMzZmSmtON09vcVV4SkIxTkNTcHdhLW02R1dNZnllMUZFTDJ3OC0tUml1cEV2MUVmZy02QXRFTXJR?oc=5",
+   "published": "Sun, 20 Dec 2026 15:15:05 GMT",
+   "score_parts": {
+    "recency": 0.818,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "お久しぶりです！！！LIBERALA リベラーラ豊橋のスタッフのつぶやき LB00051796546779552 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtUGdHY3ZOUHY4R0NiTFA4WlE1UlFTZUYwdHV5ZkZfWHBWN1hIUEpMSkV2OWtad1c1VHJZb0NvYkJXcUZORjhjbkJsakhueVdmN3dudHBmSnRqejZ1dVlsRW9YcUpJbnI1ZHFzZXBReEdfenZsbW8tdlF3?oc=5",
+   "published": "Sun, 20 Dec 2026 15:15:01 GMT",
+   "score_parts": {
+    "recency": 0.818,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "「 ガリバー初売り2027 」ガリバー16号狭山店からのお知らせ G010491797761160689 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObzRPVzhTWmRlMjJlUTFSNlVfcHhwa0xITDVIUUFnRDlXM09XYU1jbWNkU0ZReDNIOWRxRXprLXJybWQxNFNTaXJSNkkwemZsdnhDblNxeUlMSXFoSVN0NWtMUHB1LVViSGFtYllkbC1xcVcwbzV6ZHZYUmdVVW1HdHZ3?oc=5",
+   "published": "Sun, 20 Dec 2026 15:15:01 GMT",
+   "score_parts": {
+    "recency": 0.818,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【新着入庫】圧倒的な存在感と安心の4WD！トヨタ クラウンスポーツが入庫しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbktoTzZzUXJXUHd4VnhZOHhKVzFZU29BcWxsaUxNSXhIaEhVbmRyRml2VG1vTXdiS01JNjlOMGtiWVBKNkNhTU9QT2RGZnZza2ZzNHpHcllPVVdEeTB5bTFXQ0ZCWHFhRkJ5akJ6cW9uYnA2MlFlZTBScVA5bXlYQTVCaw?oc=5",
+   "published": "Sun, 20 Dec 2026 15:15:01 GMT",
+   "score_parts": {
+    "recency": 0.818,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "約250万円でSUVを買うなら、新車のホンダWR-Vか中古の日産エクストレイルか　ひとクラス上の4WDも選択肢に - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQTI4RzFXZDN4ekoybWpzUDVuc1k0UnBFbjRYcnpUb2hvdnhsUk1BUG9tZlZrcHF3NXdwbVdyYjM4TlRBbzBYUU53Zi1jcjVOdDVNSkxuejEwRVJsV0hJbHVDWXVoWENOYjFMOXNiYllweENaUVpqcUEtRUEyeEVYR3NiQlExbEs3cmltSW0tRdIBigFBVV95cUxOcE02c1lJUkdXZGhiZzl1SV85eVpleWwtOW1DZXVvc3dpbmJwSkVSX2p1czBRUHlRMC1jbENpX1BsNnE4X0l1cms3S3ZvZEZuMGozb0VGV1JiVmNwYnY4bjN6Sjd4bWdGQ2JmR3gwVkVwWnM1NmJvbHN6bGJLRWlDNndzTzdaTU0wOHc?oc=5",
+   "published": "Sun, 20 Dec 2026 20:36:18 GMT",
+   "score_parts": {
+    "recency": 0.93,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "Gulliver ガリバー 初売り 12月26日~ガリバー黒部店からのお知らせ G012271797747709349 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaU54NEkySDdBZnlfZmZkN3dlenM5YkJOQ3FWRUF3T2J6LWg4dkhTV1NVS0JDSnpUaHByWFE5cDhJWU56NnlMSGhsekVyclpuVV8wQ21NcjUydWxvRXdZNmZCVG9hemt6UnVpTzItRUVrVjd2cDdwQVA5M2wyTkVmaA?oc=5",
+   "published": "Sun, 20 Dec 2026 10:16:23 GMT",
+   "score_parts": {
+    "recency": 0.714,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.564
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“トゥデイTf”1996年式黒入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0bnpaTGx3bHZWZHlnWnZiUlhjTmlXbzNUdFFOajNYeTRDRGpuZnBKaEtJRW12SmRKZUJfVXF5TWVOcWp5emhfT0xoLXNmM3lKRWZ0bDZrTTI0eEJsWEdnVmNqd1FoR1hsRTVxZElLYzRVMWNIN0tfMWlpTHVtS00?oc=5",
+   "published": "Sun, 20 Dec 2026 10:10:27 GMT",
+   "score_parts": {
+    "recency": 0.712,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.564
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“フォレスタースポーツ EX”2025年式グレー入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tcHpkWGtrOUZQUDFvMENLTjBtdThOeklPZlhKV2d6SEt3ZTc2NnBVaUpnQ05QZnEwc3N0bUhQOTN4ZUZmeWlOd0JaMDFhQ0J1bXhtc2p0clVPWDRTRDR2UFBaNGlYMERMLTFHWnczVGl0d1hTQlRJTXlPWGVOODg?oc=5",
+   "published": "Sun, 20 Dec 2026 10:10:27 GMT",
+   "score_parts": {
+    "recency": 0.712,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.564
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“５００1．2 カルト”2022年式ビアンコ・ガーラ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTkRzaFMzUllKemVuMm84UmVUZS1hUkRIRVZpMk9wLTZuZlg2VnZEd0pkSFJCODlaVF9QM2dGN0lVY0NPb05mSHNvZjVSVnhWQ2NDWjNnNXp6N2lzTHJBcGYwWndLejBFU3NFZnFwd21Ma1dJYktvR3N5RHg5UlFoZGV1bw?oc=5",
+   "published": "Sun, 20 Dec 2026 08:15:28 GMT",
+   "score_parts": {
+    "recency": 0.672,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.552
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“５００Ｘポップスター プラス”2018年式ベージュ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnRSTkdyWnp6WHRVZXc2ZTJ4NFNNWjctTVpVZ0kwUk9tUnpWQVVXQ2tBckhLSWs0SXZCZFNJb0RVVUdZNGQwYWxwV3ppY3V5YVRxN25xdndpLU9TUTNWakpKQjdMWW5ESTI2YlNYcmZSV21OMXFKSXBJaHhnMzFUeXBR?oc=5",
+   "published": "Sun, 20 Dec 2026 08:12:48 GMT",
+   "score_parts": {
+    "recency": 0.672,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.551
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｘ７xDrive 40d Mスポーツ”2021年式パール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdWdZS0t0blZmNk5hUnNQWkFzbmktamZIZHA1ZlNqUTBWYUE4eGI1bmpsck9paGFpeDh3QkJka05pU3ZaanM1Y0NXZFFjTWZJMl91YlNPT1liVkVMazkwQ1BLa0ptalZfXzdkSjZrTnRKZXlOQTlYcWtZbHlhNFJxNjd3?oc=5",
+   "published": "Sun, 20 Dec 2026 08:12:48 GMT",
+   "score_parts": {
+    "recency": 0.672,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.551
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "本田望結、『トヨタ2000GT』レプリカにベタぼれ「キュンときます。乗りたいです」 50台限定車の価格に驚き - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjUmlHYlpvS2dpeE1jcjJOaGl6bmpDRDNtdlN5SW1yZDBEV3hoSV9WT0tGaUx1VTBjZGFjSWRkNW9mMVBOaGhtSWhmZE9JeVVVQ0kyX2t3VTN3bHhZSHc?oc=5",
+   "published": "Sun, 20 Dec 2026 15:56:37 GMT",
+   "score_parts": {
+    "recency": 0.833,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.55
+  }
+ ]
+}
