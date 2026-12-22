@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-22",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 199,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車好きの谷原章介が32年乗る愛車紹介 「夜11時半に出て、朝8時くらいに…」最近のドライブコースに共演者驚き - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzVORVVYeUxQLTljb1NmM0ZRS25helVMLWV1WEtpSUY5NTd3M2RxejRRWVlOR3JWWHpaTkd5dmM3c0NFQmlYd2FtZTNTclpkaTdFSHpCUVdGNC1JZXRWbl9ydkFNNExxdWEwX19rWEgwNGktbzl4X1hSWGM5dG5hMXo4ek9XTktfUGx4NzRn?oc=5",
+   "published": "Mon, 21 Dec 2026 22:34:35 GMT",
+   "score_parts": {
+    "recency": 0.919,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.676
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車好きの谷原章介が32年乗る愛車紹介 「夜11時半に出て、朝8時くらいに…」最近のドライブコースに共演者驚き - 千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hQ3YtOFpQUHowWWZTWXFmSTlONjRrUDFXYTlNQWZkenRUa2JndXB0dlRiOWZncGs4Wm9oR2tQdjlULUlZU0NTTnZtUEN5ZXA0OF9BY0J5YmtzUmd1Tk5R?oc=5",
+   "published": "Mon, 21 Dec 2026 22:26:23 GMT",
+   "score_parts": {
+    "recency": 0.916,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "川崎麻世が「マツダ車」から「アメ車」に乗り換え！ 21歳年下の妻との“クリスマスプレゼント”に「テスラ」を購入した理由とは - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcUh5bUJmSWhFa05XVXRwa2FEeVloMHlUVHR4UXZ1MnJKVy1rUC1CbkxKWDhlSmJwdk5xcTdiVWNHYl9lM3AzUjJjbWxEOVVtanF5ZWJ3cEtleDg1bGdmTFRocUVzMm44WHpTaG1ScFEzcjh3MmUxX3k0QjY1N1U?oc=5",
+   "published": "Mon, 21 Dec 2026 22:28:19 GMT",
+   "score_parts": {
+    "recency": 0.917,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.675
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車好きの谷原章介が32年乗る愛車紹介 「夜11時半に出て、朝8時くらいに…」最近のドライブコースに共演者驚き - ENCOUNT",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NOC1HaHl2OFVZOG9uNmh5VFFMZFE0VF9QVzdrMDhaa0t6UEtPOFFZTVZrQjVjb0VBeEkzc2ZuVGhmSDI3THVzaGlMcWpfbHpu?oc=5",
+   "published": "Mon, 21 Dec 2026 22:21:58 GMT",
+   "score_parts": {
+    "recency": 0.915,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "川崎麻世が「マツダ車」から「アメ車」に乗り換え！ 21歳年下の妻との“クリスマスプレゼント”に「テスラ」を購入した理由とは - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNW9SSkxxcHRFWURKMkRoSFduN21TT0V0UG1vTjlsOF9ORng3eWlfZDV2VWtQd1hkT3NhNjRZdmRzMFJvNGgxdGtjcWUxNzFFUDJWZXI2TER6Q1p5R085OUlGMXAwR2NjNkI3NG1MRkJfV3hqRFJNMjZKd0ZocmRJMGZMdWQ4U015dkxUaE9pZm1GazVS?oc=5",
+   "published": "Mon, 21 Dec 2026 22:20:00 GMT",
+   "score_parts": {
+    "recency": 0.914,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "自動車保険STATION、2026年12月最新版ランキングを発表 - Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EQWswNm5kTzE3YnBjVmppQXNEdklPckRRdU8zUFZPb3FCODBkd012UWd5Q3VuYzBmdmc4aFliUDdVWm1hT19F?oc=5",
+   "published": "Tue, 22 Dec 2026 01:00:02 GMT",
+   "score_parts": {
+    "recency": 0.97,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ジェイドハイブリッドX”2015年式クリスタルブラックパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnSWFaTl9RSXRmZW9iaDh3ZDFFOC0xY1p0M01CMmRqTHFuOEJFZ19KUXR0QW05RWwyM2tnS05UdTZVLTA5QlRZUFVzQ3hkR2Jfc1l4eFJNSUVHWmhjaWJfZDNOOGlpSGJpM2ItN2dKWlRlMjYyN2xjWlBha0RVbEk?oc=5",
+   "published": "Tue, 22 Dec 2026 00:47:12 GMT",
+   "score_parts": {
+    "recency": 0.965,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“シビックe:HEV”2024年式プラチナホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWW5CMzR1TGZwdlNxUlREZ3RMVUgxaWZ3S0dqR19FQUNDX2NzUHhrMmx6U19PM2VOU3NmdXB3ZFNFQlZMWHZ6YUc2Q1dWMVhiaTZaa012SExwRWNGZEg1SFFDSV9tZ3MxYU5tcllUMm5PWVdnbjd1WmNhd1RndGdJTHBn?oc=5",
+   "published": "Tue, 22 Dec 2026 00:32:01 GMT",
+   "score_parts": {
+    "recency": 0.96,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ロードスターRS”2016年式ブルーリフレックスマイカ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRm16LWNKUlZnM21hdUxoUXVTd2VrWHM5VlR5MUljWnQ4ZmdwNWh1dnVYYmVBTVdJUkkzeUU2MjNhSEZkTTFoSFJTb0MtbF96b3JWZmtFT3I3WDA2V2RmTldfb2hVSnZGWGk1ZVZyY1hoZ1BBT2U3NWw2Y1pFNEZIWHpR?oc=5",
+   "published": "Tue, 22 Dec 2026 00:31:59 GMT",
+   "score_parts": {
+    "recency": 0.96,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ハリアーG”2020年式ブラック入荷しました！ガリバーつくば研究学園店の中古車入荷情報 G012341797898638488 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkJKNS02WEw0a1h4VUFjSml3MlF5SVozV2ZPTXlGaExLcHlYNTN4a3MzNWx5RjYzenlDTU5JZDZ0NmNqVUFWd1FTSFhlNS1ZaTdlWEpXOWIyblhEVXRpTC1TS1hROFR4djRhWUxDeTl5Q05hbDBnbndkVHBUZVdVVlF3?oc=5",
+   "published": "Tue, 22 Dec 2026 00:24:07 GMT",
+   "score_parts": {
+    "recency": 0.957,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.637
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー初売り2027！今年は12月26日から！ガリバー福島鎌田店からのお知らせ G009421797831089965 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1NHMXlrLV9OZjRaOGpwZUtVWlVHMFhodG9rOUdIbENJY2Y2ajV4Z1RneElqNEI1QzFQVDhrVG9WUnF2ZEJWQWRyZ2FnUXBCMks0REQ1UjJDTjFKN2E3Sm9vYlZ4ckI2VXU3ZG5YN1EtSHNQRlJZZzN5VG0tdEVNS2lENlA?oc=5",
+   "published": "Mon, 21 Dec 2026 23:11:44 GMT",
+   "score_parts": {
+    "recency": 0.932,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ホンダ シビック（FL系）グレード比較！ 装備や中古車相場で見る選び方ガイド - www.goo-net.com",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QOGxLazNOMjJlQ2RfdV9hSWNYWHotcVFLb2FwZDlPRVhYdzFLZGhQT01Yc3RsM3BVMW1WT1ZCVkJXWDI5Sml1dVYwZDVsSG1GcXRoSnBCaDBYc3NRZE44eHN3dkU2OW93Ny1GTThBcw?oc=5",
+   "published": "Mon, 21 Dec 2026 22:19:23 GMT",
+   "score_parts": {
+    "recency": 0.914,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.624
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "こんなアメ車風ミニバンが欲しかった！ ステップワゴンベースの新型サントアがステキすぎ - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OYVZxa1BXWUVoaWo1VjgyZy12TE1JNEYyWTZPdEQtc0pJTmcwWnJjb0tERFF6bkxxRUJlMGR6d01NQW1meWV3N0xn?oc=5",
+   "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+   "score_parts": {
+    "recency": 0.699,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.61
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "こんなアメ車風ミニバンが欲しかった！ ステップワゴンベースの新型サントアがステキすぎ（ベストカーWeb） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3ZHQ1ctSnRCZEV6a19IOTVxTWxOQ2V5NDFTakg5d2Z1QVdVWlRXdWlvMXR5NERncG5FakFIQmRHZ2h5Q2dNZTRIRGk2bUZwQUlkSm5tYkt2Qm9uVlpKLW5UV2hvWG1ma1pic1hHMGgwY1hKYmdZOUQ1ZC04X2NpTjAtVkxWWkdh?oc=5",
+   "published": "Mon, 21 Dec 2026 12:01:01 GMT",
+   "score_parts": {
+    "recency": 0.699,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.61
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "こんなアメ車風ミニバンが欲しかった！ ステップワゴンベースの新型サントアがステキすぎ (ベストカーWeb) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVJJY1VsSV8zY2IweF9TR1I1MmlLdHZSU0tFXzhsenVxMERMa19yU2U5R3pkM3ZCa1VKWnc0dlR1S0dzaXI1MWFBOU0wRFFGQUp0U2JoV05JODhvNjZ1MXdiS0Z3M1phWWpWcnJhYkF2eTlKSWVBNHJLTEpXZWR5dVNVYXhRd1p5cXgyRDJ3?oc=5",
+   "published": "Mon, 21 Dec 2026 12:01:01 GMT",
+   "score_parts": {
+    "recency": 0.699,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.61
+  }
+ ]
+}
