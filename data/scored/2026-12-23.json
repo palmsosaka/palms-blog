@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-23",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 214,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "アメ車とファミコン世代に…懐かしさ感じる8BitDoのキーボード＆マウス (ギズモード・ジャパン) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzFCNTRfQVJIdjNOcWtKNE5nUWxSTUxKbjczYmJfLXNlWGJaVU5KZnhadTcyUXZ2SDBxRzFwYnludW5OaHA2amRzMXVhclhETThlWnY3clZRN0FRME5PZ2pTcGtUeXRmbnh5Z1FSX1dmNG9xNGJzNUtyZVI5VVB5SDNJd1dSS0ZGZ3pmc0hB?oc=5",
+   "published": "Tue, 22 Dec 2026 22:50:03 GMT",
+   "score_parts": {
+    "recency": 0.958,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.687
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "アメ車とファミコン世代に…懐かしさ感じる8BitDoのキーボード＆マウス - Gizmodo",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96VmlNV3hUN3BDT2pBUEQ3cmFFaFlEZDFkR25MVXNLa0t2d05VOHE4OHNZajlZeVhVTENmTElJZUxmS3hvUWRJdkZuQzU2ZXR5YkZkNVFhSTFpaEp0SmozT2Ywc2tlRXRZVk1Fd1kyOEE1NzA?oc=5",
+   "published": "Tue, 22 Dec 2026 22:00:00 GMT",
+   "score_parts": {
+    "recency": 0.941,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.682
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "『なんでも鑑定団』タダで入手した“72年式”カワサキ伝説の旧車、本人評価額「540万円」→“ド級値”にどよめき「このレベルは市場には…」 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BVTRqU3VUWHk5d0dhYkc0UEVFNGZnNUY0bGpoYmhHSG94LThaMUdTUTNRTmxYLTVXMGI5Q1JxaFptbTdUZEtjWDNtZ1FKXzFVYVhJYWNXNmZELW5GY1ZSTlBfMUkzc1BZZ2lvRXlXemhSMjVY?oc=5",
+   "published": "Tue, 22 Dec 2026 14:53:40 GMT",
+   "score_parts": {
+    "recency": 0.793,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "角目4灯×メッキ顔でステップワゴンが激変！ アメ車風ミニバン「サントア」が新登場 (Auto Messe Web) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTllQTWEtNXZxd2FQUkI1MDZLYWJWSHNyX3p4NHJ3NXhkQlBKQmF3UnBaN0VLN3ExX0RhaVVHejAwQTFuTXhYd0RpOE1MOEcxV1ZsV3hxRTJKZTN1eV9ocjRQRE1WcXpnQW5GaG0tejJkU0VoOS1iLUprYmRNdGhpOEw0Z0F2QVpBaEZzTXV3?oc=5",
+   "published": "Tue, 22 Dec 2026 09:40:16 GMT",
+   "score_parts": {
+    "recency": 0.684,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.605
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "正体はステップワゴン!? 角目4灯×メッキ顔のアメ車風ミニバン「サントア」が誕生 - Auto Messe Web",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Kd2pycmRFRzBzUzZqcTUtR0s0WmVlUm1NckszWjlyS25jSnhUVExKWWtJMEhjaEpvV3I0eGVLZHJXSVdZbWpMV0QyVlZ5Rk5nWUR6eUdrelNEd9IBX0FVX3lxTFA2eHNjUjRweUxXdUpPcTl2NzJQSW1YUEZqRnNndVl2Mkg1RDJWWmx6dEpBZm82cENUYS1qYzZ1RVJPMzluZWlOekdNWi1iOXZvRkVZcEdCcG5KWjBzaEYw?oc=5",
+   "published": "Tue, 22 Dec 2026 09:30:33 GMT",
+   "score_parts": {
+    "recency": 0.681,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.604
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車會（きゅうしゃかい）とは 暴走族との違いと共同危険行為の罰則 神奈川県警が横須賀の30〜50代グループ7人を摘発 - https://mediadogs.jp/",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiT0FLcG4tSlpfbnVJSnhQTkh5ejJ3TnFNTkkyR2gxZFVIWU91eWRxQTFzTlNWTFFZT0RJZXNGRTluMkVmcXhYem43bDlaaGFUUVlPQ2VneFQ5Y3VIc3FzRE45d3pNZnl3RjcxQTVaOA?oc=5",
+   "published": "Tue, 22 Dec 2026 09:15:54 GMT",
+   "score_parts": {
+    "recency": 0.676,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "蛇行運転やウィリー走行か 30～50代「旧車會」神奈川県警が摘発 (朝日新聞) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUU5ZZUxHcUdRNzFXMEhDa3hKamhucEc1VzVHVTd1MnFUMDY4RXc5Y2ZxSTI5dzNxd2c4RUVMcEtPNzBBMXktZEp3RWJzVzVHTzVUdGlpUWtrSmE0b2k5dFNyNldodm5LX01JS0gyaFJkbFROSVJ6eWZacWY1Nm4xQktPZVFCT2NqTklwODd3?oc=5",
+   "published": "Tue, 22 Dec 2026 09:14:01 GMT",
+   "score_parts": {
+    "recency": 0.675,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.602
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "蛇行運転やウィリー走行か 30～50代「旧車會」神奈川県警が摘発（朝日新聞） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UVllIcnVKRy1OZGFIdXc2QU9TVHJYWnpmZnpBak9KUHFVcldvdnlFcFJzazRqX2oyV3I2RVZEM0RXUzhjQlZReGJrZU52c0hPV09NbUlUeE5TTFdIOTRudXYyTzFMS1FYRzV3UXZPS2FrMUlPTDBBSzh1RFhqYWs?oc=5",
+   "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+   "score_parts": {
+    "recency": 0.649,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "蛇行運転やウィリー走行か 30～50代「旧車會」神奈川県警が摘発 動画 - 朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXA1MDJna0ZGYl9lb3hoeWhkRzRlTGI2djkzUGNuMjVlU0JkbEx6bl9QNzRTZHd1MDZQY2VFdHp4OVZVNk1UT0l5bE9UNzkyTElORDdjdnB5UzNhWnJySF9CZjhmRHhrS2R5T2pyQkQtQ3lwZzFZeFMwLU1aaXhPd2FDcS1KQXUzNXhwQm01bUVQQQ?oc=5",
+   "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+   "score_parts": {
+    "recency": 0.649,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車やクラシックカーの展示・販売イベントが横浜で開催 関連の部品や書籍、アクセサリーも集う「Nostalgic 2days」 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jV2g3RzFTT2JfYUFXYVlHQnkwV1lNRWhqb2NzeWJsR2l6OWFFQzQ4a2I1aDl6NG4teUhybHEwMVN0UmdRYy1zOU5ZR0puZnJjZ0RzNXZIUDA4QmQ0R29LM3VweGVmSXd1ckJlT1laNVZqWmZZ?oc=5",
+   "published": "Tue, 22 Dec 2026 07:26:00 GMT",
+   "score_parts": {
+    "recency": 0.637,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車やクラシックカーの展示・販売イベントが横浜で開催 関連の部品や書籍、アクセサリーも集う「Nostalgic 2days」 - デジカメ Watch",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zdnM1TG9XZmVBRExGUWlXalhhLUpjVUhKUmE1bDhvQ3FPZ2ZyOEZCVXdvVE9sclhLX01QY0VTbkRIa05hN29DaUE3Mk55Y0lfT2R6VjdDTW9ocXg0VnBZUVMzNU1icHBHN2d3?oc=5",
+   "published": "Tue, 22 Dec 2026 07:15:00 GMT",
+   "score_parts": {
+    "recency": 0.634,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車やクラシックカーの展示・販売イベントが横浜で開催 関連の部品や書籍、アクセサリーも集う「Nostalgic 2days」 - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MNDV6bk1TSG83TmtSQWxjT0ZNNzdQenpzZ2dobW9aZTdDOFFfVmlZTFN2MEo5aHNpekNadGJYa0VOOXc0WWJjd0d4cE5DaEg3MUtxNzhMR3hQSHhLZHhfVHNWSWoyWHRWZnJhN01n?oc=5",
+   "published": "Tue, 22 Dec 2026 07:15:00 GMT",
+   "score_parts": {
+    "recency": 0.634,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "旧車やクラシックカーの展示・販売イベントが横浜で開催 関連の部品や書籍、アクセサリーも集う「Nostalgic 2days」 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zdzJtdUlSRjFkNFM1N3VpWTgzMGMyelNkdXhjdkJMejBRVTFNTGlZNml5N1loc0xjU1lUTnFHT2dkeVQ2b1BTcTRIN05VNTBqZnBqT3lGb1dOV0VnNG5n?oc=5",
+   "published": "Tue, 22 Dec 2026 07:15:00 GMT",
+   "score_parts": {
+    "recency": 0.634,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「旧車の弱点を最新技術で克服！」フルコン制御で“真の快適性”を手に入れたS30の新境地【写真・6枚目】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GdUozbmpGdVNpcDIzeS0zX01UckhiMVotY1IyQzJvNlktNXY1anR6YW44UEJKUUFSUUdxMkhabU1NZ2xkSVE0Nzg1dzB1cG9XYVRLTldHU2p6dDhBcFZWUmxIdHBjdmVRbzVDX0Fn?oc=5",
+   "published": "Tue, 22 Dec 2026 06:55:50 GMT",
+   "score_parts": {
+    "recency": 0.627,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "★年内営業ラストスパート！！ガリバー札幌石山通店のスタッフのつぶやき G000211797917585941 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15aDFrSU9uc2Fmak1xTGZOd2d6eUtJTG1yeFRkOWdHTTFXc1V6Q3JsQmcxREJYNnI1bWNtYU9HRlRLb3NvTi1sNWhCWnpxdGxlak9KeDBibVVBQ2p4Vm5URnZkNHJlWGNrNjZrSmJOZS1GUmg0a3EzMA?oc=5",
+   "published": "Tue, 22 Dec 2026 14:44:40 GMT",
+   "score_parts": {
+    "recency": 0.79,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  }
+ ]
+}
