@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-24",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 241,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "トヨタ 運転手自ら車を整備 板金・塗装の腕を磨く ：地域ニュース - 読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX3lRWHczZVdaSlFjRzBZTjd6TWp2d0NRWF93bWVhUnZqYW1fUkhxSXcwY2U5akRIVHZXallmTE41YnpkUEpTblJfWmdDQUNmV1h2SkVJdTR1ZmtJRFRYVy02eXpsZVVlS3VRdWVYNnM?oc=5",
+   "published": "Thu, 24 Dec 2026 00:12:52 GMT",
+   "score_parts": {
+    "recency": 0.984,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.695
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "【自動車事故】相手の車の時価額を超える修理費が発生。東京海上日動の自動車保険、相手方の車の対物超過修理費特約は1台50万円まで (LIMO) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnNSTFdoNzJ2dzlqX1RFclliSXl1eDVfb0dGUjNCeXJncF9aSkl3ZEpURUVLVGJQcjZnek5FaEs0SnF4TldrVTdIRXJpY1ZCcW5KUWxWaThyRHFGSVoxbmdPRkVqSEswaUVMUWtLYzlCaGluRVF2bEw4dFRUQjJzUnRyNEVaaGxCMEVKUm13?oc=5",
+   "published": "Wed, 23 Dec 2026 03:33:00 GMT",
+   "score_parts": {
+    "recency": 0.554,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.666
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "自動車事故で車の時価額を超える修理費が発生したら？東京海上日動の自動車保険、相手方の車1台あたり「50万円」まで。修理は6か月以内に - LIMO | くらしとお金の経済メディア",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1va0dNa2pHQTVka1JzSDE5a2hBWnJRMW94T2FoQkt4czRBRGpsUXRodzZ0a3VtQmFuOWs5MEdhSjl5ZjFGZFU0b3lHV3A?oc=5",
+   "published": "Wed, 23 Dec 2026 03:33:00 GMT",
+   "score_parts": {
+    "recency": 0.554,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.666
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "アメ車ガールズ、ふたたび集結。2026年12月6日アメ車ガールズミーティング in Saitama - YouTube",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wVnlWMHVHLXRZTjhKbE9TdV81WEVLS003ZENJdl9waWpFcFVlNVpuZmJlREt4RHJ2S3VwOE9pZEV3UQ?oc=5",
+   "published": "Wed, 23 Dec 2026 12:00:14 GMT",
+   "score_parts": {
+    "recency": 0.73,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.619
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "＜画像2 / 2＞お台場の“旧車天国”にマニアックな車＆バイクが集結 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRLS16NE5IWVZrQnZVWEp6dzNnN3E3c1ZHcnZzalhjVHAtd1JMYUQtMXlNN3ZGbkdEaW1xWDhjRGdNaF9OOHU1UV9qMHNBZG1ZbjlwQ3Ayai1XSEc2UzZXUnpZLXZwWUFm?oc=5",
+   "published": "Wed, 23 Dec 2026 10:46:30 GMT",
+   "score_parts": {
+    "recency": 0.704,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.611
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "12月に車検満了のステップワゴンで見積もり16万円、夫は4万円の格安車検を提案 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03WVpXN0NmSXo5TVV1VEFVbWduV0s5c211VjVkRmVDOFdfRlpaWlN4OE5GZW9RQVpNOXd6NklnenBNUWYzX05OR2VaZXpqRFowUWhmQzNGQ25TbXlRZVhB?oc=5",
+   "published": "Wed, 23 Dec 2026 17:24:29 GMT",
+   "score_parts": {
+    "recency": 0.843,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "マツダ・キャロルが5カ月連続トップ 2026年11月の中古車値上りランキング（グーネット） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMV9rRDVaQVRFaFRQekE4OHNTX1NRankwdUY0dHRveHdWeHVnOTdzVjVxaTYyc0JQMFNkLU0wVXZPbU9hVkU2WmxHRGx4LWFzdHZSWHRudThoS0pKZ0pTR2RiOWczRXFlTXZ6NVJUdzZvSFhtS3JJU3JxVk5WaVFGcEdObE1TeU9MekdTaXJnUk9ZRWpl?oc=5",
+   "published": "Wed, 23 Dec 2026 17:23:04 GMT",
+   "score_parts": {
+    "recency": 0.842,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "日産・リーフが2か月連続トップ 2026年11月の中古車値下りランキング（グーネット） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjB0Qzg3UnlFTVp3dm5kU3RmVG1hWkZWNVozU3JuOGtkeVlqMXBTd3VPazVmUTZYdjNHWVlEdENDZjg3Z085dWFPM0Fmek1FWTh4NlhteGl0ckowS0VVaTczbjFjWlFRU1FVSXRyRlRRcERCS2NOMUlyMmYxZFRRQlFqOWl1YmlzdmxIdW5ycXZHUW41?oc=5",
+   "published": "Wed, 23 Dec 2026 17:28:20 GMT",
+   "score_parts": {
+    "recency": 0.844,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.603
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "JR西が2028年3月の値上げを申請 堺の7駅から大阪は最大50円、通勤定期は6か月で最大1万760円増 - サカイタイムズ",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wRTFXMll6R2NWQk9wUmk4azRObzRVXzA3VmpOeGFoV1FGaGFVQTkxWkFYdkJGdnBJalZHTTdYVS1wR0pfT1VZeUNIZw?oc=5",
+   "published": "Wed, 23 Dec 2026 20:31:07 GMT",
+   "score_parts": {
+    "recency": 0.907,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.602
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "＜画像4 / 23＞【全51点】超貴重な昭和の名車・旧車がズラリ！ 日本の名車コレクション［1/2］ - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLVWh6dzlINTkzMlZVY01nd09reXdod2RNMUx0UVREaXRCdmxEOWRnV0wtR08wSlNUdGZwck5xa1JPMzh4WHMyMW45bDZtcDRBRllFeU0yVllzTmxmOXl4endPZEJxRzcwSEE?oc=5",
+   "published": "Wed, 23 Dec 2026 08:00:25 GMT",
+   "score_parts": {
+    "recency": 0.647,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "日産校が「斬新ローレル」を初公開へ！ 80年代のカクカク旧車ボディに\"ちょいわる\"をプラス 字光ナンバー＆ウッド内装装備のカスタムカーをTASで披露 - くるまのニュース",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WRUwyYlpFNkZaTXl1SHJYR0NhX1cxRkdIandoaTBIczg5Yzk0bU1pT3NYVTcxSHVPNGFSaEQwZXZrdVZzY2otSVE4cw?oc=5",
+   "published": "Wed, 23 Dec 2026 06:50:00 GMT",
+   "score_parts": {
+    "recency": 0.622,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "日産校が「斬新ローレル」を初公開へ！ 80年代のカクカク旧車ボディに“ちょいわる”をプラス 字光ナンバー＆ウッド内装装備のカスタムカーをTASで披露 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tUmhQeWZ4OHExYmdtT1ZZNGkxUFJCS0dLcmZEd3ZDdGVWNzBHbFRCQUxkMG0xalBzbEJUNTFCaENMYXpmU2w5RmpCSUFWVEFacXpLaFEyZkI2cDI0Rk1J?oc=5",
+   "published": "Wed, 23 Dec 2026 06:50:00 GMT",
+   "score_parts": {
+    "recency": 0.622,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "いちき串木野市が無車検・無保険で公用車を約5ヶ月使用 - NHKニュース",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oQ0xseVlEM2ZUMEF6REtyWnFxOGc1bjdPOHJtMk54bnRfNVN5d0lDRGoxaFRwTWZoXzRGaGg4Rm0xSXFNR3NVRzZJSzNkLVBERzVSQm5hUkptbUhOeDdJ?oc=5",
+   "published": "Wed, 23 Dec 2026 06:57:00 GMT",
+   "score_parts": {
+    "recency": 0.625,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.587
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ランドクルーザー７０AX”2023年式ベージュ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hbjZIdmZ5MWdfWGEzeHM0SUNhRTVYczJfdmR4VlQ1UFpGWnI0ZVYyOU5YY3V0eGtHeHJvMHVmZTg5d2NWM3RkOHRrQmJTeWpwRGNSNkRSZXNJSEpzeUc2QkU0bVpMbzVkMkhzakpzMHU1NWJVczJWQ2lCdzhNREk?oc=5",
+   "published": "Wed, 23 Dec 2026 14:37:40 GMT",
+   "score_parts": {
+    "recency": 0.785,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.585
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "「欲しいと思ういい車を買いなさい」祖母に背中を押され購入したピンクのクラウン　新車を迎えても手放さず、思い出とともに家族の車に - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSEs5cWlyZzZvY191ZFNrOVVUbXpIX2htaUtHaTNHTU5YVGppeExHakpncDBuOUR3RmxIaFdfQmVpRldScUFPSFVwbjBVOXZWTXBTVTA0d3p1OGpEaTVhdEowWGJIZzUx0gFuQVVfeXFMTnR4TkVBdzh1SGRoajlhR0d4THZORF92Tnk5WU9qN1hqdktvTnAtTnRPdjNTYnpsckx2ekJBdHcyYzVGNUM5VmxaSFR5MVF2X0tnQWRCX0QtQmFBVXpMMllYdHZxSTVTQnRIYkZObFE?oc=5",
+   "published": "Wed, 23 Dec 2026 21:50:00 GMT",
+   "score_parts": {
+    "recency": 0.935,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  }
+ ]
+}
