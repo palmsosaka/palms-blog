@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-25",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 230,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "車検時期から逆算し最長2年間、自動で顧客をフォロー 中古車販売店向けLINE公式構築および運用「Lキテ」プロプラン提供開始 - ECのミカタ",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xOWJDWkx2VjZRSmpMY25zb2RsdEo1YWI2bmQ0XzBXZjhGUHdzMXlFUjk2VHpDcmMwY2Uta3VKTVhxYW1KSksw?oc=5",
+   "published": "Thu, 24 Dec 2026 23:18:24 GMT",
+   "score_parts": {
+    "recency": 0.966,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.69
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "シエンタハイブリッド（10系） VS 中古CX-8（KG系）徹底比較！新車シエンタの価格で、中古車ならCX-8が手に入る！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95bjNmcElyaWJfV0RIX25zcE1MM1hsV2U4QnptazB6alVQOHJFUzRrQnpQMlg1TnJkMVpSX3habU91UUw5bXJkQ0FjWWVkOVVSTG9J?oc=5",
+   "published": "Thu, 24 Dec 2026 23:33:33 GMT",
+   "score_parts": {
+    "recency": 0.971,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "円安でも、全部の中古車が売れるわけではない｜出品増・低成約率から見る2027年の中古車市場｜吉田秀次 - JIJICO",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TNmZJUTJuQmNmdl9DVG1BN0tvenJXb0F6bXNvMHJicnNwOFEwbWtrNm5Ka0ZJaUJYSktPamtMZGhZbEliMTJGYjE0UmJxbG5IY3AzWnBTd0d0aFJJdXkyMjhHZnRLRUxC?oc=5",
+   "published": "Thu, 24 Dec 2026 23:19:58 GMT",
+   "score_parts": {
+    "recency": 0.967,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー高知店 ２０２７年初売りガリバー高知店からのお知らせ G015251797642303573 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LSE9MOWltU0c0UGVFdTlMX0xlR0ZzMDZTaEU2Q3BfYVFWSXJLRXkyUFZoWDZ3b044bUVwVXBDYjN4cTlyUm5odHIxTV95M2NSSjlOWDlwVWtQa3VmeDFlUUIyMmdNMkI1NGFmN0NHcWRBYXR4SjVRb2VZb0w1cWM?oc=5",
+   "published": "Thu, 24 Dec 2026 23:03:41 GMT",
+   "score_parts": {
+    "recency": 0.961,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像15 / 22＞イチョウ並木を旧車100台がパレード！「トヨタ博物館 クラシックカー・フェスティバル in 神宮外苑」レポート - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtb2xTRnFhcFM2Q1VYX3JpekZPRDRjSE9oWmRVQUNvRG5XSVd2V3R0dnBHd1BVLXJyVHVjd1l5RXptX2duOWw1MUo4MDlFT2pDWHEyWW9vLXQ5VHM2TzB5em9Eb0huaGVGUGc?oc=5",
+   "published": "Thu, 24 Dec 2026 14:29:36 GMT",
+   "score_parts": {
+    "recency": 0.783,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.635
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "中古車の買取実績、10万km超えが48.6% 海外需要と流通網が支える多走行車の価値 - merkmal-biz.jp",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE05Z2NIN0ZzUFh6WERYVVV4ZHRWUUR0S0RJd2hDb2M4YnI4MFVMYUpoZFlLN2hua1l4UUJvUndqZ0c0ODVSRVhJMmN3?oc=5",
+   "published": "Thu, 24 Dec 2026 22:22:43 GMT",
+   "score_parts": {
+    "recency": 0.947,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.634
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "「10万km超えたら売れない」は本当？ 約31万kmのプリウスも買い取られる「中古車市場」の意外な実態 - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWNKYlRILWZxdVp1dkhfZndGaHJHVy1YRTNmVHhKT3Rsclp5YUhab1dMdVNWR3JKSkllaGR0Z3VuZkg0dWRqd1luV2FxMXoxcFd0UklZdVpMVjEtclhlZzE5cW4xVDNwUU8yb1RLaTEtTkZ6SDd1b2pzbGttMmRnSkgtcmF6MVdQQV85elh4WWZHMmlK?oc=5",
+   "published": "Thu, 24 Dec 2026 22:20:00 GMT",
+   "score_parts": {
+    "recency": 0.946,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.634
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "トヨタ「MR2」現代技術で蘇り“東京オートサロン”に公開！ トムスが「旧車レストア車」2台を展示へ - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEtiODJSYWdaN1FkMUJkcEZ2ZGhFQWRnMkI3M1N6VWVtdUlsTkF5cnBfN1Q0S1BPM1ZMUkhoWkFfS01LYzJmc1A2ckstMnExcThUaFZYXzdsZjBDVThPelFXOFJyYWZ4b25sbDZycHBFeUVHcjVUR1k0Vy1teHZ1ZTc5ckJDclFCdjJxRTl3?oc=5",
+   "published": "Thu, 24 Dec 2026 03:40:00 GMT",
+   "score_parts": {
+    "recency": 0.557,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "トヨタ「MR2」現代技術で蘇り“東京オートサロン”に公開！ トムスが「旧車レストア車」2台を展示へ - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDgyaldCdnZoWlBQOTFYQk9yMExHVU1ZNHZvVFY2VUJhZHhoSWowSDZXczJoS3EtQ3l6VGx6Zk81bjdrY0dRbkRtOFhyazRfcTY4bkVLVDZWT2duUlZFY1EwT2hJWU9rbWk4MzF4QnRTdS1PX3J5eU42UkRWTWFRbndqTTg4WFYwcXdQVFR3?oc=5",
+   "published": "Thu, 24 Dec 2026 03:40:00 GMT",
+   "score_parts": {
+    "recency": 0.557,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "トヨタ「MR2」現代技術で蘇り“東京オートサロン”に公開！ トムスが「旧車レストア車」2台を展示へ - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdXdIUkZKM0ZNZjh6N094X2hfbVJmR0YyU053cVJhd19QbGlzLUhsTHh4VTZhSnRTME1XNkhtVUhDYnk3OHpTLXlTeTAtSzhtMmlmcUpFdFNURk4takdyZUR1czNaamhxbTJEQURzSDZ6NVNJVjlYeFJUdURKT21nS3kxaG9qMzJYdnZDRnJobUtFVk5U?oc=5",
+   "published": "Thu, 24 Dec 2026 03:40:00 GMT",
+   "score_parts": {
+    "recency": 0.557,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.617
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "年末年始のお知らせガリバー会津店からのお知らせ G000111798105368971 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY0I1QnJYX0hLblN2RkJHZEhzVVRhd0dJSk04OFNEU1Rvc2RfVXRZbkt3cU9NOWhLai1xQkJfX0pzVlhKZThLZzdZVnh6WmQ0Rk1UVmNiVXRMQzF5TlYwLXA0ekZ4MmdzQmVnbVpaV05pVUJtSnpsLU1SdGhRcXp3eVU5MjM?oc=5",
+   "published": "Thu, 24 Dec 2026 16:46:35 GMT",
+   "score_parts": {
+    "recency": 0.83,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.599
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「走行たったの1万km!? 極上で買いじゃん」は間違い？ 高騰する旧車選びに潜む“動かさない劣化”の恐ろしい落とし穴 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYWRzTW8td0dWTWktbWo5VzZBdEZrTERkUktZNHFHVWFsSXA4VWoyb1RaLVlWRUI2RGltTHMtcF9hRVlERXF6VDJXN0pFV05hMHczMlVLWWJPNU9QblU3aHlWVl90RFhWdjhxaVNuLXFUOHd6Vm1iUDNuR3ByTG1zNExLX1piZzRPT1BYeGx3?oc=5",
+   "published": "Thu, 24 Dec 2026 08:41:14 GMT",
+   "score_parts": {
+    "recency": 0.662,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.598
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「走行たったの1万km!? 極上で買いじゃん」は間違い？ 高騰する旧車選びに潜む“動かさない劣化”の恐ろしい落とし穴 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByV09nY2d3UmVkM2Q3aFVvX01zY2Q4OHI2TFhwNFZzeEo4NTZGekZVTURkem4yd1NvdDh3VGhwN3ZiakwtTG9rUEZXdXJHejAzaWlSSmh5dlJVTXVtTTgxeTJYMVdFNkVNZnRYYTQ0c3A1dkNBczhuV2pIN1BkOXc?oc=5",
+   "published": "Thu, 24 Dec 2026 08:30:43 GMT",
+   "score_parts": {
+    "recency": 0.658,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「走行たったの１万km!?　極上で買いじゃん」は間違い？　高騰する旧車選びに潜む“動かさない劣化”の恐ろしい落とし穴 - WEB CARTOP",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ENE9PQ0UxWVFCS3l3Y2ZmOXkwQlFBQ3VZSXJ5RDNzZTdDWXRwTU4tTTItX3FCYTBDM2NXcmxiU00taGpCOG96Uzk4OGRndVBVXzNqQXN30gFbQVVfeXFMT2plX0d1T3VUVUZBeXVwd1dqUGVtQ3NJTFpadU5MeURNZzg5cjVyZnRpN0VfZk1rLWRvd3BFWURMU0FDNlBYQXhzRFg0a25rRXhIQVFQTktLTllTcw?oc=5",
+   "published": "Thu, 24 Dec 2026 08:20:23 GMT",
+   "score_parts": {
+    "recency": 0.654,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「走行たったの１万km!? 極上で買いじゃん」は間違い？ 高騰する旧車選びに潜む“動かさない劣化”の恐ろしい落とし穴 - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSUZnLTNVallhRnk5d1A3Y0EtOFVHcTExRG41czBuWmkxeDNPZk92a19BMVN4WlVoUzlLeW03MTVVdDk0Q0hKb0N0aEN2NXJ5dE1mODVVdDlZVFhSUTgtak9sSkJfQ0JLM1BFTlItRVNTUTdqbklua3U1anFNRGxVRTB0UldWcW9odlZfX1FLVnRBdjNTZ0hz?oc=5",
+   "published": "Thu, 24 Dec 2026 08:20:23 GMT",
+   "score_parts": {
+    "recency": 0.654,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.596
+  }
+ ]
+}
