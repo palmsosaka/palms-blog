@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-26",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 178,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "気になるシトロエン2CVの出物に現金持参のライバル出現！ 29ps・エアコン・パワステなしの旧車を即決購入したワケは？ - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWZXN1ZFBSN2toVDdCdTFabFhzUU1TZl9tR1JxUWVmRVpOWlBXbWFiMlE0YWI2VjgzSXVvbFplWnpjTWhjTjNpenk0aFVWYUlNdGlrdGFfQURtQWI5UTVXbnJPTEJvcDBNRE5tUWZaRW1IR1JIT0s1MEhUT19EYU0?oc=5",
+   "published": "Fri, 25 Dec 2026 22:26:39 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.686
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "気になるシトロエン2CVの出物に現金持参のライバル出現！ 29ps・エアコン・パワステなしの旧車を即決購入したワケは？ - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43WGxXS1UzTUhud0xTSklQcjc4V2xBYTJGNzFYSHprSkVlV3pBLXFVVUdVS19zUlNhbmd3Y3FobFpXTktjdTVjektMRnZPSlZLbEFOdjVpODZJWjlSWkx5amRqVXZvTWpE?oc=5",
+   "published": "Fri, 25 Dec 2026 22:20:00 GMT",
+   "score_parts": {
+    "recency": 0.951,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.685
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー初売り2027！今年は12月26日から！ガリバー日立田尻店からのお知らせ G014101798172097541 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRmhvRl9ST0VOLTZoSGpaOFd2c0s1clVrVERSSzRPRjRwYmptejFrOG1vN2hTR3hHak03RG9lOE9sSjBQdUF4ZGNIeVViNl9uQXJpRGRUeUNBdjRUczQyc2YzQU40NHZ5b0ZQS0dnOWtDX25zemJWUHE3eFJkZGJRUDBR?oc=5",
+   "published": "Fri, 25 Dec 2026 21:27:28 GMT",
+   "score_parts": {
+    "recency": 0.932,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "【新春恒例】中古車のガリバー、14年目の初売りは史上最速の12月26日（土）スタート！過去最大級の展示台数でお客様をお - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KZ2x0ZURiWDhxa0xsSXVjaHpaM3cxQjZ5MnVLRGlsandmVGtBcUVPTVRqMXR6a2xoU1BMVDl6MllIVUYwZmdyX0dDcWwzM29jbFJYVS1BYmdZN0cybVBydjY0bTMyTDJuZ1NJUHpKdktDclVjRjl4Zm9mbw?oc=5",
+   "published": "Fri, 25 Dec 2026 18:45:23 GMT",
+   "score_parts": {
+    "recency": 0.876,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.613
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "【岐阜市の事故修理】「直したはずなのに風切り音がする」をゼロへ。ドアの閉まり具合とクリップ精度を見極める職人の耳 - JIJICO",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzalp3ZnVrZkp2MkVuSHNJSXFvbUsxZC1RX0ZMVS1vd1BfMEpZWFRDNjY4b3F0eXNWUDNsRjdaZjJPcndqZzNLY1dpSVhoRDMwbzdfOVJaMFBsLVBfaWc?oc=5",
+   "published": "Fri, 25 Dec 2026 21:01:43 GMT",
+   "score_parts": {
+    "recency": 0.923,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.607
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "【PR】家族の成長に合わせて選ぶ。新しい車の持ち方が、親子の時間をつないでいく - AERA DIGITAL",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Nb0NYTEQ1VEJaejlKNWpMRXF4VV9jMFA2Si1KaDRCOXl2U1V2M1Azc25aeU52bjktV0ZiMXA0dVlObWtIMFFoN3lCTTVuVHBk?oc=5",
+   "published": "Fri, 25 Dec 2026 23:40:08 GMT",
+   "score_parts": {
+    "recency": 0.978,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "【2028年3月】トヨタ車体 コムス 生産終了を発表！1人乗りEVはいつまで買える？価格・後継・代わりの車を解説 - 最新自動車情報",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWNXTnNVTWxRbHdob2pMa1FickpZMmhaUldyX1JlMkt2ZHN6eEF3bHJybG43S0tLcExBeE1raHpVQ0w1UG1FdFdqZzY4aUpMUDdWQWNGWEczMmxnaHVTd2h6Z3ZaSDJEZTVNeEg0Q1pzNjduM2U2YnhyLXgwekpfMmpMcw?oc=5",
+   "published": "Fri, 25 Dec 2026 23:08:20 GMT",
+   "score_parts": {
+    "recency": 0.967,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "13年超のクルマへの増税がついに廃止へ！ でも喜ぶのはまだ早い！ え、今乗っている愛車は対象外だった!! - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5NQS1Dc2xoRVBwQUotU3NINWoyMFpRbUhsck1kclE4R0NveUZlV1Y3dzFlMm5JVlJPU2lzVlBHbWxIQllidWNncW9R?oc=5",
+   "published": "Fri, 25 Dec 2026 22:00:00 GMT",
+   "score_parts": {
+    "recency": 0.944,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "2026年もありがとうございました！！ガリバー藤沢店からのお知らせ G002801798175586463 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYTNXdGRVc01YMDBHczBscnp5cEJ4d3BmU3doSW1pR3AtQmFVOWpXZG9pWU1jcjVsYzdFVjd0d1A5THRmNTFxTGJGc2lQYjVqYUFwSFVpLXowb0QwZlAwc1FYMzNPYzRKb2hmcHdXOVJRalZiTzBhMVpvbTdBT0hNOWlGOA?oc=5",
+   "published": "Fri, 25 Dec 2026 12:01:37 GMT",
+   "score_parts": {
+    "recency": 0.736,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "30年前の日産“名車”が“廃車同然”から劇的復活 おぎやはぎ驚き＆興奮「復活できるんだ！ここまでいって」 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jOUNjb1dFV0RZT2ZSSzZMWnh4UkJjZWFYQUZ6US1nMnJsUlZidmRqZlp5RFVYRU1PZk1rMXNSV1BQX1A4SURISEx1WWZ4Z3hPeEQtWjlyMkwyNjk0aGlsYWVMRXQ0a0cxQ04tWUlDV1ZGd2s?oc=5",
+   "published": "Fri, 25 Dec 2026 19:21:16 GMT",
+   "score_parts": {
+    "recency": 0.889,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.567
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ランドクルーザー250の中古が510万円台から買える!? もうプレ値は終了か？ 中古車1003台調査でわかったガソリン、ディーゼル、モデリスタの価格差 - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90b3RTQ2dlTmt5VXVMaWJITGZrX2VBTTMweW9hNFhTSC1oc1BoZ05KSHkzNk5ocEhqaDRZVFplQlB2bzRxN2lyRk5uSy1LZw?oc=5",
+   "published": "Fri, 25 Dec 2026 11:00:00 GMT",
+   "score_parts": {
+    "recency": 0.714,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.564
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "“100万円以下”で見つける中古車選び！ クルマのスペックなんてどうでもいい!? ｜ゲスト：伊達軍曹——瀬イオナと嶋田智之の「クルマでざっくばらんばらん！」#28【ポッドキャスト】 - KURU KURA",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvY3VjX05SamV2UDIzTnBKY0pTcXd3LUIyOGtna3J2Y1A5emwzMXUxRXdRR0xoS2xJOGIyS1NDZ1pzZlRnS19OQ0tfUDBkVDRtLTVqSXdpOHhaOUk?oc=5",
+   "published": "Fri, 25 Dec 2026 10:48:05 GMT",
+   "score_parts": {
+    "recency": 0.71,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.563
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "スピードと日本品質で築く海外との信頼～中古車越境ECサイト「ビィ・フォワード」成長の秘密（グーネット） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDZ1eG5pa1ZiOUVCc0hiVHZLcDdrTV95SXJSMTRTekUxUkIzTTRQYzJHUnJPZVZ0ZDNQRm1KTUp3UzQ3R3lMQ0pZbnV4WUVHNmNjNmpfaUtuQ3ZtSEhLTGphM25CUUd3QUI0U2hiX2ZDRGctSW9SSWJvQ2wycG9ISkhvZ1J0RU9T?oc=5",
+   "published": "Fri, 25 Dec 2026 10:42:39 GMT",
+   "score_parts": {
+    "recency": 0.708,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.563
+  },
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "【第一部】マツダ MAZDA3 BP8P 自損事故による大規模保険修理｜右フロントフェンダー交換・アウターピラー・サイドシル・ヒンジリインホースメント鈑金｜埼玉県上尾市 - www.goo-net.com",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SU3FadEhHbEptWHRaWi0zR25mdGRUVEVqZ25VQUpfWnpjTVd4WmpHMDJCRlRsS09vamFEdG9hdmhwcjI3VUJvWFV2UkIzLWhFYl9Vc05DbmVMU08yRGVTRkh2UQ?oc=5",
+   "published": "Fri, 25 Dec 2026 04:14:19 GMT",
+   "score_parts": {
+    "recency": 0.574,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.552
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "プリウス（50系）首位奪取！良コスパ車が人気に【人気中古車ランキング 2026年11月】 - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yLUx1MDRBUHVyTWJaSGlxaVhDTW5Wb2M1UVZvVWlETVVyT3pnRWk0dU5od2lYeWdTcTNZT01hZ0xHTjdVODhMVXdMWFRKOXpqTENTaVctWDU5Z19YTEpVM0JnakczNm5WX3lRM2N3d0c4QTRHYTc4NnpQeVBSd9IBekFVX3lxTFA3cWswRnM2YlRBMDNqX1pqN25YYVBvUWdQRG44bHVRaldWU282OFVrM2JvVzdGRnRXeVR3QzFIZllob0ZSM2tLSVZqc0pHQTF0R3ZKelB5MXZoOWhvWkVQWHpmcUkwa09DNHFKRXVHQTBlai01WWlDamF3?oc=5",
+   "published": "Fri, 25 Dec 2026 08:12:00 GMT",
+   "score_parts": {
+    "recency": 0.656,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.547
+  }
+ ]
+}
