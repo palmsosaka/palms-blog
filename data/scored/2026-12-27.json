@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-27",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 163,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「19歳女子が選んだ愛車は、まさかのS12シルビア!?」マイナーだからこそ惚れ込んだ旧車ライフ（MotorFan） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMMHlrWUFIeDdRUHNITE8yMURsRThSUS1zU2VYS3FVdWtMc2tzZVJZVzVpZnFndUVkWlhnM0xZNkd0SlpNMm9PdkFTNGp1XzExUmw4MWVoX3RBOEpfbDlIZ2JzQlVjVlRsb2g0NVdEN3djYTRfWFdUTjNkeEpKNE0?oc=5",
+   "published": "Sat, 26 Dec 2026 22:46:42 GMT",
+   "score_parts": {
+    "recency": 0.971,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.691
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "個人賠償責任保険、自転車事故で11歳の小学生に9521万円の賠償判決も。火災保険や自動車保険の特約なら同居の家族と別居の未婚の子まで補償 - LIMO | くらしとお金の経済メディア",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TMl96QUdremRTeU9HbnpkNUlOU3JXMDVrVVpBNlUtTE5aUTBIU2RiR1lFa3QxMWd4Yk02SDg0cUlDV1JyLWhIMFNvVWg?oc=5",
+   "published": "Sat, 26 Dec 2026 09:03:00 GMT",
+   "score_parts": {
+    "recency": 0.685,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.655
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【ガリバー初売り2027】ガリバー柏沼南店からのお知らせ G013001798190175580 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWMU1HZDdpZmFGTURDQmtvSE1MZmEyRkhMbHVXYURJNDdTVzJoVTFZTVFqWlFUaEk1Wm0yRzV3VkVOTFRZdXdGam9EUWVXbDV6dkpRWGNxcGtYeHNMWWFmLXNhaXlUeHpoM2d3aloySGI4VEMxdDFMdzNlcXU1OU0?oc=5",
+   "published": "Sat, 26 Dec 2026 21:05:55 GMT",
+   "score_parts": {
+    "recency": 0.936,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.631
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "60年以上前のアメ車が現代でも放つ圧倒的オーラ！ 1962年式〈シボレー〉コルベット C1（Safari Online） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpamROZ0szc2dxSHFmMjR1OFlnSlJONlZCVnVkM3VaX0xISTlTZHlCR2t0VlpTb0hLUnZjZTdWdDN0LVpEQ2p0SFRHMWZCLXZZUzVWcXk5WUpBdGRmY3hsd21FRlBadVBsTGdRcUkxczBYbnJ0eW5FQjdYc0Y5ZU0?oc=5",
+   "published": "Sat, 26 Dec 2026 13:00:19 GMT",
+   "score_parts": {
+    "recency": 0.767,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "60年以上前のアメ車が現代でも放つ圧倒的オーラ！ 1962年式〈シボレー〉コルベット C1 (Safari Online) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTlFVYzNfX0cwRi1hdWJ4M0QxaEI0Tm5iNnY2NTZPbC11TzVPSE41RW95dk1ScnJZTHdyTTlaRDM4WWdLYm1TLUhMY3JkV0g3aDdVM1hjZENUS0pIZjZ0eThmbWJRRjRhS1hXck50b21idHFrOVJzU3o4RER5R2pKNmpjWWpPcHM2Q1RMVVl3?oc=5",
+   "published": "Sat, 26 Dec 2026 13:00:19 GMT",
+   "score_parts": {
+    "recency": 0.767,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "画像3 / 9＞時価2億！世界に1台だけ現存するバイクがここに！世界の名車・旧車が集まる大分・由布院「岩下コレクション」 - ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWLUZKbTN0aGNJVi0zNl8tYWgxNjN0SVlDeTFEM0ZVakFkZFdlSktxbGdmckdkM3B2ejRBUVJRV3RlRk4zbkxHYXJzVXcwaXlaTHRLd2EyR3lDZ1dyWUM0bE43YUVJSzVFT2hPMGc0QWVTRTBmZWl2YW9xbw?oc=5",
+   "published": "Sat, 26 Dec 2026 11:24:31 GMT",
+   "score_parts": {
+    "recency": 0.734,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.62
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "今年、愛車に何回乗りましたか？年末の車の整理で、お財布も心も身軽に。【箕面市】 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zU0sxeG9FVmRRcXFjNlpuNER4TkxEWENNWTc2UUlkNGFZY0lfSTd3Z0VZcnFtalFILUwzRjAzMUw0Y2Y5OUVNVC1XT2tOZW1YYTBRZWRIMGRvbTI1UkpBcWRrZGNQaGI4RXVIT1kzQ3h5R3F4bkVhMkhxYW84Nk0?oc=5",
+   "published": "Sat, 26 Dec 2026 17:41:29 GMT",
+   "score_parts": {
+    "recency": 0.865,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.609
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "12月TSM恒例テーマのアメ車＆大排気量車で大いに感動す【西川淳の自動車1WeekダイアリーVol.58】（MotorFan） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80eWppLUFld2poRTU3aVY1X0hLdWs5ZVhfWnV1RThzU1pFbUNNRTB3MFpZRDQtQXhPOTNmdGFXdll5N3FsLUdsTF9UREs2WUU0T3pVdl9RSjEzUTFKQUM1VzBPeXVVTmI1ZG9VTXBUbnZZUXNGOGZCQnkxbXBEWHc?oc=5",
+   "published": "Sat, 26 Dec 2026 07:45:00 GMT",
+   "score_parts": {
+    "recency": 0.657,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "12月TSM恒例テーマのアメ車＆大排気量車で大いに感動す【西川淳の自動車1WeekダイアリーVol.58】 (MotorFan) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUNmZGplLTM0Nzl2aHlycVdYUEVaNG5CWm5vWDVwX2UzMUJGaDI2Q2FzUW9laUZZM3hTNjRmcmVnWjlGVUNmRXNqN09lbHNRa3BzdlIzVVAwbG1lanBDY1dWcDlzaFloU0dTRlRtNGEybUY0RkphcFgwakxLVWNENlMzRFQybjFXSE1lMmJn?oc=5",
+   "published": "Sat, 26 Dec 2026 07:45:00 GMT",
+   "score_parts": {
+    "recency": 0.657,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "12月TSM恒例テーマのアメ車＆大排気量車で大いに感動す【西川淳の自動車1WeekダイアリーVol.58】 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GMWRRS0duMWpyS2tCQldOYlhIV1dFSk15eUt5OVUyRkY2VUx4VHMxYTVQS2pOTkU3X0tWVGJoa1BKQ3ZIcFFoU003Ymw0eV9nSUJXTGljbDJLRUVaTTVDdHY2QTgzYkwt?oc=5",
+   "published": "Sat, 26 Dec 2026 07:45:00 GMT",
+   "score_parts": {
+    "recency": 0.657,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "なぜ日本人は“小さなバイク”が好き？ 2026年の「日本バイクオブザイヤー」は新原付に決定 歴代の大賞受賞車から見えてくる意外な傾向とは - au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XWERzUnE1czhLSzJWN19vcnRWSmJqVjk3VnljTWs4NXptRUVWajJMeFBuZHdUZGVYMjVfVzlydU1FR29XaU9DTlBHeWsyYm82Zk1ndWM1X0lTLVhIWUxtREt3NEVIZ3dlUEtoWlln?oc=5",
+   "published": "Sat, 26 Dec 2026 23:10:00 GMT",
+   "score_parts": {
+    "recency": 0.979,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.594
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【年末特典＆初売り】のお知らせ！LIBERALA リベラーラ一宮からのお知らせ LB00101798266149251 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoeXVPcWdibUFKYTIwWFZYeU1SX2lvcEdrOE5oNnZ0OEk2TWh0UkR1aC00RDNEWXJwTmNmXzlSSWgydEtOVlluVUh6NHZCYVZTcG5ieWJjTGt3TVcyZU9PeDZsbm42X0thSGVVQ0txb3N3a2phcURhYlpZN19GVlk?oc=5",
+   "published": "Sat, 26 Dec 2026 13:30:56 GMT",
+   "score_parts": {
+    "recency": 0.778,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.583
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“Ｎ－ＢＯＸカスタムG特別仕様車ターボSSブラックスタイルパッケージ”2017年式プレミアムホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXkyaUtNWGdoUWlJYkJXUXF3d1FHZmFIdHFlRlRTOGhwVUEwcUxUN08wZEtyOWJFaUV4dlJRT0ZCOVdCVTdNVWRnYnB2WXhSdXRNa2VNRDhXbFBwd0VIR1RUUk9fcUhlWnEzTEY4TlZWUHU5TzdyWGVJd1pJU2kwSGRpcXk?oc=5",
+   "published": "Sat, 26 Dec 2026 13:01:43 GMT",
+   "score_parts": {
+    "recency": 0.767,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「19歳女子が選んだ愛車は、まさかのS12シルビア!?」マイナーだからこそ惚れ込んだ旧車ライフ【写真・4枚目】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbEJNdHhRUm5ERndVcWowUWwwRXhXTmltTXhWMEo4bGpoNGN0QlVLaE9hNHdqLTIxaFM2TmduMFpkZHA1SW13M0toZWFBazNLWmpLLUYxQTZsbzJYOEdrbndZVkFhQ09ESVE?oc=5",
+   "published": "Sat, 26 Dec 2026 04:47:04 GMT",
+   "score_parts": {
+    "recency": 0.596,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー初売り2027！今年は12月26日から！ガリバー岡山青江店からのお知らせ G003221798260143310 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcHhzMDRnNVJyclgydzdvSXZ0X0JfU2tYeEdJYVBUN0FENFZGVU45QkFTQnQtZzZJNlZvVnV5X0ZZTE5WLTBWSHQ5MTY0amhUSHRNdEJIZ2E0UEhzejgxbVdHTlB1M2hhMWtEdmNQdUV6MjdLMWFfelBab09kNUd0ei1B?oc=5",
+   "published": "Sat, 26 Dec 2026 12:48:42 GMT",
+   "score_parts": {
+    "recency": 0.763,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  }
+ ]
+}
