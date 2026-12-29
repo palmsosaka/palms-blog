@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-29",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 201,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "板金塗装",
+   "title": "大事故の骨格修理でもメーカー保証が残る！ 新車基準へ戻す「フェラーリ」公式の工房 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VT25IeThzTzdpbTRVRVU1M3I4cllZZGY2bkhNRGNVRmhKYU4wZUhSa00xUWxxRHN0eEwzaWswTl9iV0RJUjdoUElWZFlaS3h5T3ZXMlFIUXlFNlB0QVU0c1E2VW1aUTNtaDNaNmRxNTVHSkZZRkxaZGNycw?oc=5",
+   "published": "Tue, 29 Dec 2026 01:03:26 GMT",
+   "score_parts": {
+    "recency": 0.953,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.736
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【中古車選び】いまどき「200万円以下で買える」おいしい狙い目SUV3選と購入時の注意点 - ベストカーWeb",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81OEFIN1lFUGpIMWU0SS1HakhOVTIyOEQtcXBEM0RSbVdzRVktN1N1ZGlHWkV2VkhVLTZMQXN3OHB0a25BQ0VvQ0hDcUV4QQ?oc=5",
+   "published": "Tue, 29 Dec 2026 02:30:00 GMT",
+   "score_parts": {
+    "recency": 0.983,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.645
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中尾明慶、希少な愛車との2ショット公開 1971年型の“クール＆ワイルド”な旧車「カッコいい!!」「マッドマックスに出てきそう」 - 山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HX0VCd25lelNpUzFSV3doeDV1aUtTRjZpT3NJRV9XcWVkNGNJblZDeUt3aFF4NHJVNVU4NTFyTXA1QXVrNTdHTHdRRGt1R243MW42aWZyUnEtSHlIOWduRFU2ZDgzdkFXcFdCcV9VQQ?oc=5",
+   "published": "Mon, 28 Dec 2026 18:03:07 GMT",
+   "score_parts": {
+    "recency": 0.807,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ノートe－パワー X”2017年式プレミアムコロナオレンジ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWjVFdk0tRkpubGc2NUxkTDZEaWY3MXN5ZGNuMm5pY0NlOTFoMlJqelVsQXFPOHpGNGllbnJZSllLRWM1dkdON183MTNXUDZLUUFPaFh6ejdBQWQzM0hpOFg1YjdtU3lDZTRjbmp4QVNsM3FxbHJTRDV3SXR4aU5feg?oc=5",
+   "published": "Tue, 29 Dec 2026 01:46:52 GMT",
+   "score_parts": {
+    "recency": 0.968,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.641
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ソリオハイブリッドMZ”2020年式パール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1Q0VHRoQlZCZGQ4TGJoaUFRcmlUUHZVZ2FzSFhfX0d5MUgxN2h1akdTY25ZTjl2MGZaWjFiTm5rWlp0N1hzelZVc19uWHVBU0ExWVV0VkVfclZGZzlZX3FMOEFMd0JrM2p0djBQQU5GSEQ3SFNieEo3R281QzlDTzhB?oc=5",
+   "published": "Tue, 29 Dec 2026 01:40:52 GMT",
+   "score_parts": {
+    "recency": 0.966,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“インプレッサスポーツ2．0i－Sアイサイト”2012年式オブシディアンブラックパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUVdQTWoyY2VqMkNWX3dUbnNWbThwY2tkZ0x2ZFQyQTJrdmE2cXZaNUtEODBTZllXRWxnWFNwdEFmMkNoblE4R2IwaXMxelFDMFkydE8zSnc3TVVkSFZXRlRadEFCckNZMURlLTJsNktsbEJ0cDM3amxybEJPQmNYUER3?oc=5",
+   "published": "Tue, 29 Dec 2026 01:40:51 GMT",
+   "score_parts": {
+    "recency": 0.966,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“プリウスS”2011年式ライトブルーＭ入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUjFkaU9QTHBER21HYnhTYVhuM3hNWmRiLV9GcF9kRmdIcUoxZWo0VXRTbms1VERObGgwc1FTa1RGLXVfcm9WX2V5a1cyM0JmUlo5RmF3cTZFeU9Cbm84UnI5TWhuVzVHZFZKVVU3RTJLRWFtOTRmM0lJVWdtNlk?oc=5",
+   "published": "Tue, 29 Dec 2026 01:40:59 GMT",
+   "score_parts": {
+    "recency": 0.966,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.64
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“コペンローブ”2014年式ホワイト入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTEtDbTdISkpyak90cWNIa2E2X3kyT3NBU0prVmx3dExQWkpVVWdScVBNYl9kaXZOY0N0VFozOGxYVy1vMUdSVGZlVjB2R3FqLVloR29HZ1lWT3ZGSndDbEJ6cFRISWw3cUZFYTVKd2VwMkdIN0Z4UFgtMGFJdw?oc=5",
+   "published": "Tue, 29 Dec 2026 01:18:57 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.638
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "年末の中古車相場は、本当に相場なのか？ 年明けに確認したい3つのこと｜吉田秀次 - JIJICO",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QNWJkSFNRTENwcDNKdS1JU2hrT2NRZ3o2WjB6emhOTTVfZFppNjhVX1JuMDhsdUtCUlNzMXNnUkJPcWN1Wi0xNHNGTFVMWVk1R2pkVXNmS183NDBmaTBBZlc4bHNWQldl?oc=5",
+   "published": "Tue, 29 Dec 2026 01:07:39 GMT",
+   "score_parts": {
+    "recency": 0.955,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.636
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "「ちょっとぶつけただけ」が大モメに!? 年末に注意したい交通事故3選【自動車保険】 - Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10VndQc2Rva2F0RHNCeS1FdlYzQVAzQWtjeUlrNzE2OGRFQkI3RjFET0RoTGhxNTRQLWNBeGREaHN6OWtfdUstOUV3eFNHX3BCYjJvakc4OFJfQWw1Yld4QnNOcXNHVXdt?oc=5",
+   "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+   "score_parts": {
+    "recency": 0.598,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.629
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "アメ車ファンミーティング in Chiba｜レッツエンジョイ東京 - レッツエンジョイ東京",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5MEZ3R3g5a1BKQ2FxeFVsbFZEUnc4U0hQVnk0ZFNXTGhXbFdYSnF1aUQxdFhrX0NuU0Fjb2VkX0Vic3F6MHc3ckhVaDdxSUtIbGc?oc=5",
+   "published": "Mon, 28 Dec 2026 11:33:24 GMT",
+   "score_parts": {
+    "recency": 0.672,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.602
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "中古車のプロに聞いてみた（第25回）：査定は過去最多なのに相場は急落？数字で振り返る2026年の中古車市場 - リセバ総研",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fWFIzUG9kaHNEcXR1MThpMXB6V3labjR4aXVma2p4c0ZBQktKYlJGeno5OThvMUVISDZUd3ZFNnd5NG03Vk4xMGFvWTc3aEZEWTRHN0VzNTRzSXZZUmtiazYzRQ?oc=5",
+   "published": "Mon, 28 Dec 2026 18:14:18 GMT",
+   "score_parts": {
+    "recency": 0.811,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.593
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "2027年に堺で変わること 介護保険料は値上げへ 印鑑証明、バス、水道、選挙など - サカイタイムズ",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XVzYyWk9lYkt0c21pa01talVFVDI3ZHlqekVOVkxNazczU2VJY3hmUVE3bXIxY1Z5RHVmcm1FTWZBVlI3MktLam9wdw?oc=5",
+   "published": "Mon, 28 Dec 2026 21:00:00 GMT",
+   "score_parts": {
+    "recency": 0.869,
+    "engagement": 0.0,
+    "keyword_hit": 0.75,
+    "theme_fit": 0.4,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「これは買わなきゃダメだよ」酒の席で大盛り上がり→翌日に“激レア車”即決…そこまで夢中にさせた1台 - UQライフ",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVXRNNXhRczBON1ZidlNNbHBRQUQ3bWFVVmQ3X1ZMTXQzX2VaeTM1dlU1X0NMQWQ0SVFZLXdHUjgyX1BJMGxuWXFzMjJ3ZTFKVUctclh5OUlpOFdSNXlfYmgtMHVmU3p5NklvZlN2Wm45RDVKVEpaNl80Q3dPZmJGSw?oc=5",
+   "published": "Tue, 29 Dec 2026 01:29:00 GMT",
+   "score_parts": {
+    "recency": 0.962,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "「これは買わなきゃダメだよ」酒の席で大盛り上がり→翌日に“激レア車”即決…そこまで夢中にさせた1台（ENCOUNT） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95amlhS0pKVlpDLUN5ZjBTcDhndzUtM0Q0OU93N193OEZpN0dUbHd4dlFJMkFoR0lSa3VsWk04RjZWZllsOEFCVGdSM2hmQXhVanR6WG5NVHJ6R1hTQVlzX01vNTFsV180bTNvNDVJZEVOYnZ6SklhRHJ1LTNmYkU?oc=5",
+   "published": "Tue, 29 Dec 2026 01:20:00 GMT",
+   "score_parts": {
+    "recency": 0.959,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.588
+  }
+ ]
+}
