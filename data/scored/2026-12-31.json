@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-31",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 255,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "GT-Rを抑えた1位は? エボⅨ、インプレッサWRX、SA22C・RX-7…旧車レンタカー試乗記ランキング2026 - JAF Mate",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zaTZqd0RYRVhsd3l6Q3ZNQW82dXRFV2x1SE9sNHI4VHhUVzN4c2ZGSG1qNkwxaXRpX3kyR0tvUWV0N3ZPUU92eURyVDdtbGJmby1vMmdsYVdFb0E?oc=5",
+   "published": "Thu, 31 Dec 2026 00:34:19 GMT",
+   "score_parts": {
+    "recency": 0.983,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.695
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "酒に酔った状態で軽ワゴン車運転、国道で追突事故起こす 容疑で40代会社員逮捕 神戸 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xY05ISUt5MlZ1TnlSTWFrWS1EUi13OHltZ0pyVWUxdHpjc2J3YlJlankybzNPQ1ZiX2luaWY2R1ViamM1VDVyMzRISzNicnB5bmd1bnAwVXZlcUcwU3VpZ1JpOGpxLVh3YVJBN1V1MUVTelE?oc=5",
+   "published": "Wed, 30 Dec 2026 23:47:00 GMT",
+   "score_parts": {
+    "recency": 0.967,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.69
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "車2台に玉突き事故…車を置いてそのまま逃走 21歳の男を逮捕 「覚えていない」と容疑を否認 浜松市中央区 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuME9iNlFMU1lIenh6VXhHRjd1TlA4WUx3d3NsZGczcWhla3JrVXFsdFFMNGhGOTg1c0xwZnNzT3p0RW1hY2M0eXprTW9GSHZST0xFbzM2NmNwQmRnNGQ1RVVMSGpLNGlQMm12NEplV2Y?oc=5",
+   "published": "Wed, 30 Dec 2026 14:14:00 GMT",
+   "score_parts": {
+    "recency": 0.768,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.63
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "アメ車好きのアメリカ人も驚いた！まさかの日本車！ - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CdEllU3ZrSGVJUTdJRVNqTW1sUjN4NUFFMWNtdWh5UHRlTTJLTmhDSmhJcC04OTBxelFn?oc=5",
+   "published": "Wed, 30 Dec 2026 10:30:35 GMT",
+   "score_parts": {
+    "recency": 0.69,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.607
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【箕面市】中古車を買うなら、お正月！ガリバー初売り2027は1月2日スタート！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuNXROcWdBZUVfc0dmckxtc21Id3N4RTBMXy1jdU9IdktmTlR5QVpMbGNGUmxPTzdvRHRzQWtRTmVHazdoYmh1WTcxVUdsRUJ5b2x2RkFfbUdpQXFtU0lxTXhDV1JYSWx4RU1zek53YW5YV29udzEzLXJMRkhWUU0?oc=5",
+   "published": "Wed, 30 Dec 2026 17:32:12 GMT",
+   "score_parts": {
+    "recency": 0.837,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.601
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "2026年もたくさんのお客様にご利用いただきありがとうございました！！！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTlwZ2NIN1VKWTJGR1JpcXFkQ1cyN2ZKbC1VbW1jMGNMcDZ2NW1Tem11bUFwLXA1ZXVLZkdndkxlN3czUEtvQlItZDNMNHBhSnJHckZuYzNkMHVfSlM3bGwwSk1YSnBMell2MHBXbEdYUU16Q0VkX3NpUTZfTXR5T2lR?oc=5",
+   "published": "Wed, 30 Dec 2026 16:57:54 GMT",
+   "score_parts": {
+    "recency": 0.825,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "12月TSM恒例テーマのアメ車＆大排気量車で大いに感動す【西川淳の自動車1WeekダイアリーVol.58】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XUllPQWdCMzYwa1E0bHRsVllOYVp4cXhPeUFOMGh5VFhUZ0U2c2pCVEdGWS1MdzdzbW8tZnFVMXc0SU9WMHRsRG9WbnptcHlHb0NFMlhlcldyWWppclpJMklhVnpfZEZFYURnemtR?oc=5",
+   "published": "Thu, 31 Dec 2026 00:10:41 GMT",
+   "score_parts": {
+    "recency": 0.975,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "ココリコ遠藤、愛車テスラを大胆カスタム “未来感”あふれる姿に大興奮「こんな変わるんですね」 - ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUUZmQ1BCU3IybFhwejZ6V29GbFNiWE1BcTZqSHpiSW9lVkRLUFAyWW1fZ3NwMm10RTZDdWE3WXJiNU1TcVZBcXFQOXdUdmw5LV9WYTNhRlRqeHQwV1VCTXpkOWxENXMxdHV2T2lLczRZenVIYTNwdUtlNA?oc=5",
+   "published": "Thu, 31 Dec 2026 00:03:38 GMT",
+   "score_parts": {
+    "recency": 0.972,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.592
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“アクアG”2018年式コバルトブルーメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajBlcTJ3NDFibXo5Y1dBWl9EZGJCUjZBcGUwNU5RaGNZMFFab1NPRi03X0hLWDdpRTlpZ0JxcXFnOURVbko1cjV5RkhPM3FzMHN2S3pTR0ExazRvMlBEeTNiQlBWT0pCZkdZcjdNTkd5bU9BMXBROTg5ZWZoV2h2Vjlybw?oc=5",
+   "published": "Wed, 30 Dec 2026 15:50:52 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ノートX ブラックアロー”2018年式ブリリアントホワイトパール/スーパーブラック 2トーン入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmZnRkcxLUJCQmRqblBmcWlXWDlFVWF5Z3NDY0UtZEdzUDlaQi1sODkxcjlZcGllWk9XUTNRdC15OGNic1J3eEM3UVZxcGJpLUZOOFFEYmZ4UDBpZ2htNUtMc2hnZGQ2TXVoNHJlVGc1eHBOdlYzcmczaHh6Zmg4VVVkNA?oc=5",
+   "published": "Wed, 30 Dec 2026 15:50:52 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“フィットシャトル15X特別仕様車クールエディション”2014年式プレミアムホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzVDZ0kzWTcyTWw3emtBTFNCY2lHVlhpUC1mbThoVUc4SV9SWHplQjhYM2FlbklwdlBzWmhJNk1ZYk9uN1RncUphTnJlcEQ3UGpHaW5aWlIyeXhyaFpMdS02dGYxV2M1TGc0TUtTZGVmeDRIRlJqUmxRQU02REljcEJuYw?oc=5",
+   "published": "Wed, 30 Dec 2026 15:50:52 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“タフトG ダーククロムベンチャー eco IDLE非装着車”2023年式サンドベージュメタリック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzBuQmRpWmlmUjlTNGV6S3d4SzJQN1QzT3ZBaXNacVJLU3hxbVhLejY2bVcxMXdvTk5lemRyS0VDRzB0VDhRTmpDZVhnWDh3ZFFEZlVZdERGMWtCcWlxMjRQZWdCVFBLTFY5bjZLMm0taV9FbzZLNlpDNDMxUWpTbllZbw?oc=5",
+   "published": "Wed, 30 Dec 2026 15:50:52 GMT",
+   "score_parts": {
+    "recency": 0.801,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "軽トラを自家用車として買っても大丈夫？ 税金から車検、任意保険まで年間維持費を計算してみた（ベストカーWeb） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9icFZBZ25GOXNwR1RPRi05aFkzWjBpZnl6RFFJWEhIeVZ0WU5yRTduTTdMZklKZ2RkMHRqcnZVM2J4RW04R3ZsQ2Njc0stMHNYc2hWb1Q1bnh3T3FWMmZLcTY5dG85T2R2VHRuZVVKZXFibUVZN3liU2c3aEtWNFk?oc=5",
+   "published": "Wed, 30 Dec 2026 06:00:49 GMT",
+   "score_parts": {
+    "recency": 0.596,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.579
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "光岡「新型“2ドア”スポーツカー」登場！ 丸目4灯×メッキバンパーの「旧車デザイン」を匠の“手作り”で実現！ クルマ好きをワクワクさせる “手作りの1台”に込めた想いとは - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXVLcEM1c1hhT2lrWnRnM0w5bEtVZXdjaGNwUHk4aFZrU2lraVU0ZVEyV2plbExrZnYwaUI5MWNzRGoya1VwQkFQVVpZVHJjWUtWdm1nMHFMZVZQa0U2RU1RN1k1aGJfd1pQQlZDVG9BVk9JTzdON1dnQnY4emJjZlJjcUh1cDA3dlHSAYYBQVVfeXFMTkNqUFlVM2M5WWpsVklFZVFmV3RLQXpab3kwRVRuQnVjakFscEE2MTRyZ0hLWjliSDM5Q01iTkZFUXRuLVZfNWhsdlAyY1Q3NWxoeEN3eXhVLUdlSHFzMExOQ2ZpS25wRGMxWjZ5MnJMYmF0S0k0bEJUVnlsUlF4NlE1Yk5NNFE?oc=5",
+   "published": "Wed, 30 Dec 2026 05:32:12 GMT",
+   "score_parts": {
+    "recency": 0.587,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.576
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "【速報】北海道・道央自動車道で15台絡む多重事故 3人けがも命に別条なし 路面は圧雪状態 - Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80S2xsTm5VTlh3dW1ndUxBMXE5Q0o0eGZhRG9Ma1hicmtCX1RQTnVZRXFVU0FkZUxIQk9GcGNnZ29Nbk15WVR5SFQ0WjBnTl9ZUURZOTMxaW5sNk5PcEtZaVl3Z01BaXFsLWg3eTdn?oc=5",
+   "published": "Wed, 30 Dec 2026 04:44:00 GMT",
+   "score_parts": {
+    "recency": 0.57,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.571
+  }
+ ]
+}
