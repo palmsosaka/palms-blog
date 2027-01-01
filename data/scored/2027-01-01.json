@@ -1,0 +1,239 @@
+{
+ "date": "2027-01-01",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 223,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "「恐怖！」事故の相手が無保険！ 過失ゼロでも修理代は自腹に!?【自動車保険】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDby1mQ0lCdHBOYXlPTC1oWmR5djBtLTByTTg0d3BPODN6anZiZFZTcjlHb0lqOHFWbjZIZVY1VU1IblBSQ05tSnV1ZjhqZw?oc=5",
+   "published": "Fri, 01 Jan 2027 00:10:13 GMT",
+   "score_parts": {
+    "recency": 0.968,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.79
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "スリーサイズも走りもケタ違い！ キャデラックの超ド級EV「ヴィスティック」はただのデカいアメ車じゃなかった - ALBA Net",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fM2J3UlMzSlNWaFhKUTNIN3YwYWRGamNfZ3JEUFJaT0dZOXI3dElDYi0zRVNZSEowOGJrWUhFRklQbTJaWHZjanh1VVFtSU9aWUpkazdNcXAxY3VVc25UZWRIcjlfcDRoSnl0WUIzU2tPLTFtVl9mUQ?oc=5",
+   "published": "Fri, 01 Jan 2027 01:15:06 GMT",
+   "score_parts": {
+    "recency": 0.99,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.697
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "スリーサイズも走りもケタ違い！ キャデラックの超ド級EV「ヴィスティック」はただのデカいアメ車じゃなかった - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GWm5TQzFHekpiMG9LaTdZaFZCVllnQTdiTkNuejJpZXB2XzF6a1ZoaXBlenNPcWVyZ3pqaUJ3bzVPMlJnTmFiZjVXQ0ZxZDJoUnBHZ3NpcURESTB4enc?oc=5",
+   "published": "Fri, 01 Jan 2027 01:15:00 GMT",
+   "score_parts": {
+    "recency": 0.99,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.697
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "スリーサイズも走りもケタ違い！ キャデラックの超ド級EV「ヴィスティック」はただのデカいアメ車じゃなかった - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUmllOWlYR0UyR3dNU0E0Y2IzMzR3R3oxcTUtYXdEeVgtODAwYUhWVVR3QjNTdkJGOXV0TFRvaFhYR0V5OTdwUzQtcDlKaUs2Yy1SVURUUkU4ZGRzbF9RTl9mX1FPSUV4TG9ieTRKMnhVN3RmbG9tVkJjZ2drUHM?oc=5",
+   "published": "Fri, 01 Jan 2027 01:15:06 GMT",
+   "score_parts": {
+    "recency": 0.99,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.697
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "「赤ウインカー」のまま販売!? 6.4リッターV8 OHVのジープ・ラングラー日本正規輸入にアメ車マニアが歓喜する理由 - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMWpQRUpWb2kzMVVDWWdocTk3SEJKdnJSLUlkd1FGelFYVU5RSXRzeG5KMzB1NnRmRkliR3pvVEF3clRCdWN1NWY4TVlXZmhoYWlzS2txRE1PU3FPNEZpY3pjWFlDcWxVamY3V193blJ3QzZQUEJpa0g4OE1YSFE?oc=5",
+   "published": "Thu, 31 Dec 2026 21:30:06 GMT",
+   "score_parts": {
+    "recency": 0.912,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.674
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "「赤ウインカー」のまま販売!? 6.4リッターV8 OHVのジープ・ラングラー日本正規輸入にアメ車マニアが歓喜する理由 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sSE1XdE4xR01GRVhyZEZ0dnlWWjFkOUtSZU1QQzMtTVZqbHVPNnJjWjd6MnlZYzJab3ZPU2Q3R0pLWU4zX0hmS2Ytbi1SMlY4WlJiOG0teUQ3MXpES3c?oc=5",
+   "published": "Thu, 31 Dec 2026 21:20:31 GMT",
+   "score_parts": {
+    "recency": 0.909,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.673
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ノートe－パワーニスモ”2017年式ダークメタルグレー入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeUJGa0pSVmV6bFZsRW9HakhLT0F6VlVxOGo0bkJ6cTBQX1pFZFVLOEZqUUVDSHhnT2plYmpmUHZ1c1JFQ1Y0V1pLZWdtSDhFVVdDQ2V2M0VkdzZRQlQwVzFfOVByOWY4aUEzWFlJTWhJekJSRmRkTnNoOXNiNXVLWHlRYjk?oc=5",
+   "published": "Fri, 01 Jan 2027 00:26:56 GMT",
+   "score_parts": {
+    "recency": 0.974,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.642
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "スバル「インプレッサ」日本仕様車 2027年夏ごろ生産終了 中古車相場への影響は？（グーネット） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDRyNXgzZWhvU3Nqd1ZmbGEtYmpPOVAtVjhram1Oc1cxdXRIUllpQjUxcDlYSnk1VVFMYzg0aEJIVUdCcXUzaTFQd2d0clh2a1djRndkaFliR3pjVHoyMjAxZ3NpUTg1Rk1uV28wT243b2JaS05EZEJ2TjRCb2FKU3A3TWhEVTNm?oc=5",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "スバル「インプレッサ」日本仕様車 2027年夏ごろ生産終了 中古車相場への影響は？（グーネット） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQklCMTN4eW9ERFFlMko1UEJPSHh3N1l0UTVaNUg2MU1ESG8yUlpVX3pqQno2YjhEaEtCSFhDbXNmTTRoLTVXOEgwTEd4dlhEMHA3N1BJb29VdlJFN2g0SUZWVkVvSlgzYldZX2twYXNYcTA4ZW5nUkc3aFRmdkIxVnc1TnZvcS1SZmFWbjhMcDZGQkRC?oc=5",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.639
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "Jeepはなぜ世界中で愛されている？唯一無二の魅力に迫る！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaRHBLQm9pU3FERVdmSEhsdUhEcktoWFh6cnFpclJXRjAyMy15WkVHV1l1ZDg4aDBtOF9xckJ3RnRNdjhndC1kM3lsRHNUcXRtNGNLczQxTVJ4MW1GSlBGcy1vLV9ZcXVrcF9FeGxNeV9MblZ1dElGUlVCSQ?oc=5",
+   "published": "Thu, 31 Dec 2026 18:25:08 GMT",
+   "score_parts": {
+    "recency": 0.848,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.604
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "ガリバー171箕面店の初売りまで、あと2日！ガリバー171箕面店からのお知らせ G008381798719448196 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aZVF2S3huYjBRTUQ4dUVMNUtJZW15Y08zMXhwc1U5WXBvV2ZKLW1jSTlYUlotQ2hfQ0Z6Ulp6MmlpSEdvR2NVcWlodGN1bzI2dU80WXQ0ZmxyOVY3bVpGNXg5cHM5a0J0QUE0NkNQS1NCT1FOSlM1Qy1rMDkyTGc?oc=5",
+   "published": "Thu, 31 Dec 2026 16:54:51 GMT",
+   "score_parts": {
+    "recency": 0.817,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.595
+  },
+  {
+   "source": "google_news",
+   "query": "レッカー",
+   "title": "〈千葉豪雨〉冠水相次ぎロードサービス要請が急増 レッカー車もたどり着けず - 日刊自動車新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTjdyU0JDUG04bDdObE1SZjZWbmtlOFpQNkptNFN5QnNnVmR6b29xWkV3QTlUZE1aWGdvdXNaUDZTZFppR0VUdjFwdXpMLXdieVE?oc=5",
+   "published": "Thu, 31 Dec 2026 08:17:15 GMT",
+   "score_parts": {
+    "recency": 0.637,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.591
+  },
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "ホンダ「S2000」にC4コルベット純正ホイール！ 愛犬と駆る水色×タンホロの粋な1台（Auto Messe Web） | 自動車情報・ニュース - carview!",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUNUQzJJOVlzcmFwZHMzRVVGYXc0U1F0NDRtN1BKQXo3c1pvdmg2cVRHRmFkeXNvaW1BUUVONHp5LVlGREJ2d18yOVVXNjVzNjBtN0hFWTg5cXVqSTF1a21UeUpTZnN3TjdsQWtObUo0ajBsUk13VXhuRTJIeThuLVJFdjEycExW?oc=5",
+   "published": "Fri, 01 Jan 2027 00:00:06 GMT",
+   "score_parts": {
+    "recency": 0.964,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.589
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＭＡＺＤＡ２15S”2020年式ソウルレッドクリスタルM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rMlNaUXRXWkJvbjBRWFg5NTBTTHJhODg3dy1RZmhveEdLMDNHay1nZG1CWThOWjItRTNNcmNxRThXdjZxLWFlR3d1aFFCRDRiVmdYUjZuMnRhSXFZVFIwX0paTnJSZDNsdU83VDVyb0d1UzJEZTM1Yi1TQVRXQQ?oc=5",
+   "published": "Thu, 31 Dec 2026 14:36:10 GMT",
+   "score_parts": {
+    "recency": 0.768,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "“憧れの日産旧車”社会人1年目で購入→中学時代からの夢、いざローン返済が始まると…そこまで情熱をささげるワケ - ENCOUNT",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05X3lYWXVJVDFVTFNOQm1feDRjZlBIRmN1Ni0xRjR6bW9USm1neG5kd2ktVXlydDNJMjI5d2JLQlQwTnRuVlNMREg1dzAzbUxIZFlB?oc=5",
+   "published": "Thu, 31 Dec 2026 06:28:59 GMT",
+   "score_parts": {
+    "recency": 0.599,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.58
+  }
+ ]
+}
