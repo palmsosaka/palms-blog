@@ -1,0 +1,239 @@
+{
+ "date": "2027-01-02",
+ "weights": {
+  "recency": 0.3,
+  "engagement": 0.2,
+  "keyword_hit": 0.2,
+  "theme_fit": 0.2,
+  "novelty": 0.1,
+  "threshold": 0.35
+ },
+ "total_items": 203,
+ "candidates": [
+  {
+   "source": "google_news",
+   "query": "アメ車",
+   "title": "【RC10】荻原次晴が伝説のアメ車バギーを購入！80年代復刻版の魅力を大興奮でお披露目 (2027年1月1日掲載) - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBVDExSmlTTkRHaFB1Ny01MUp5bFJUczEtSy10eE93emx5dklJNThYN2ZKdTNlSFQyWEFUTDFGZ3d0VkZFbHpjMFVVX3dTdjRBTUhiNmFlOWlRS2FLaHI5a1NNWkpUZVJ4OGxCMzNzbUhlSDR1RnAzY0Nn?oc=5",
+   "published": "Fri, 01 Jan 2027 12:12:08 GMT",
+   "score_parts": {
+    "recency": 0.718,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.615
+  },
+  {
+   "source": "google_news",
+   "query": "堺 交通",
+   "title": "阪急の3300系が1月で引退、阪急から3000台の車両が消滅へ…　地下鉄直通電車として誕生した3300系、60年の歴史を振り返る - ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHl4NV9IbWlLVDFwSnEyNUJ0eDBrNmswbHJkVk8xdWFuSm42dkFxUl9faTdpRHRzcHcyeEs1QzBpWG45TVgxMmhDejJDdzhId2UwUXhfa3dPSVVGSVhFSkJLQVlZVTh3Q1pjYVJMX1VibXpuSzBKbU9saXRMVlhKMnE5Wk3SAYoBQVVfeXFMUGNvZDZ1Z2JvV203VmdZclFMTWNTRmNpU1JYS2VWd3NRb3QwQzduN1NKcGJEc3BkRFFmM05YekR5Tk1WaGtsN1R4NEttMHY1WkY4MGRyODJBTlZBZGNGd3NRdTZFdm1fWUt0My1KSUJrSHBUVDVIU2pTSHN6WTEzckdIa1U4eEY3eFdB?oc=5",
+   "published": "Sat, 02 Jan 2027 01:15:00 GMT",
+   "score_parts": {
+    "recency": 0.99,
+    "engagement": 0.0,
+    "keyword_hit": 0.0,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.597
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ヴォクシーZS 煌”2018年式ブラック入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXp2cHMxR3NOYlJUa0NLSkxrMllMSVNTNkdGWE01T3VDSC1kckhnT3g4ZmxzU01ka2J1MUdYbmRya2VKalZ1T1p2M3IzbGtCVEhmTlBMX1JlcjNJZ3VxMDdhelNxU2UzQ0VSZE13X2VOcG1zR0ljcHJOSDBqWlZKNQ?oc=5",
+   "published": "Fri, 01 Jan 2027 16:05:39 GMT",
+   "score_parts": {
+    "recency": 0.799,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.59
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "【☆初売り始まってます☆】ガリバー名古屋茶屋店からのお知らせ G013691798773840228 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RcDNxdFlpaGlCNUdZa2V4MnM2dmZIOE0yV1lWbU90SE9lNGtxLXFURXRYU1A2TUdRUUkxN1VZSkMzamk0cVNmRDZ3VTB0WGRUeGwzckxBWDJNaC00TVpiVnpqMWp5a2ZRWFM3ZGRMUDI3M3pRelFWajNaNWpyczQ?oc=5",
+   "published": "Fri, 01 Jan 2027 14:40:49 GMT",
+   "score_parts": {
+    "recency": 0.77,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.581
+  },
+  {
+   "source": "google_news",
+   "query": "車検 費用",
+   "title": "15万円の落ち軽が車検切れ間近「落ちたら即廃車」のピンチをユーザー車検で乗り切る - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Na29LQVRZeTZQbFRKbzhkLTBYUVIyOG9HaGFnbXhPWk9LMHdxQjVna0c3V3VydUktQmhxNUhYbGdrQkE4dVgxQ0t5ZTRKcHFUVm5ZcXFLNV9hMm5sSFZlek9OZHFLVXFub3RZMGhZU0lWbFloZF9iVQ?oc=5",
+   "published": "Fri, 01 Jan 2027 11:03:04 GMT",
+   "score_parts": {
+    "recency": 0.694,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.558
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新年あけましておめでとうございます！本年もLIBERALA青森をよろしくお願いいたします！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxUmJjT2lBN2ZJZThOWEwwVWxrcDgyeldlSjYzbzFSa0VUUWFQaVlMME5qeVRkdnhHLTRKWEU3dWlVS0pIRS1jaDhyem1xOG1Nb1lvOE01SUpDZ2piWmdSOVpsM182YTVzMjdvaTBkNnFfSHAwZ0t1aVF0Zw?oc=5",
+   "published": "Fri, 01 Jan 2027 10:23:37 GMT",
+   "score_parts": {
+    "recency": 0.68,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.554
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "☆新年あけましておめでとうございます☆ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56N1ZVTnBhZnlLMVFnU2dzVzFiSGhObUdsQnZPV0ZjV25ab2NmWWp2SlI5aVhLME1Ebl9ZckJfZ0VLdWtha0NvWUZCTWFHV0tHTFlRZDhjYTJDTkZkYTVzUmNMZDhVS0ZndmlaOVdXUkZCcjhBU2NucE1GSUdJYkk?oc=5",
+   "published": "Fri, 01 Jan 2027 09:10:53 GMT",
+   "score_parts": {
+    "recency": 0.655,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.547
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "ホンダが活用を進める金属3Dプリンターはホンダ絶版旧車乗りの救世主になるか？ 課題はサイズとコストと品質 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EdGVjX3lZMDB2Zmx2dk5LUjA5czc0NENRWVVKa3haam81cVdvckxBeDM5RGJDOUttNVpubGs3RlU2T3F5V19pNlZTMXJhRnZMVGJZc1ZkRUtfeDJqa3c5dUVn?oc=5",
+   "published": "Fri, 01 Jan 2027 01:01:43 GMT",
+   "score_parts": {
+    "recency": 0.485,
+    "engagement": 0.0,
+    "keyword_hit": 0.5,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.546
+  },
+  {
+   "source": "google_news",
+   "query": "自動車保険 制度",
+   "title": "「恐怖！」事故の相手が無保険！ 過失ゼロでも修理代は自腹に!?【自動車保険】 - モーターファン",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDby1mQ0lCdHBOYXlPTC1oWmR5djBtLTByTTg0d3BPODN6anZiZFZTcjlHb0lqOHFWbjZIZVY1VU1IblBSQ05tSnV1ZjhqZw?oc=5",
+   "published": "Fri, 01 Jan 2027 00:10:13 GMT",
+   "score_parts": {
+    "recency": 0.467,
+    "engagement": 0.0,
+    "keyword_hit": 1.0,
+    "theme_fit": 1.0,
+    "novelty": 0.0
+   },
+   "score": 0.54
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ＣＸ－３XD ツーリング”2015年式セラミックM入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSWw0YWVJYkx0Snc1Q3hTSkFCQlFCQzMydGdKci00OUxld3JJUnNUblFpWHRIbzZIMEtlbE53NU5vVThiRmc1eXhmTXJSTXQ2bEJHVFkxSDFaVmhZU01BWVBBbnZhalZnbk5yQ2YzVnNuVDNteUhYLTNXQmhtU0dBQ3ppOA?oc=5",
+   "published": "Fri, 01 Jan 2027 07:46:46 GMT",
+   "score_parts": {
+    "recency": 0.626,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.538
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“キックスX”2021年式ブリリアントホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFhWQ255bk1GTWY5YzRidldJZmphbjU5U2Z6Wng3UlZtMVdtaTJFcW85NnN5Vlc4QUpUd194NHJSWVVuM3Q2NjdTSV93ampQU2hWbjlfNkVmZmpia3RWQmJNVVFlZWgydFI0RlZlQl9aczFYeUFDTk12aGs4TmVVY29R?oc=5",
+   "published": "Fri, 01 Jan 2027 07:46:47 GMT",
+   "score_parts": {
+    "recency": 0.626,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.538
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“ヴェゼルハイブリッドZ”2014年式モルフォブルーP入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWXc5LXNUUFRscFJNUEE3MWo2bjdMNEptMW9PWm9JMnppdUhKRWQ0TXpxUXY2RWpoWDlLRTM0a1pSMVl6cFp0WTBSZHdUazBPbVBxelUyWjFweEd1QmFxZThZZUpuRTRJT1owOVh5Mld5MzExQ1JWclVQVGVuc1ZXZmZLRQ?oc=5",
+   "published": "Fri, 01 Jan 2027 07:46:46 GMT",
+   "score_parts": {
+    "recency": 0.626,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.538
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新着情報“セレナe－パワー ハイウェイスターV”2021年式ブリリアントホワイトパール入荷しました！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVDJUTVFZTllWRFRnZ00tX3E0QmxwOXh4cTZrT2FWYW01NFJJaHpzLWt5YktKUUUwZkd5ZDZhUXE2bTBSZmU1cVNDLUtaMVZBYWdTdmt5YTFmNDJxNzNSbkRTTC05X015Qkh4TTV1Z0JpNjlZY0h4WGhoVzEwWHMzLVFn?oc=5",
+   "published": "Fri, 01 Jan 2027 07:36:45 GMT",
+   "score_parts": {
+    "recency": 0.622,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.537
+  },
+  {
+   "source": "google_news",
+   "query": "旧車",
+   "title": "新年のご挨拶＆新春初売り開催のお知らせガリバーワオタウン大宮からのお知らせ WT00031798518129168 - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamRkemdubVRyUFpQWlhWUllEb201dFdaT3pIVDNoMkEwT09XSTQtSU84blFkd1Jjc3I1eEI4RHdsd1ZzTS0zUXhmQ0VxeHBnOTZ1a0VfYnZOMGdJT3Q0ZHhPd0t5UE5hV2dBUkx4U21rWjZodFRWcEZoX19YdDNZY0ln?oc=5",
+   "published": "Fri, 01 Jan 2027 06:52:22 GMT",
+   "score_parts": {
+    "recency": 0.607,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.532
+  },
+  {
+   "source": "google_news",
+   "query": "中古車 相場",
+   "title": "新年あけましておめでとうございます！ - 中古車のガリバー",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOVo1OU54R0hXczFDVE0xSFdya3EtaEczX25OTzd2RG5lOVdUeU9pSW9qTG0zRUZYOFRaVlkyRjVaWld5QXNscHVCcTBWcGZsdDRVS3hsbTBGSm16SGJCY2NFMDdQT1FVM2F0eENJQ2lBOGRzc2ViZHI2MTZGODQ?oc=5",
+   "published": "Fri, 01 Jan 2027 06:52:22 GMT",
+   "score_parts": {
+    "recency": 0.607,
+    "engagement": 0.0,
+    "keyword_hit": 0.25,
+    "theme_fit": 1.0,
+    "novelty": 1.0
+   },
+   "score": 0.532
+  }
+ ]
+}
